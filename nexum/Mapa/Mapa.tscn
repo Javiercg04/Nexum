@@ -2580,7 +2580,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.803589, 0, -1.1718788)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.423677, 0, 15.69108)
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
-visible = false
 navigation_mesh = SubResource("NavigationMesh_k6upi")
 
 [node name="Mapa" type="Node" parent="NavigationRegion3D"]
