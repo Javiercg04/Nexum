@@ -3450,6 +3450,11 @@ shape = SubResource("ConcavePolygonShape3D_cq1ty")
 [node name="Zombie" parent="." instance=ExtResource("2_ytn6j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.423677, 0, 15.69108)
 
+[node name="Spawner" parent="." instance=ExtResource("42_k6upi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.97, 0, 9.043)
+enemigo_scene2 = ExtResource("44_jpo8c")
+radio_spawn = 50.0
+
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
 navigation_mesh = SubResource("NavigationMesh_k6upi")
 

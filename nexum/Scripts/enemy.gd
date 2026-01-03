@@ -1,7 +1,8 @@
 extends CharacterBody3D
 class_name Enemy
 
-@onready var navigation: NavigationAgent3D = $NavigationAgent3D
+#@onready var navigation: NavigationAgent3D = $NavigationAgent3D
+@onready var navigation = get_node_or_null("NavigationAgent3D")
 @onready var anim_player = $AnimationPlayer
 @onready var anim_tree = $AnimationTree
 @onready var state_machine = anim_tree.get("parameters/playback")
