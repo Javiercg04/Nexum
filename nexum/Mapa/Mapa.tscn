@@ -4040,11 +4040,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.185371, 0.40286732, 31.568
 
 [node name="Apple" parent="NavigationRegion3D" instance=ExtResource("40_ytn6j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.902018, 0.04129529, 18.439665)
+script = null
 
 [node name="Goleling" parent="." instance=ExtResource("43_xxfo4")]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -6.589981, 0.19659948, 32.41906)
 
-[node name="Demon2" parent="." instance=ExtResource("44_jpo8c")]
+[node name="Demon" parent="." instance=ExtResource("44_jpo8c")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.290034, 1.5580921, 47.705627)
 
 [node name="FlyingDemon" parent="." instance=ExtResource("43_xr6br")]
