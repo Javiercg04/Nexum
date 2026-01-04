@@ -1,4 +1,4 @@
-[gd_scene load_steps=207 format=4 uid="uid://bts84bwus8t3s"]
+[gd_scene load_steps=211 format=4 uid="uid://bts84bwus8t3s"]
 
 [ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Mapa/mapa.gd" id="1_ytn6j"]
 [ext_resource type="PackedScene" uid="uid://b5n5cu83arukk" path="res://Enemies/zombie.tscn" id="2_ytn6j"]
@@ -44,6 +44,10 @@
 [ext_resource type="PackedScene" uid="uid://djww6i5f17nlq" path="res://Urban/tree-shrub.glb" id="43_yrcgf"]
 [ext_resource type="ArrayMesh" uid="uid://ni1qo7ek8hd0" path="res://Builidings/OBJ format Building/stairs-open.obj" id="44_cq1ty"]
 [ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="44_jpo8c"]
+[ext_resource type="PackedScene" uid="uid://beixlgwttya4" path="res://Weapons/PickUpScenes/PickupPistol.tscn" id="45_641qa"]
+[ext_resource type="PackedScene" uid="uid://bkj602i768fai" path="res://Weapons/PickUpScenes/PickupSMG.tscn" id="46_mj4mu"]
+[ext_resource type="PackedScene" uid="uid://c30gf4o8m6rqk" path="res://Weapons/PickUpScenes/PickupShotgun.tscn" id="47_ygnwl"]
+[ext_resource type="PackedScene" uid="uid://yfsiw2joiynp" path="res://Weapons/PickUpScenes/PickupRifle.tscn" id="48_v4sb4"]
 [ext_resource type="PackedScene" uid="uid://bx0dl82xxmf4o" path="res://HUD/HUD.tscn" id="49_xxfo4"]
 [ext_resource type="PackedScene" uid="uid://cbamc4hkrjmp6" path="res://Player/Player.tscn" id="59_yuqnf"]
 
@@ -4055,4 +4059,28 @@ enemy_type = "Demon"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 45)
 enemy_type = "Demon"
 
+[node name="PickupPistol" parent="." instance=ExtResource("45_641qa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.081, 1.5, 3.713)
+collision_mask = 9
+
+[node name="PickupSMG" parent="." instance=ExtResource("46_mj4mu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.17, 1.5, 5.253)
+collision_layer = 15
+weapon_type = "subfusil"
+
+[node name="PickupShotgun" parent="." instance=ExtResource("47_ygnwl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.645, 1.5, 10.464)
+collision_mask = 15
+weapon_type = "escopeta"
+
+[node name="PickupRifle" parent="." instance=ExtResource("48_v4sb4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9111512, 1.4260969, 0)
+weapon_type = "fusil"
+rarity = "epica"
+
 [node name="HUD" parent="." instance=ExtResource("49_xxfo4")]
+
+[connection signal="body_exited" from="PickupPistol" to="PickupPistol" method="_on_body_exited"]
+[connection signal="body_exited" from="PickupSMG" to="PickupSMG" method="_on_body_exited"]
+[connection signal="body_exited" from="PickupShotgun" to="PickupShotgun" method="_on_body_exited"]
+[connection signal="body_exited" from="PickupRifle" to="PickupRifle" method="_on_body_exited"]

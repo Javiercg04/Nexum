@@ -34,11 +34,14 @@ func _physics_process(delta: float) -> void:
 	# 2. LÓGICA DE ATAQUE
 	if navigation.is_navigation_finished() && !onCooldowm:
 		attack()
-
+	
+	print("start")
 	# 3. LÓGICA DE MOVIMIENTO 
 	var current_position = global_position
 	var next_path_position = navigation.get_next_path_position()
 	var direction = (next_path_position - current_position).normalized()
+	print("pos", current_position)
+	print("next",next_path_position)
 	
 	
 	var moving = Vector2.ZERO
@@ -56,6 +59,7 @@ func _physics_process(delta: float) -> void:
 		
 	anim_tree.set("parameters/Movement/blend_position",moving)
 	
+	print(velocity)
 	move_and_slide()
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
