@@ -2,26 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<<< HEAD:nexum/Urban/OBJ format/Textures/concrete.png.import~RF13c2e48a.TMP
-uid="uid://ci7mv5ix1yfkq"
-path="res://.godot/imported/concrete.png-4cc7a6bdf3bd37bde4015798b8836c94.ctex"
-========
-uid="uid://tmw2yyq2ognu"
-path.s3tc="res://.godot/imported/texture-r.png-99b06f3556fd3a86ce713e7a10c6cb7b.s3tc.ctex"
->>>>>>>> Develop:nexum/Models/Entities/Textures/texture-r.png.import
+uid="uid://cqwm4ljowxmgu"
+path="res://.godot/imported/texture-r.png-99b06f3556fd3a86ce713e7a10c6cb7b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-<<<<<<<< HEAD:nexum/Urban/OBJ format/Textures/concrete.png.import~RF13c2e48a.TMP
-source_file="res://Urban/OBJ format/Textures/concrete.png"
-dest_files=["res://.godot/imported/concrete.png-4cc7a6bdf3bd37bde4015798b8836c94.ctex"]
-========
 source_file="res://Models/Entities/Textures/texture-r.png"
-dest_files=["res://.godot/imported/texture-r.png-99b06f3556fd3a86ce713e7a10c6cb7b.s3tc.ctex"]
->>>>>>>> Develop:nexum/Models/Entities/Textures/texture-r.png.import
+dest_files=["res://.godot/imported/texture-r.png-99b06f3556fd3a86ce713e7a10c6cb7b.ctex"]
 
 [params]
 

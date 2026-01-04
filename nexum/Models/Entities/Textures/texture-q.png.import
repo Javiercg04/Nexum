@@ -2,26 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-<<<<<<<< HEAD:nexum/Models/Map/OBJ format Houses/Textures/colormap.png.import~RF13c2ec4c.TMP
-uid="uid://b5b1wqxiwfycd"
-path="res://.godot/imported/colormap.png-42f2a93a73bc3273160507975a4205e3.ctex"
-========
-uid="uid://00mt55pmesq0"
-path.s3tc="res://.godot/imported/texture-q.png-23bba4e16c1c876df50804738c4ccffc.s3tc.ctex"
->>>>>>>> Develop:nexum/Models/Entities/Textures/texture-q.png.import
+uid="uid://cr67vj7ycml87"
+path="res://.godot/imported/texture-q.png-23bba4e16c1c876df50804738c4ccffc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-<<<<<<<< HEAD:nexum/Models/Map/OBJ format Houses/Textures/colormap.png.import~RF13c2ec4c.TMP
-source_file="res://Builidings/OBJ format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-42f2a93a73bc3273160507975a4205e3.ctex"]
-========
 source_file="res://Models/Entities/Textures/texture-q.png"
-dest_files=["res://.godot/imported/texture-q.png-23bba4e16c1c876df50804738c4ccffc.s3tc.ctex"]
->>>>>>>> Develop:nexum/Models/Entities/Textures/texture-q.png.import
+dest_files=["res://.godot/imported/texture-q.png-23bba4e16c1c876df50804738c4ccffc.ctex"]
 
 [params]
 

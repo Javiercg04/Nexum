@@ -8,11 +8,8 @@ func _ready() -> void:
 	strength = 3
 	
 	
-<<<<<<< HEAD
-	set_movement_target_position(Vector3(0,1,0))
-=======
 	set_movement_target_position(Vector3(0,0,0))
->>>>>>> Develop
+
 
 
 func _physics_process(delta: float) -> void:
