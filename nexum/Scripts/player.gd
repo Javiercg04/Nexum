@@ -11,7 +11,7 @@ class_name Player
 @onready var view_camera: Camera3D = get_viewport().get_camera_3d()
 @export var weapon_holder: Node3D
 
-@export var SPEED = 4.0
+@export var SPEED = 10.0
 @export var JUMP_VELOCITY = 5.5
 @export var strength = 10
 

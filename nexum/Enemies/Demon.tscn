@@ -1,7 +1,7 @@
 [gd_scene load_steps=15 format=3 uid="uid://4gjja5kmi4fn"]
 
-[ext_resource type="PackedScene" uid="uid://cw2nexykl1yus" path="res://Models/Demon.fbx" id="1_6nm76"]
-[ext_resource type="Script" path="res://Scripts/demon.gd" id="2_v1ooq"]
+[ext_resource type="PackedScene" uid="uid://te4jtxh7g006" path="res://Models/Entities/Demon.fbx" id="1_6nm76"]
+[ext_resource type="Script" uid="uid://cq5p4jlej6uns" path="res://Scripts/demon.gd" id="2_v1ooq"]
 [ext_resource type="PackedScene" uid="uid://cxakgkyja58j3" path="res://Player/healthbar.tscn" id="3_3h252"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_v1ooq"]
