@@ -14,7 +14,7 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	
-	#if not is_on_floor()wwwwwwwwwwwww
+	#if not is_on_floor()
 		
 	# 1. SEGURIDAD: Si no hay jugador, no hacemos nada (evita crashes)
 	if player_target == null:
