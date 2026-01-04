@@ -74,18 +74,25 @@ func close_chest_auto():
 
 func spawn_pickup():
 	var rarity = roll_rarity()
-	var weapon_data = roll_weapon()
+	var weapon_data = roll_weapon() 
 
 	var pickup = weapon_data.scene.instantiate()
 	pickup.global_transform = spawn_point.global_transform
+
+	if "weapon_id" in pickup:
+		pickup.weapon_id = weapon_data.type 
+	elif "weapon_type" in pickup:
+		pickup.weapon_type = weapon_data.type
 	
 	pickup.rarity = rarity
 	
-	if pickup.has_method("update_visuals"):
+	if pickup.has_method("configurar_pickup"): # Si usas la versión antigua
+		pickup.configurar_pickup(weapon_data.type, rarity)
+	elif pickup.has_method("update_visuals"):
 		pickup.update_visuals()
+	# ------------------
 
 	get_tree().current_scene.add_child(pickup)
-
 
 func roll_weapon() -> Dictionary:
 	var keys = possible_weapons.keys()

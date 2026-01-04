@@ -41,6 +41,13 @@ var weapon_stats = {
 	}
 }
 
+var pickup_scenes = {
+	"pistola": "res://Weapons/PickUpScenes/PickupPistol.tscn",
+	"subfusil": "res://Weapons/PickUpScenes/PickupSMG.tscn",
+	"escopeta": "res://Weapons/PickUpScenes/PickupShotgun.tscn",
+	"fusil": "res://Weapons/PickUpScenes/PickupRifle.tscn"
+}
+
 ## Multiplicadores de daño en función de la rareza del arma
 var rarity_multipliers = {
 	"comun": 1.0,      
@@ -90,4 +97,3 @@ func add_kill_score(enemy_type: String):
 	score += final_points
 	emit_signal("score_updated", score)
 	
-	print("Muerte: ", enemy_type, " | Puntos: ", final_points, " | Total: ", score)
