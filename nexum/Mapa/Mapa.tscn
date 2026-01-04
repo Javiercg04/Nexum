@@ -1,4 +1,4 @@
-[gd_scene load_steps=209 format=4 uid="uid://bts84bwus8t3s"]
+[gd_scene load_steps=210 format=4 uid="uid://bts84bwus8t3s"]
 
 [ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Mapa/mapa.gd" id="1_ytn6j"]
 [ext_resource type="PackedScene" uid="uid://b5n5cu83arukk" path="res://Enemies/zombie.tscn" id="2_ytn6j"]
@@ -19,6 +19,7 @@
 [ext_resource type="ArrayMesh" uid="uid://cf8hnagl5redx" path="res://Builidings/OBJ format/building-sample-tower-a.obj" id="20_cq1ty"]
 [ext_resource type="ArrayMesh" uid="uid://ccna44k6f5qeo" path="res://Builidings/OBJ format Industrial/building-t.obj" id="22_n80ku"]
 [ext_resource type="ArrayMesh" uid="uid://dyqb0nbytl4fn" path="res://Builidings/OBJ format/building-window-awnings.obj" id="26_b2x0a"]
+[ext_resource type="PackedScene" uid="uid://bqleq750jf5r5" path="res://Chest/chest.tscn" id="28_xxfo4"]
 [ext_resource type="ArrayMesh" uid="uid://tt4c8rqtm17f" path="res://Builidings/OBJ format Industrial/building-k.obj" id="30_300hm"]
 [ext_resource type="ArrayMesh" uid="uid://but14tbejbs23" path="res://Builidings/OBJ format/building-window-wide.obj" id="30_pu1f6"]
 [ext_resource type="PackedScene" uid="uid://cxuyii3bqqbwv" path="res://Urban/road-asphalt-corner-inner.glb" id="31_6knc1"]
@@ -3551,7 +3552,11 @@ skeleton = NodePath("../../../..")
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide"]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide/StaticBody3D"]
+transform = Transform3D(1, 0, 3.5527137e-15, 0, 1, 0, -3.5527137e-15, 0, 1, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_pu1f6")
+
+[node name="Node3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide/StaticBody3D" instance=ExtResource("28_xxfo4")]
+transform = Transform3D(0.19950081, 0, 0.014121907, 0, 0.2, 0, -0.014121907, 0, 0.19950081, 4.4867334, 0.077985816, 1.4925575)
 
 [node name="BuildingD" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -70.88969, 0, -8.184968)
