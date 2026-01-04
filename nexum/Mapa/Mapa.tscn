@@ -2583,6 +2583,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.803589, 0, -1.1718788)
 [node name="Zombie" parent="." instance=ExtResource("2_ytn6j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.423677, 0, 15.69108)
 
+[node name="Bottle" parent="." instance=ExtResource("38_13qcb")]
+transform = Transform3D(0.96668047, -0.024255902, 0.2548343, 0.014255501, 0.99905676, 0.04101686, -0.25558883, -0.036017403, 0.9661144, -9.185371, 0.40286732, 31.568804)
+
+[node name="Apple" parent="." instance=ExtResource("40_ytn6j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.902018, 1.2044814, 18.439665)
+
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
 visible = false
 navigation_mesh = SubResource("NavigationMesh_k6upi")
@@ -4036,12 +4042,6 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallBrokenTypeA/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_cq1ty")
-
-[node name="Bottle" parent="NavigationRegion3D" instance=ExtResource("38_13qcb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.185371, 0.40286732, 31.568804)
-
-[node name="Apple" parent="NavigationRegion3D" instance=ExtResource("40_ytn6j")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.902018, 0.04129529, 18.439665)
 
 [node name="Goleling" parent="." instance=ExtResource("42_k6upi")]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -7.655218, 0.018066406, 49.432335)
