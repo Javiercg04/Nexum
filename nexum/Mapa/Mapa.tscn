@@ -37,18 +37,31 @@
 [ext_resource type="ArrayMesh" uid="uid://dipwdaacpcxcb" path="res://Builidings/OBJ format cars/sedan-sports.obj" id="39_8pgc8"]
 [ext_resource type="ArrayMesh" uid="uid://t0l2irupuvjq" path="res://Builidings/OBJ format/building-sample-house-c.obj" id="39_yuqnf"]
 [ext_resource type="ArrayMesh" uid="uid://bgbg2adoy0kc6" path="res://Builidings/OBJ format cars/firetruck.obj" id="40_d0wet"]
+<<<<<<< HEAD
 [ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Healing/Scenes/apple.tscn" id="40_ytn6j"]
 [ext_resource type="PackedScene" uid="uid://bi1yt0256vjqi" path="res://Enemies/Goleling.tscn" id="42_k6upi"]
 [ext_resource type="ArrayMesh" uid="uid://deh8x0gh7hdhf" path="res://Builidings/OBJ format cars/police.obj" id="43_vg5ke"]
 [ext_resource type="PackedScene" uid="uid://c2vnvfxish6le" path="res://Enemies/FlyingDemon.tscn" id="43_xr6br"]
 [ext_resource type="PackedScene" uid="uid://osjetmnh724e" path="res://Urban/tree-shrub.glb" id="43_yrcgf"]
+=======
+[ext_resource type="PackedScene" uid="uid://dl2k7fykmv63" path="res://Healing/Scenes/apple.tscn" id="40_ytn6j"]
+[ext_resource type="PackedScene" uid="uid://bi1yt0256vjqi" path="res://Enemies/Goleling.tscn" id="42_k6upi"]
+[ext_resource type="ArrayMesh" uid="uid://deh8x0gh7hdhf" path="res://Builidings/OBJ format cars/police.obj" id="43_vg5ke"]
+[ext_resource type="PackedScene" uid="uid://c2vnvfxish6le" path="res://Enemies/FlyingDemon.tscn" id="43_xr6br"]
+[ext_resource type="PackedScene" uid="uid://djww6i5f17nlq" path="res://Urban/tree-shrub.glb" id="43_yrcgf"]
+>>>>>>> Develop
 [ext_resource type="ArrayMesh" uid="uid://ni1qo7ek8hd0" path="res://Builidings/OBJ format Building/stairs-open.obj" id="44_cq1ty"]
 [ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="44_jpo8c"]
 [ext_resource type="PackedScene" uid="uid://beixlgwttya4" path="res://Weapons/PickUpScenes/PickupPistol.tscn" id="45_641qa"]
 [ext_resource type="PackedScene" uid="uid://bkj602i768fai" path="res://Weapons/PickUpScenes/PickupSMG.tscn" id="46_mj4mu"]
 [ext_resource type="PackedScene" uid="uid://c30gf4o8m6rqk" path="res://Weapons/PickUpScenes/PickupShotgun.tscn" id="47_ygnwl"]
 [ext_resource type="PackedScene" uid="uid://yfsiw2joiynp" path="res://Weapons/PickUpScenes/PickupRifle.tscn" id="48_v4sb4"]
+<<<<<<< HEAD
 [ext_resource type="PackedScene" uid="uid://cbamc4hkrjmp6" path="res://Player/Player.tscn" id="59_yuqnf"]
+=======
+[ext_resource type="PackedScene" uid="uid://bx0dl82xxmf4o" path="res://HUD/HUD.tscn" id="49_xxfo4"]
+[ext_resource type="PackedScene" uid="uid://b3mi2ylce8myy" path="res://Player/Player.tscn" id="59_yuqnf"]
+>>>>>>> Develop
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vnpk6"]
 size = Vector3(42.626114, 0.20361328, 60.834045)
@@ -2583,7 +2596,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.803589, 0, -1.1718788)
 [node name="Zombie" parent="." instance=ExtResource("2_ytn6j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.423677, 0, 15.69108)
 
+[node name="Bottle" parent="." instance=ExtResource("38_13qcb")]
+transform = Transform3D(0.96668047, -0.024255902, 0.2548343, 0.014255501, 0.99905676, 0.04101686, -0.25558883, -0.036017403, 0.9661144, -9.185371, 0.40286732, 31.568804)
+
+[node name="Apple" parent="." instance=ExtResource("40_ytn6j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.902018, 1.2044814, 18.439665)
+
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+visible = false
 navigation_mesh = SubResource("NavigationMesh_k6upi")
 
 [node name="Mapa" type="Node" parent="NavigationRegion3D"]
@@ -3552,11 +3572,7 @@ skeleton = NodePath("../../../..")
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide"]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide/StaticBody3D"]
-transform = Transform3D(1, 0, 3.5527137e-15, 0, 1, 0, -3.5527137e-15, 0, 1, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_pu1f6")
-
-[node name="Node3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide/StaticBody3D" instance=ExtResource("28_xxfo4")]
-transform = Transform3D(0.19950081, 0, 0.014121907, 0, 0.2, 0, -0.014121907, 0, 0.19950081, 4.4867334, 0.077985816, 1.4925575)
 
 [node name="BuildingD" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -70.88969, 0, -8.184968)
@@ -4040,32 +4056,29 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallBrokenTypeA/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_cq1ty")
 
-[node name="Bottle" parent="NavigationRegion3D" instance=ExtResource("38_13qcb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.185371, 0.40286732, 31.568804)
-
-[node name="Apple" parent="NavigationRegion3D" instance=ExtResource("40_ytn6j")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.902018, 0.04129529, 18.439665)
-
 [node name="Goleling" parent="." instance=ExtResource("42_k6upi")]
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -7.655218, 0.018066406, 49.432335)
+enemy_type = "Goleling"
 
 [node name="Demon2" parent="." instance=ExtResource("44_jpo8c")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.290034, 1.5580921, 47.705627)
+enemy_type = "Demon"
 
 [node name="FlyingDemon" parent="." instance=ExtResource("43_xr6br")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 45)
+enemy_type = "Demon"
 
 [node name="PickupPistol" parent="." instance=ExtResource("45_641qa")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.08125, 1.7330117, 3.7125187)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.081, 1.5, 3.713)
 collision_mask = 9
 
 [node name="PickupSMG" parent="." instance=ExtResource("46_mj4mu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1695485, 1.0552006, 5.2530947)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.17, 1.5, 5.253)
 collision_layer = 15
 weapon_type = "subfusil"
 
 [node name="PickupShotgun" parent="." instance=ExtResource("47_ygnwl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.644638, 1.8390918, 10.464311)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.645, 1.5, 10.464)
 collision_mask = 15
 weapon_type = "escopeta"
 
@@ -4074,6 +4087,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9111512, 1.4260969, 0)
 weapon_type = "fusil"
 rarity = "epica"
 
+[node name="HUD" parent="." instance=ExtResource("49_xxfo4")]
+
 [connection signal="body_exited" from="PickupPistol" to="PickupPistol" method="_on_body_exited"]
 [connection signal="body_exited" from="PickupSMG" to="PickupSMG" method="_on_body_exited"]
 [connection signal="body_exited" from="PickupShotgun" to="PickupShotgun" method="_on_body_exited"]
+[connection signal="body_exited" from="PickupRifle" to="PickupRifle" method="_on_body_exited"]
