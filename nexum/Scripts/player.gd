@@ -17,7 +17,7 @@ class_name Player
 
 #Variables de vida:
 var max_health: float = 100.0
-var current_health: float = 100.0
+var current_health: float = 100.
 var max_shield: float = 100.0
 var current_shield: float = 0.0
 var can_take_damage = true
