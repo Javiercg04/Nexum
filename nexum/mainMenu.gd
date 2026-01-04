@@ -22,7 +22,7 @@ func _ready() -> void:
 
 func _on_jugar_pressed() -> void:
 	# Cambiar a la escena del mapa / juego principal
-	get_tree().change_scene_to_file("res://Mapa/Mapa.tscn")
+	get_tree().change_scene_to_file("res://Mapa/Mapa_Rework.tscn")
 
 
 func _on_tutorial_pressed() -> void:
@@ -30,8 +30,7 @@ func _on_tutorial_pressed() -> void:
 
 
 func _on_logros_pressed() -> void:
-	# Igual: por ahora mensaje
-	print("Ir a logros (pendiente de implementar)")
+	get_tree().change_scene_to_file("res://Achievements.tscn")
 
 
 func _on_settings_pressed() -> void:

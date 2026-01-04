@@ -1,54 +1,28 @@
-[gd_scene load_steps=210 format=4 uid="uid://bts84bwus8t3s"]
+[gd_scene load_steps=184 format=4 uid="uid://bts84bwus8t3s"]
 
 [ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Mapa/mapa.gd" id="1_ytn6j"]
 [ext_resource type="PackedScene" uid="uid://dj2fl3r7v2gn1" path="res://Enemies/zombie.tscn" id="2_ytn6j"]
-[ext_resource type="PackedScene" uid="uid://6n06imtenp1l" path="res://Urban/grass.glb" id="5_r1glc"]
-[ext_resource type="PackedScene" uid="uid://difcttvwlc6oo" path="res://Urban/wall-fence.glb" id="6_0y4a5"]
-[ext_resource type="ArrayMesh" uid="uid://ymjfov0irg13" path="res://Builidings/OBJ format/window-brown-round-top.obj" id="9_p7scu"]
-[ext_resource type="PackedScene" uid="uid://mt38yhlvmb3x" path="res://Urban/road-asphalt-straight.glb" id="10_ais8c"]
-[ext_resource type="PackedScene" uid="uid://cqbf1m4y763v5" path="res://Urban/road-asphalt-damaged.glb" id="11_w6kiw"]
-[ext_resource type="ArrayMesh" uid="uid://c6066na1fg3pl" path="res://Builidings/OBJ format/building-sample-tower-b.obj" id="12_13qcb"]
-[ext_resource type="PackedScene" uid="uid://cni1cf5rs7bqk" path="res://Urban/road-asphalt-center.glb" id="12_r1glc"]
-[ext_resource type="PackedScene" uid="uid://b65q5bugrptyd" path="res://Urban/road-asphalt-pavement.glb" id="12_yuqnf"]
-[ext_resource type="PackedScene" uid="uid://di0e2wbnnbau1" path="res://Urban/road-asphalt-corner-outer.glb" id="13_6q50m"]
-[ext_resource type="ArrayMesh" uid="uid://bi1vmku4ftmm" path="res://Builidings/OBJ format/building-window-door-window-round.obj" id="13_dvkni"]
-[ext_resource type="PackedScene" uid="uid://bbrf1dvupknk3" path="res://Urban/road-asphalt-side.glb" id="14_3wkhs"]
-[ext_resource type="ArrayMesh" uid="uid://rkd3gn5jhefw" path="res://Builidings/OBJ format/building-sample-tower-c.obj" id="14_ais8c"]
-[ext_resource type="ArrayMesh" uid="uid://b7nkabct8lhqf" path="res://Builidings/OBJ format/building-sample-tower-d.obj" id="16_o2e3l"]
-[ext_resource type="ArrayMesh" uid="uid://ny2qr0qijpwf" path="res://Builidings/OBJ format/building-sample-house-b.obj" id="18_d0wet"]
-[ext_resource type="ArrayMesh" uid="uid://cf8hnagl5redx" path="res://Builidings/OBJ format/building-sample-tower-a.obj" id="20_cq1ty"]
-[ext_resource type="ArrayMesh" uid="uid://ccna44k6f5qeo" path="res://Builidings/OBJ format Industrial/building-t.obj" id="22_n80ku"]
-[ext_resource type="ArrayMesh" uid="uid://dyqb0nbytl4fn" path="res://Builidings/OBJ format/building-window-awnings.obj" id="26_b2x0a"]
-[ext_resource type="ArrayMesh" uid="uid://tt4c8rqtm17f" path="res://Builidings/OBJ format Industrial/building-k.obj" id="30_300hm"]
-[ext_resource type="ArrayMesh" uid="uid://but14tbejbs23" path="res://Builidings/OBJ format/building-window-wide.obj" id="30_pu1f6"]
-[ext_resource type="PackedScene" uid="uid://in65ctvwo2a6" path="res://Urban/road-asphalt-corner-inner.glb" id="31_6knc1"]
-[ext_resource type="ArrayMesh" uid="uid://18h2s4h10njn" path="res://Builidings/OBJ format/building-corner-window-middle.obj" id="32_61waa"]
-[ext_resource type="ArrayMesh" uid="uid://cjphu3h4j7pjv" path="res://Builidings/OBJ format/building-sample-house-a.obj" id="32_ais8c"]
-[ext_resource type="ArrayMesh" uid="uid://dqdwak3pnulnl" path="res://Builidings/OBJ format/building-steps-narrow.obj" id="34_yuqnf"]
-[ext_resource type="ArrayMesh" uid="uid://ctd8ex660yv76" path="res://Builidings/OBJ format/building-steps-wide.obj" id="35_6q50m"]
-[ext_resource type="ArrayMesh" uid="uid://bnppasrjv8qi6" path="res://Builidings/OBJ format cars/sedan.obj" id="36_3wkhs"]
-[ext_resource type="ArrayMesh" uid="uid://57fkt5frhci6" path="res://Builidings/OBJ format Industrial/building-d.obj" id="36_p7scu"]
-[ext_resource type="ArrayMesh" uid="uid://djvgfduy1obvq" path="res://Builidings/OBJ format Industrial/building-i.obj" id="37_ais8c"]
-[ext_resource type="ArrayMesh" uid="uid://da34q1ibv0r5j" path="res://Builidings/OBJ format cars/suv-luxury.obj" id="37_g7fgw"]
+[ext_resource type="PackedScene" uid="uid://doc0ue4upjhmd" path="res://Urban/grass.glb" id="5_r1glc"]
+[ext_resource type="PackedScene" uid="uid://157yo2so64x4" path="res://Urban/wall-fence.glb" id="6_0y4a5"]
+[ext_resource type="PackedScene" uid="uid://c5a1lbt6v1k0h" path="res://Urban/road-asphalt-straight.glb" id="10_ais8c"]
+[ext_resource type="PackedScene" uid="uid://wjamvyuvv1k0" path="res://Urban/road-asphalt-damaged.glb" id="11_w6kiw"]
+[ext_resource type="PackedScene" uid="uid://c7p2ruritgp7o" path="res://Urban/road-asphalt-center.glb" id="12_r1glc"]
+[ext_resource type="PackedScene" uid="uid://ch1lx1uoc0qky" path="res://Urban/road-asphalt-pavement.glb" id="12_yuqnf"]
+[ext_resource type="PackedScene" uid="uid://bdfwt7exdwieh" path="res://Urban/road-asphalt-corner-outer.glb" id="13_6q50m"]
+[ext_resource type="PackedScene" uid="uid://cfiph30upos2y" path="res://Urban/road-asphalt-side.glb" id="14_3wkhs"]
+[ext_resource type="PackedScene" uid="uid://cxuyii3bqqbwv" path="res://Urban/road-asphalt-corner-inner.glb" id="31_6knc1"]
 [ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Shield/Scenes/bottle.tscn" id="38_13qcb"]
-[ext_resource type="ArrayMesh" uid="uid://bhr5xgc5u0v0p" path="res://Builidings/OBJ format cars/hatchback-sports.obj" id="38_o2e3l"]
-[ext_resource type="ArrayMesh" uid="uid://b5hen77vltrg8" path="res://Builidings/OBJ format Industrial/building-h.obj" id="38_w6kiw"]
-[ext_resource type="ArrayMesh" uid="uid://dipwdaacpcxcb" path="res://Builidings/OBJ format cars/sedan-sports.obj" id="39_8pgc8"]
-[ext_resource type="ArrayMesh" uid="uid://t0l2irupuvjq" path="res://Builidings/OBJ format/building-sample-house-c.obj" id="39_yuqnf"]
-[ext_resource type="ArrayMesh" uid="uid://bgbg2adoy0kc6" path="res://Builidings/OBJ format cars/firetruck.obj" id="40_d0wet"]
 [ext_resource type="PackedScene" uid="uid://dl2k7fykmv63" path="res://Healing/Scenes/apple.tscn" id="40_ytn6j"]
-[ext_resource type="PackedScene" uid="uid://bi1yt0256vjqi" path="res://Enemies/Goleling.tscn" id="42_k6upi"]
-[ext_resource type="ArrayMesh" uid="uid://deh8x0gh7hdhf" path="res://Builidings/OBJ format cars/police.obj" id="43_vg5ke"]
-[ext_resource type="PackedScene" uid="uid://c2vnvfxish6le" path="res://Enemies/FlyingDemon.tscn" id="43_xr6br"]
-[ext_resource type="PackedScene" uid="uid://djww6i5f17nlq" path="res://Urban/tree-shrub.glb" id="43_yrcgf"]
-[ext_resource type="ArrayMesh" uid="uid://ni1qo7ek8hd0" path="res://Builidings/OBJ format Building/stairs-open.obj" id="44_cq1ty"]
-[ext_resource type="PackedScene" uid="uid://4gjja5kmi4fn" path="res://Enemies/Demon.tscn" id="44_jpo8c"]
+[ext_resource type="PackedScene" path="res://Enemies/Goleling.tscn" id="42_k6upi"]
+[ext_resource type="PackedScene" path="res://Enemies/FlyingDemon.tscn" id="43_xr6br"]
+[ext_resource type="PackedScene" uid="uid://osjetmnh724e" path="res://Urban/tree-shrub.glb" id="43_yrcgf"]
+[ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="44_jpo8c"]
 [ext_resource type="PackedScene" uid="uid://beixlgwttya4" path="res://Weapons/PickUpScenes/PickupPistol.tscn" id="45_641qa"]
 [ext_resource type="PackedScene" uid="uid://bkj602i768fai" path="res://Weapons/PickUpScenes/PickupSMG.tscn" id="46_mj4mu"]
 [ext_resource type="PackedScene" uid="uid://c30gf4o8m6rqk" path="res://Weapons/PickUpScenes/PickupShotgun.tscn" id="47_ygnwl"]
 [ext_resource type="PackedScene" uid="uid://yfsiw2joiynp" path="res://Weapons/PickUpScenes/PickupRifle.tscn" id="48_v4sb4"]
 [ext_resource type="PackedScene" uid="uid://bx0dl82xxmf4o" path="res://HUD/HUD.tscn" id="49_xxfo4"]
-[ext_resource type="PackedScene" uid="uid://b3mi2ylce8myy" path="res://Player/Player.tscn" id="59_yuqnf"]
+[ext_resource type="PackedScene" uid="uid://bu58yhy4w7b74" path="res://Player/Player.tscn" id="59_yuqnf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vnpk6"]
 size = Vector3(42.626114, 0.20361328, 60.834045)
@@ -745,7 +719,6 @@ shadow_mesh = SubResource("ArrayMesh_hjo8p")
 data = PackedVector3Array(0.5, 0, 0.5, -0.5, 0, -0.5, 0.5, 0, -0.5, -0.5, 0, -0.5, 0.5, 0, 0.5, -0.5, 0, 0.5, 0.5, 0, 0.5, -0.5, 0, -0.5, 0.5, 0, -0.5, -0.5, 0, -0.5, 0.5, 0, 0.5, -0.5, 0, 0.5)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k4ykr"]
-load_path = "res://.godot/imported/colormap.png-3a365e6fe51f5ac4e21277825b2f4604.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mra3v"]
 resource_name = "colormap"
@@ -2578,7 +2551,6 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -7.046, -1, -22.086)
 shape = SubResource("BoxShape3D_vnpk6")
 
 [node name="Player" parent="." instance=ExtResource("59_yuqnf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.803589, 0, -1.1718788)
 
 [node name="Zombie" parent="." instance=ExtResource("2_ytn6j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.423677, 0, 15.69108)
@@ -3179,7 +3151,6 @@ transform = Transform3D(-4.371139e-07, 0, 9.999999, 0, 10, 0, -9.999999, 0, -4.3
 
 [node name="BuildingSampleTowerB2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 56.34987, 0, -48.54499)
-mesh = ExtResource("12_13qcb")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB2"]
@@ -3189,7 +3160,6 @@ shape = SubResource("ConcavePolygonShape3D_w6kiw")
 
 [node name="BuildingSampleTowerC" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 43.9361, 0, -48.06108)
-mesh = ExtResource("14_ais8c")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerC"]
@@ -3199,7 +3169,6 @@ shape = SubResource("ConcavePolygonShape3D_yuqnf")
 
 [node name="BuildingSampleTowerB" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 36.56185, 0, 50.75331)
-mesh = ExtResource("12_13qcb")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB"]
@@ -3323,7 +3292,6 @@ shape = SubResource("ConvexPolygonShape3D_ep22w")
 
 [node name="building-corner-window-middle3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 57.03, 0, 21.27)
-mesh = ExtResource("32_61waa")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/building-corner-window-middle3"]
@@ -3333,7 +3301,6 @@ shape = SubResource("ConcavePolygonShape3D_qllwn")
 
 [node name="building-sample-tower-a4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 43.15179, 0, 21.3405)
-mesh = ExtResource("20_cq1ty")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/building-sample-tower-a4"]
@@ -3343,7 +3310,6 @@ shape = SubResource("ConcavePolygonShape3D_kgg81")
 
 [node name="building-window-wide3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 32.88853, 0, 21.29392)
-mesh = ExtResource("30_pu1f6")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/building-window-wide3"]
@@ -3393,7 +3359,6 @@ shape = SubResource("ConcavePolygonShape3D_chl77")
 
 [node name="BuildingT" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 54.19076, 0, 36.41)
-mesh = ExtResource("22_n80ku")
 skeleton = NodePath("../../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/BuildingT"]
@@ -3403,7 +3368,6 @@ shape = SubResource("ConcavePolygonShape3D_x4lnf")
 
 [node name="building-sample-tower-d3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 6.404816, 0, -48.48617)
-mesh = ExtResource("16_o2e3l")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-tower-d3"]
@@ -3413,7 +3377,6 @@ shape = SubResource("ConcavePolygonShape3D_hwl4t")
 
 [node name="building-sample-house-b3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -23.3, 0, -11.85)
-mesh = ExtResource("18_d0wet")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-house-b3"]
@@ -3423,7 +3386,6 @@ shape = SubResource("ConcavePolygonShape3D_6fx6e")
 
 [node name="window-brown-round-top2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 46.31965, 0, -4.303601)
-mesh = ExtResource("9_p7scu")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/window-brown-round-top2"]
@@ -3443,7 +3405,6 @@ shape = SubResource("ConcavePolygonShape3D_ty51r")
 
 [node name="CollisionShape3D3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -23.33, 0, 20.63)
-mesh = ExtResource("20_cq1ty")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D3"]
@@ -3453,7 +3414,6 @@ shape = SubResource("ConcavePolygonShape3D_e61r6")
 
 [node name="CollisionShape3D" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 7.105192, 0, 41.58575)
-mesh = ExtResource("13_dvkni")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D"]
@@ -3473,7 +3433,6 @@ shape = SubResource("ConcavePolygonShape3D_h68s1")
 
 [node name="BuildingWindowAwnings" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.67, 0, 51.5752)
-mesh = ExtResource("26_b2x0a")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings"]
@@ -3483,7 +3442,6 @@ shape = SubResource("ConcavePolygonShape3D_ygnwl")
 
 [node name="BuildingK" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -24.1, 0.3384554, 51.85923)
-mesh = ExtResource("30_300hm")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingK"]
@@ -3503,7 +3461,6 @@ shape = SubResource("ConcavePolygonShape3D_081a8")
 
 [node name="BuildingSampleTowerD" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -72.02769, 0, 50.41441)
-mesh = ExtResource("16_o2e3l")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerD"]
@@ -3513,7 +3470,6 @@ shape = SubResource("ConcavePolygonShape3D_8srjf")
 
 [node name="BuildingSampleHouseA" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -61.08, 0, 45.23485)
-mesh = ExtResource("32_ais8c")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseA"]
@@ -3533,7 +3489,6 @@ shape = SubResource("ConcavePolygonShape3D_7pged")
 
 [node name="BuildingStepsNarrow" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, -72.40051, 0, 36.88605)
-mesh = ExtResource("34_yuqnf")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsNarrow"]
@@ -3543,7 +3498,6 @@ shape = SubResource("ConcavePolygonShape3D_8kw2d")
 
 [node name="BuildingWindowAwnings2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -22.75878, 0, 41.04876)
-mesh = ExtResource("26_b2x0a")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings2"]
@@ -3553,7 +3507,6 @@ shape = SubResource("ConcavePolygonShape3D_b444q")
 
 [node name="BuildingStepsWide" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -22.3239, 0, 30.54075)
-mesh = ExtResource("35_6q50m")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide"]
@@ -3563,7 +3516,6 @@ shape = SubResource("ConcavePolygonShape3D_pu1f6")
 
 [node name="BuildingD" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -70.88969, 0, -8.184968)
-mesh = ExtResource("36_p7scu")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingD"]
@@ -3573,7 +3525,6 @@ shape = SubResource("ConcavePolygonShape3D_6q50m")
 
 [node name="BuildingI" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -69.90157, 0.8233464, -22.51616)
-mesh = ExtResource("37_ais8c")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingI"]
@@ -3583,7 +3534,6 @@ shape = SubResource("ConcavePolygonShape3D_3wkhs")
 
 [node name="BuildingH" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -73.51312, 0, -42.58)
-mesh = ExtResource("38_w6kiw")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingH"]
@@ -3593,7 +3543,6 @@ shape = SubResource("ConcavePolygonShape3D_g7fgw")
 
 [node name="BuildingSampleHouseC" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -39.84957, 0, -13.15142)
-mesh = ExtResource("39_yuqnf")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseC"]
@@ -3603,7 +3552,6 @@ shape = SubResource("ConcavePolygonShape3D_o2e3l")
 
 [node name="building-window-wide3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 32.36911, 0, -48.13532)
-mesh = ExtResource("30_pu1f6")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-window-wide3"]
@@ -3613,7 +3561,6 @@ shape = SubResource("ConcavePolygonShape3D_bv5of")
 
 [node name="BuildingSampleTowerB3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 19.22672, 0, -48.07856)
-mesh = ExtResource("12_13qcb")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB3"]
@@ -3623,7 +3570,6 @@ shape = SubResource("ConcavePolygonShape3D_641qa")
 
 [node name="building-corner-window-middle3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 7.115064, 0, 51.08807)
-mesh = ExtResource("32_61waa")
 skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-corner-window-middle3"]
@@ -3655,7 +3601,6 @@ shape = SubResource("ConcavePolygonShape3D_vg5ke")
 
 [node name="Sedan2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -37.89753, 0, 32.54071)
-mesh = ExtResource("36_3wkhs")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Sedan2"]
@@ -3665,7 +3610,6 @@ shape = SubResource("ConcavePolygonShape3D_26wu8")
 
 [node name="SuvLuxury" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -43.3655, 0, 32.22966)
-mesh = ExtResource("37_g7fgw")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/SuvLuxury"]
@@ -3675,7 +3619,6 @@ shape = SubResource("ConcavePolygonShape3D_61waa")
 
 [node name="HatchbackSports" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -48.90916, 0, 32.19296)
-mesh = ExtResource("38_o2e3l")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/HatchbackSports"]
@@ -3685,7 +3628,6 @@ shape = SubResource("ConcavePolygonShape3D_4wp1o")
 
 [node name="SedanSports" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(-1.532089, 0, 1.285575, 0, 2, 0, -1.285575, 0, -1.532089, -48.70719, 0, 18.88843)
-mesh = ExtResource("39_8pgc8")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/SedanSports"]
@@ -3695,7 +3637,6 @@ shape = SubResource("ConcavePolygonShape3D_lnkr3")
 
 [node name="Firetruck" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(-0.2437386, 0, 1.985092, 0, 2, 0, -1.985092, 0, -0.2437386, -87.81019, 0, 13.51)
-mesh = ExtResource("40_d0wet")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Firetruck"]
@@ -3725,7 +3666,6 @@ shape = SubResource("ConcavePolygonShape3D_v4sb4")
 
 [node name="Police" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -47.24, 0, 4.785432)
-mesh = ExtResource("43_vg5ke")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Police"]
@@ -3735,7 +3675,6 @@ shape = SubResource("ConcavePolygonShape3D_deddi")
 
 [node name="Sedan" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, -56.79195, 0, 23.54441)
-mesh = ExtResource("36_3wkhs")
 skeleton = NodePath("../../buildings/BuildingSampleTowerD/StaticBody3D")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Sedan"]
@@ -3747,7 +3686,6 @@ shape = SubResource("ConcavePolygonShape3D_y06e3")
 
 [node name="StairsOpen" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Steps"]
 transform = Transform3D(-4, 0, -6.039832e-07, 0, 4, 0, 6.039832e-07, 0, -4, 24.82, 0, 25.42)
-mesh = ExtResource("44_cq1ty")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen"]
@@ -3757,7 +3695,6 @@ shape = SubResource("ConcavePolygonShape3D_ttfrd")
 
 [node name="StairsOpen2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Steps"]
 transform = Transform3D(-1.967012e-07, 0, 4.5, 0, 4.5, 0, -4.5, 0, -1.967012e-07, -29.52423, 0, -38.05723)
-mesh = ExtResource("44_cq1ty")
 skeleton = NodePath("../../../..")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen2"]
@@ -4047,7 +3984,7 @@ shape = SubResource("ConcavePolygonShape3D_cq1ty")
 transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -7.655218, 0.018066406, 49.432335)
 enemy_type = "Goleling"
 
-[node name="Demon2" parent="." instance=ExtResource("44_jpo8c")]
+[node name="Demon" parent="." instance=ExtResource("44_jpo8c")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.290034, 1.5580921, 47.705627)
 enemy_type = "Demon"
 
