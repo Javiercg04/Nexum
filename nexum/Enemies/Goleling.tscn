@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://bi1yt0256vjqi"]
 
-[ext_resource type="PackedScene" uid="uid://44o7ybjti72b" path="res://Models/Goleling.fbx" id="1_1r2f0"]
+[ext_resource type="PackedScene" uid="uid://cxgbyt2odr5pe" path="res://Models/Entities/Goleling.fbx" id="1_1r2f0"]
 [ext_resource type="Script" uid="uid://dym31tvmk2hia" path="res://Scripts/goleling.gd" id="2_eqvic"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1r2f0"]

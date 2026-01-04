@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://y6y7q1sv3oe3" path="res://Mapa/mapa_juank.gd" id="1_yacaw"]
 [ext_resource type="PackedScene" uid="uid://bu0kjoujgxsrs" path="res://Urban/road-asphalt-straight.glb" id="2_yacaw"]
 [ext_resource type="PackedScene" uid="uid://b5n5cu83arukk" path="res://Enemies/zombie.tscn" id="3_31p5b"]
-[ext_resource type="ArrayMesh" uid="uid://ny2qr0qijpwf" path="res://Builidings/OBJ format/building-sample-house-b.obj" id="4_31p5b"]
+[ext_resource type="ArrayMesh" uid="uid://ny2qr0qijpwf" path="res://Models/Map/OBJ format Houses/building-sample-house-b.obj" id="4_31p5b"]
 [ext_resource type="PackedScene" uid="uid://cbamc4hkrjmp6" path="res://Player/Player.tscn" id="4_nmvt0"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_7lrnx"]
