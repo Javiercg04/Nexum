@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://l1y8tfmp7pad" path="res://Scripts/pickup.gd" id="1_5rf3h"]
 [ext_resource type="PackedScene" uid="uid://btsxnowvqk444" path="res://Weapons/Guns/SMG.tscn" id="2_5rf3h"]
-[ext_resource type="PackedScene" uid="uid://igc60v5kt0mv" path="res://Weapons/blaster-d.fbx" id="3_5rf3h"]
+[ext_resource type="PackedScene" uid="uid://761ftk1w6hon" path="res://Weapons/blaster-d.fbx" id="3_5rf3h"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_nre71"]
 radius = 1.5399755
@@ -72,3 +72,4 @@ process_material = SubResource("ParticleProcessMaterial_5rf3h")
 draw_pass_1 = SubResource("QuadMesh_dham3")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
