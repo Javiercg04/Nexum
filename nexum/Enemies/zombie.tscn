@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://b5n5cu83arukk"]
+[gd_scene load_steps=18 format=3 uid="uid://dj2fl3r7v2gn1"]
 
 [ext_resource type="PackedScene" uid="uid://cp60x67lsrlss" path="res://Models/Entities/character-l.fbx" id="1_m4rhk"]
 [ext_resource type="Script" uid="uid://bjvpq7v24ak61" path="res://Scripts/zombie.gd" id="2_7toqp"]
@@ -63,6 +63,7 @@ viewport_path = NodePath("SubViewport")
 script = ExtResource("2_7toqp")
 
 [node name="root" parent="character-l" index="0"]
+<<<<<<< HEAD
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.046906695, 0)
 
 [node name="leg-left" parent="character-l/root" index="0"]
@@ -76,6 +77,21 @@ transform = Transform3D(1, 0, 0, 0, 0.9328393, -0.36029232, 0, 0.36029232, 0.932
 
 [node name="arm-right" parent="character-l/root/torso" index="1"]
 transform = Transform3D(1, 0, 0, 0, 0.93283916, 0.36029243, 0, -0.36029243, 0.93283916, -0.4000001, 1.1, -0.099999905)
+=======
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.026723672, 0)
+
+[node name="leg-left" parent="character-l/root" index="0"]
+transform = Transform3D(1, 0, 0, 0, 0.9120362, 0.41010958, 0, -0.41010958, 0.9120362, 0.2, 1, 2.0348877e-14)
+
+[node name="leg-right" parent="character-l/root" index="1"]
+transform = Transform3D(1, 0, 0, 0, 0.91203624, -0.41010964, 0, 0.41010964, 0.91203624, -0.2, 1, 2.183782e-14)
+
+[node name="arm-left" parent="character-l/root/torso" index="0"]
+transform = Transform3D(1, 0, 0, 0, 0.8737332, -0.48640516, 0, 0.48640516, 0.8737332, 0.39999986, 1.1, -0.099999905)
+
+[node name="arm-right" parent="character-l/root/torso" index="1"]
+transform = Transform3D(1, 0, 0, 0, 0.87373316, 0.4864051, 0, -0.4864051, 0.87373316, -0.4000001, 1.1, -0.099999905)
+>>>>>>> origin/Develop
 
 [node name="Area3D" type="Area3D" parent="character-l/root/torso/arm-right" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.99999946, 0.0010894275, 0, -0.0010894275, 0.99999946, 0.4000001, -1.79989, 0.10196082)
@@ -88,7 +104,11 @@ transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.5973995, 0.93436676,
 shape = SubResource("BoxShape3D_eq8ey")
 
 [node name="head" parent="character-l/root/torso" index="2"]
+<<<<<<< HEAD
 transform = Transform3D(0.0997993, 0, -0.006332533, 0, 0.10000001, 0, 0.0063325316, 0, 0.09979932, 0, 1.2, 0)
+=======
+transform = Transform3D(0.0980249, 0, -0.019776769, 0, 0.10000001, 0, 0.019776765, 0, 0.09802492, 0, 1.2, 0)
+>>>>>>> origin/Develop
 
 [node name="AnimationTree" type="AnimationTree" parent="." index="2"]
 tree_root = SubResource("AnimationNodeStateMachine_eq8ey")
@@ -101,8 +121,14 @@ shape = SubResource("BoxShape3D_nckgq")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." index="4"]
 path_desired_distance = 0.1
+<<<<<<< HEAD
 debug_enabled = true
 debug_path_custom_color = Color(0.6835098, 0, 0.1900416, 1)
+=======
+target_desired_distance = 0.1
+debug_enabled = true
+debug_path_custom_color = Color(1, 0.015686275, 0.011764706, 1)
+>>>>>>> origin/Develop
 
 [node name="Health" type="Node3D" parent="." index="5"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
