@@ -1,7 +1,8 @@
 extends CharacterBody3D
 class_name Enemy
 
-@onready var navigation: NavigationAgent3D = $NavigationAgent3D
+#@onready var navigation: NavigationAgent3D = $NavigationAgent3D
+@onready var navigation = get_node_or_null("NavigationAgent3D")
 @onready var anim_player = $AnimationPlayer
 @onready var anim_tree = $AnimationTree
 @onready var state_machine = anim_tree.get("parameters/playback")
@@ -14,8 +15,6 @@ class_name Enemy
 var health: float = 100.0
 @export var attack_cooldown: float = 1
 var onCooldowm: bool = false
-var can_take_damage: bool = true
-var damage_cooldown: float = 1
 var dying: bool = false
 
 var player_target : Player = null
@@ -58,25 +57,22 @@ func die() -> void:
 	
 	await get_tree().create_timer(2.0).timeout
 	drop_loot()
+	GameData._enemigo_eliminado()
 	queue_free()
 
 func take_damage(damage: float):
 	print("attacked")
 	print(GameData.score)
-	if can_take_damage:
-		var health_bar := $Health/Sprite3D
-		
-		if health_bar:
-			health_bar.take_damage(damage)
-		health -= damage
-		
-		if health <= 0:
-			die()
-			return
-		
-		can_take_damage = false
-		await get_tree().create_timer(damage_cooldown).timeout
-		can_take_damage = true
+	
+	var health_bar := $Health/Sprite3D
+	
+	if health_bar:
+		health_bar.take_damage(damage)
+	health -= damage
+	
+	if health <= 0:
+		die()
+		return
 		
 		
 func drop_loot():
