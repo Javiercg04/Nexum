@@ -1,6 +1,6 @@
-[gd_scene load_steps=10 format=3 uid="uid://bi1yt0256vjqi"]
+[gd_scene load_steps=11 format=3 uid="uid://bi1yt0256vjqi"]
 
-[ext_resource type="PackedScene" uid="uid://d8y3drvgmmy4" path="res://Models/Goleling.fbx" id="1_1r2f0"]
+[ext_resource type="PackedScene" uid="uid://cxgbyt2odr5pe" path="res://Models/Entities/Goleling.fbx" id="1_1r2f0"]
 [ext_resource type="Script" uid="uid://dym31tvmk2hia" path="res://Scripts/goleling.gd" id="2_eqvic"]
 [ext_resource type="PackedScene" uid="uid://cxakgkyja58j3" path="res://Player/healthbar.tscn" id="3_eqvic"]
 
@@ -25,6 +25,9 @@ transitions = ["Start", "CharacterArmature|Fast_Flying", SubResource("AnimationN
 [sub_resource type="BoxShape3D" id="BoxShape3D_1r2f0"]
 size = Vector3(1.6081543, 1.4257813, 1.4168091)
 
+[sub_resource type="ViewportTexture" id="ViewportTexture_eqvic"]
+viewport_path = NodePath("SubViewport")
+
 [node name="Goleling" instance=ExtResource("1_1r2f0")]
 transform = Transform3D(-0.8, 0, 6.9938224e-08, 0, 0.8, 0, -6.9938224e-08, 0, -0.8, 0, 0, 0)
 collision_layer = 0
@@ -33,40 +36,40 @@ strength = 5.0
 max_health = 20.0
 
 [node name="Skeleton3D" parent="CharacterArmature" index="0"]
-bones/1/position = Vector3(3.2015552e-05, 0.014607778, -0.0012064702)
+bones/1/position = Vector3(3.2015552e-05, 0.014260972, -0.0010926055)
 bones/1/rotation = Quaternion(-0.01462718, -0.0009377923, 0.0032875577, 0.99988717)
 bones/1/scale = Vector3(0.99999994, 0.99999994, 0.99999994)
 bones/2/position = Vector3(1.1872214e-11, 0.0038552883, 1.3852929e-10)
 bones/2/rotation = Quaternion(0.23638546, 0.00018450983, -0.0034135182, 0.97165334)
 bones/2/scale = Vector3(1, 1.0000001, 1)
 bones/3/position = Vector3(-1.0468804e-11, 0.0044923327, -9.67675e-10)
-bones/3/rotation = Quaternion(0.5810481, -0.00022458132, -0.00015948991, 0.81386924)
+bones/3/rotation = Quaternion(0.56790894, -0.00022668931, -0.00015622104, 0.8230913)
 bones/3/scale = Vector3(0.99999994, 0.99999976, 0.9999999)
 bones/5/position = Vector3(0.0038414353, 0.0055359, -0.0017555071)
-bones/5/rotation = Quaternion(-0.2579022, 0.17679562, -0.57557154, 0.75561047)
+bones/5/rotation = Quaternion(-0.24851426, 0.1508567, -0.6146918, 0.7332373)
 bones/5/scale = Vector3(1, 1.0000001, 1)
 bones/6/position = Vector3(1.573441e-09, 0.0070250235, 2.1599557e-10)
-bones/6/rotation = Quaternion(0.08917996, -0.6882734, -0.14663178, 0.7048587)
+bones/6/rotation = Quaternion(0.0887058, -0.687933, -0.14776903, 0.7050133)
 bones/6/scale = Vector3(1.0000001, 1.0000002, 0.99999994)
 bones/7/position = Vector3(-3.7297643e-10, 0.004402768, 4.8081907e-09)
-bones/7/rotation = Quaternion(-0.10788022, 0.0031442272, -0.012794785, 0.99407667)
+bones/7/rotation = Quaternion(0.07388688, -0.002173931, 0.036077224, 0.9966115)
 bones/7/scale = Vector3(0.9999999, 1, 1)
 bones/8/position = Vector3(8.5926447e-11, 0.004204202, -4.7280415e-09)
 bones/8/rotation = Quaternion(-0.063901864, 0.063135564, 0.028827194, 0.9955398)
 bones/8/scale = Vector3(0.99999994, 0.9999998, 1)
 bones/10/position = Vector3(-0.0038132237, 0.0055860146, -0.0017404186)
-bones/10/rotation = Quaternion(-0.2579191, -0.1736137, 0.5711195, 0.7597096)
+bones/10/rotation = Quaternion(-0.2482845, -0.14778095, 0.61036676, 0.7375419)
 bones/10/scale = Vector3(1, 1.0000001, 1)
 bones/11/position = Vector3(3.0221556e-09, 0.007025025, 5.178218e-10)
-bones/11/rotation = Quaternion(0.08917999, 0.68827343, 0.1466317, 0.7048588)
+bones/11/rotation = Quaternion(0.08870589, 0.6879331, 0.14776905, 0.7050132)
 bones/11/scale = Vector3(1.0000001, 1.0000001, 0.99999994)
 bones/12/position = Vector3(-8.9345786e-10, 0.004402766, -2.8675085e-09)
-bones/12/rotation = Quaternion(-0.10788029, -0.0031441818, 0.012794729, 0.9940766)
+bones/12/rotation = Quaternion(0.07388683, 0.0021739658, -0.036077294, 0.9966115)
 bones/12/scale = Vector3(0.99999976, 0.9999997, 0.99999994)
 bones/13/position = Vector3(5.4228166e-10, 0.004204205, 3.4936862e-10)
 bones/13/rotation = Quaternion(-0.06390192, -0.063135564, -0.028827237, 0.9955398)
 bones/13/scale = Vector3(1, 1, 1.0000001)
-bones/15/position = Vector3(3.203466e-05, 0.0144846765, -0.0011234707)
+bones/15/position = Vector3(3.203466e-05, 0.014484681, -0.0011234711)
 bones/15/rotation = Quaternion(0.9996196, -0.012443873, -0.008295721, -0.023173423)
 
 [node name="AnimationTree" type="AnimationTree" parent="." index="2"]
@@ -91,5 +94,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 
 [node name="Sprite3D" parent="Health" index="0" instance=ExtResource("3_eqvic")]
 transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
+texture = SubResource("ViewportTexture_eqvic")
+max_hp = 20
 
 [connection signal="area_entered" from="Area3D" to="." method="_on_area_3d_area_entered"]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://c2vnvfxish6le"]
 
-[ext_resource type="PackedScene" uid="uid://bebroqxa8emyt" path="res://Models/FlyingDemon.fbx" id="1_y35ve"]
+[ext_resource type="PackedScene" uid="uid://d2h77xe3rg68r" path="res://Models/Entities/FlyingDemon.fbx" id="1_y35ve"]
 [ext_resource type="Script" uid="uid://cnk6lp2o1ebha" path="res://Scripts/flyingDemon.gd" id="2_yd520"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1r2f0"]

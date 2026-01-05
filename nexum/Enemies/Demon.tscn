@@ -1,6 +1,6 @@
 [gd_scene load_steps=15 format=3 uid="uid://bw7riqny21nc"]
 
-[ext_resource type="PackedScene" uid="uid://cw2nexykl1yus" path="res://Models/Demon.fbx" id="1_6nm76"]
+[ext_resource type="PackedScene" uid="uid://wm0sp5nxaj57" path="res://Models/Entities/Demon.fbx" id="1_6nm76"]
 [ext_resource type="Script" uid="uid://cq5p4jlej6uns" path="res://Scripts/demon.gd" id="2_v1ooq"]
 [ext_resource type="PackedScene" uid="uid://cxakgkyja58j3" path="res://Player/healthbar.tscn" id="3_3h252"]
 
@@ -43,6 +43,7 @@ transitions = ["Start", "walk", SubResource("AnimationNodeStateMachineTransition
 viewport_path = NodePath("SubViewport")
 
 [node name="Demon" instance=ExtResource("1_6nm76")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23856425, 0, 0)
 script = ExtResource("2_v1ooq")
 strength = 15.0
 

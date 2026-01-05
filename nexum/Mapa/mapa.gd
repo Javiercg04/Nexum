@@ -11,6 +11,17 @@ extends Node3D
 func _ready() -> void:
 #	zombie.player_target = player
 # 	demon.player_target = player
-	spawner.objetivo_jugador = player
-	spawner2.objetivo_jugador = player
+	spawner.player = player
+	#spawner2.player = player
 	pass # Replace with function body.
+
+func _process(delta: float):
+	var ruta = $CaminoGoeling
+	for path_follow : PathFollow3D in ruta.get_children():
+		var progress = path_follow.progress
+		path_follow.progress += 5 * delta
+		
+		if progress >= path_follow.progress:
+			for enemy in path_follow.get_children():
+				enemy.queue_free()
+			path_follow.queue_free()

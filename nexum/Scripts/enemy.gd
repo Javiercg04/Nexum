@@ -7,17 +7,15 @@ class_name Enemy
 @onready var anim_tree = $AnimationTree
 @onready var state_machine = anim_tree.get("parameters/playback")
 
-@export var speed = 2.0
+@export var speed = 4.0
+## Tipos de enemigos aceptados a 1/1/2026
+@export_enum("zombie", "Demon", "Goleling") var enemy_type: String = "zombie"
 @export var strength: float = 50.0
 @export var max_health: float = 100.0
 var health: float = 100.0
 @export var attack_cooldown: float = 1
 var onCooldowm: bool = false
-var can_take_damage: bool = true
-var damage_cooldown: float = 1
 var dying: bool = false
-
-signal is_die
 
 var player_target : Player = null
 
@@ -55,29 +53,26 @@ func die() -> void:
 	$CollisionShape3D.set_deferred("disabled", true)
 	
 	state_machine.travel("die")
+	GameData.add_kill_score(enemy_type)
 	
 	await get_tree().create_timer(2.0).timeout
 	drop_loot()
-	is_die.emit()
-	emit_signal("is_die")
+	GameData._enemigo_eliminado()
 	queue_free()
 
 func take_damage(damage: float):
 	print("attacked")
-	if can_take_damage:
-		var health_bar := $Health/Sprite3D
-		
-		if health_bar:
-			health_bar.take_damage(damage)
-		health -= damage
-		
-		if health <= 0:
-			die()
-			return
-		
-		can_take_damage = false
-		await get_tree().create_timer(damage_cooldown).timeout
-		can_take_damage = true
+	print(GameData.score)
+	
+	var health_bar := $Health/Sprite3D
+	
+	if health_bar:
+		health_bar.take_damage(damage)
+	health -= damage
+	
+	if health <= 0:
+		die()
+		return
 		
 		
 func drop_loot():

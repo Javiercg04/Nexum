@@ -1,0 +1,51 @@
+[gd_scene load_steps=6 format=3 uid="uid://b8adl1fbb02p7"]
+
+[ext_resource type="Script" uid="uid://l1y8tfmp7pad" path="res://Scripts/pickup.gd" id="1_ipsub"]
+[ext_resource type="Material" uid="uid://ctsj1alpvoldk" path="res://Weapons/RarityMaterials/lengendary.tres" id="4_lehiq"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_nre71"]
+radius = 1.2818133
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_pia5b"]
+emission_shape = 1
+emission_sphere_radius = 1.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.099999994
+scale_max = 0.29999998
+
+[sub_resource type="QuadMesh" id="QuadMesh_pia5b"]
+material = ExtResource("4_lehiq")
+
+[node name="PickupPistol" type="Area3D"]
+collision_mask = 9
+script = ExtResource("1_ipsub")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_nre71")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+light_color = Color(0.77157855, 0.74515843, 7.70092e-07, 1)
+light_energy = 100.0
+light_specular = 0.0
+light_cull_mask = 4294967294
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5012611, 0)
+pixel_size = 0.007
+billboard = 1
+text = "[E] Recoger Pistola
+"
+
+[node name="Particles" type="GPUParticles3D" parent="."]
+amount = 100
+lifetime = 1.5
+process_material = SubResource("ParticleProcessMaterial_pia5b")
+draw_pass_1 = SubResource("QuadMesh_pia5b")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

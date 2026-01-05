@@ -1,54 +1,51 @@
-[gd_scene load_steps=212 format=4 uid="uid://bts84bwus8t3s"]
+[gd_scene load_steps=209 format=4 uid="uid://bts84bwus8t3s"]
 
 [ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Mapa/mapa.gd" id="1_ytn6j"]
-[ext_resource type="PackedScene" uid="uid://6n06imtenp1l" path="res://Urban/grass.glb" id="5_r1glc"]
-[ext_resource type="PackedScene" uid="uid://difcttvwlc6oo" path="res://Urban/wall-fence.glb" id="6_0y4a5"]
-[ext_resource type="ArrayMesh" uid="uid://b1ry4hcxm0jmj" path="res://Builidings/OBJ format/window-brown-round-top.obj" id="9_p7scu"]
-[ext_resource type="PackedScene" uid="uid://mt38yhlvmb3x" path="res://Urban/road-asphalt-straight.glb" id="10_ais8c"]
-[ext_resource type="PackedScene" uid="uid://cqbf1m4y763v5" path="res://Urban/road-asphalt-damaged.glb" id="11_w6kiw"]
-[ext_resource type="ArrayMesh" uid="uid://clgshcnaukgok" path="res://Builidings/OBJ format/building-sample-tower-b.obj" id="12_13qcb"]
-[ext_resource type="PackedScene" uid="uid://cni1cf5rs7bqk" path="res://Urban/road-asphalt-center.glb" id="12_r1glc"]
-[ext_resource type="PackedScene" uid="uid://b65q5bugrptyd" path="res://Urban/road-asphalt-pavement.glb" id="12_yuqnf"]
-[ext_resource type="PackedScene" uid="uid://di0e2wbnnbau1" path="res://Urban/road-asphalt-corner-outer.glb" id="13_6q50m"]
-[ext_resource type="ArrayMesh" uid="uid://d1echdb8bkweu" path="res://Builidings/OBJ format/building-window-door-window-round.obj" id="13_dvkni"]
-[ext_resource type="PackedScene" uid="uid://bbrf1dvupknk3" path="res://Urban/road-asphalt-side.glb" id="14_3wkhs"]
-[ext_resource type="ArrayMesh" uid="uid://bmfx8j56q4hv6" path="res://Builidings/OBJ format/building-sample-tower-c.obj" id="14_ais8c"]
-[ext_resource type="ArrayMesh" uid="uid://ddmf7ukjp8cib" path="res://Builidings/OBJ format/building-sample-tower-d.obj" id="16_o2e3l"]
-[ext_resource type="ArrayMesh" uid="uid://cmul5dvw3on1m" path="res://Builidings/OBJ format/building-sample-house-b.obj" id="18_d0wet"]
-[ext_resource type="ArrayMesh" uid="uid://bnsg76pcatdmm" path="res://Builidings/OBJ format/building-sample-tower-a.obj" id="20_cq1ty"]
-[ext_resource type="ArrayMesh" uid="uid://dujy42wrffpyn" path="res://Builidings/OBJ format Industrial/building-t.obj" id="22_n80ku"]
-[ext_resource type="ArrayMesh" uid="uid://bcm28iv47ea7w" path="res://Builidings/OBJ format/building-window-awnings.obj" id="26_b2x0a"]
-[ext_resource type="ArrayMesh" uid="uid://c8cetwk0wg2mm" path="res://Builidings/OBJ format Industrial/building-k.obj" id="30_300hm"]
-[ext_resource type="ArrayMesh" uid="uid://dmanbncwk17ep" path="res://Builidings/OBJ format/building-window-wide.obj" id="30_pu1f6"]
-[ext_resource type="PackedScene" uid="uid://in65ctvwo2a6" path="res://Urban/road-asphalt-corner-inner.glb" id="31_6knc1"]
-[ext_resource type="ArrayMesh" uid="uid://c2cvs2mwf6fey" path="res://Builidings/OBJ format/building-corner-window-middle.obj" id="32_61waa"]
-[ext_resource type="ArrayMesh" uid="uid://bka7rmaxoci0b" path="res://Builidings/OBJ format/building-sample-house-a.obj" id="32_ais8c"]
-[ext_resource type="ArrayMesh" uid="uid://ddxgmpfkr0xy3" path="res://Builidings/OBJ format/building-steps-narrow.obj" id="34_yuqnf"]
-[ext_resource type="ArrayMesh" uid="uid://8uatcuidi1ph" path="res://Builidings/OBJ format/building-steps-wide.obj" id="35_6q50m"]
-[ext_resource type="ArrayMesh" uid="uid://dammlj6abf20r" path="res://Builidings/OBJ format cars/sedan.obj" id="36_3wkhs"]
-[ext_resource type="ArrayMesh" uid="uid://bgej1bcmjj4ip" path="res://Builidings/OBJ format Industrial/building-d.obj" id="36_p7scu"]
-[ext_resource type="ArrayMesh" uid="uid://cmppa54d70yue" path="res://Builidings/OBJ format Industrial/building-i.obj" id="37_ais8c"]
-[ext_resource type="ArrayMesh" uid="uid://b5g5td461hywi" path="res://Builidings/OBJ format cars/suv-luxury.obj" id="37_g7fgw"]
-[ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Shield/Scenes/bottle.tscn" id="38_13qcb"]
-[ext_resource type="ArrayMesh" uid="uid://d0527q026s0jf" path="res://Builidings/OBJ format cars/hatchback-sports.obj" id="38_o2e3l"]
-[ext_resource type="ArrayMesh" uid="uid://bhxnvay2wa2dn" path="res://Builidings/OBJ format Industrial/building-h.obj" id="38_w6kiw"]
-[ext_resource type="ArrayMesh" uid="uid://cpywohvqyra8o" path="res://Builidings/OBJ format cars/sedan-sports.obj" id="39_8pgc8"]
-[ext_resource type="ArrayMesh" uid="uid://cvgxo48cxhtr6" path="res://Builidings/OBJ format/building-sample-house-c.obj" id="39_yuqnf"]
-[ext_resource type="ArrayMesh" uid="uid://cp2iuulf5y8mk" path="res://Builidings/OBJ format cars/firetruck.obj" id="40_d0wet"]
-[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Healing/Scenes/apple.tscn" id="40_ytn6j"]
+[ext_resource type="PackedScene" uid="uid://doq4eor27xvcr" path="res://Urban/grass.glb" id="5_r1glc"]
+[ext_resource type="PackedScene" uid="uid://dgonrd3o7ri4l" path="res://Urban/wall-fence.glb" id="6_0y4a5"]
+[ext_resource type="ArrayMesh" uid="uid://ymjfov0irg13" path="res://Models/Map/OBJ format Houses/window-brown-round-top.obj" id="9_p7scu"]
+[ext_resource type="PackedScene" uid="uid://bu0kjoujgxsrs" path="res://Urban/road-asphalt-straight.glb" id="10_ais8c"]
+[ext_resource type="PackedScene" uid="uid://t3iytvp3vkte" path="res://Urban/road-asphalt-damaged.glb" id="11_w6kiw"]
+[ext_resource type="ArrayMesh" uid="uid://c6066na1fg3pl" path="res://Models/Map/OBJ format Houses/building-sample-tower-b.obj" id="12_13qcb"]
+[ext_resource type="PackedScene" uid="uid://byq12aqvchvnp" path="res://Urban/road-asphalt-center.glb" id="12_r1glc"]
+[ext_resource type="PackedScene" uid="uid://bx4dgib0pl25b" path="res://Urban/road-asphalt-pavement.glb" id="12_yuqnf"]
+[ext_resource type="PackedScene" uid="uid://b7xlrq8tgch78" path="res://Urban/road-asphalt-corner-outer.glb" id="13_6q50m"]
+[ext_resource type="ArrayMesh" uid="uid://bi1vmku4ftmm" path="res://Models/Map/OBJ format Houses/building-window-door-window-round.obj" id="13_dvkni"]
+[ext_resource type="PackedScene" uid="uid://d3d7ylr2rv3x5" path="res://Urban/road-asphalt-side.glb" id="14_3wkhs"]
+[ext_resource type="ArrayMesh" uid="uid://rkd3gn5jhefw" path="res://Models/Map/OBJ format Houses/building-sample-tower-c.obj" id="14_ais8c"]
+[ext_resource type="ArrayMesh" uid="uid://b7nkabct8lhqf" path="res://Models/Map/OBJ format Houses/building-sample-tower-d.obj" id="16_o2e3l"]
+[ext_resource type="ArrayMesh" uid="uid://ny2qr0qijpwf" path="res://Models/Map/OBJ format Houses/building-sample-house-b.obj" id="18_d0wet"]
+[ext_resource type="ArrayMesh" uid="uid://cf8hnagl5redx" path="res://Models/Map/OBJ format Houses/building-sample-tower-a.obj" id="20_cq1ty"]
+[ext_resource type="ArrayMesh" uid="uid://dujy42wrffpyn" path="res://Models/Map/OBJ format Industrial/building-t.obj" id="22_n80ku"]
+[ext_resource type="ArrayMesh" uid="uid://dyqb0nbytl4fn" path="res://Models/Map/OBJ format Houses/building-window-awnings.obj" id="26_b2x0a"]
+[ext_resource type="ArrayMesh" uid="uid://c8cetwk0wg2mm" path="res://Models/Map/OBJ format Industrial/building-k.obj" id="30_300hm"]
+[ext_resource type="ArrayMesh" uid="uid://but14tbejbs23" path="res://Models/Map/OBJ format Houses/building-window-wide.obj" id="30_pu1f6"]
+[ext_resource type="PackedScene" uid="uid://85fpxqgrdf86" path="res://Urban/road-asphalt-corner-inner.glb" id="31_6knc1"]
+[ext_resource type="ArrayMesh" uid="uid://18h2s4h10njn" path="res://Models/Map/OBJ format Houses/building-corner-window-middle.obj" id="32_61waa"]
+[ext_resource type="ArrayMesh" uid="uid://cjphu3h4j7pjv" path="res://Models/Map/OBJ format Houses/building-sample-house-a.obj" id="32_ais8c"]
+[ext_resource type="ArrayMesh" uid="uid://dqdwak3pnulnl" path="res://Models/Map/OBJ format Houses/building-steps-narrow.obj" id="34_yuqnf"]
+[ext_resource type="ArrayMesh" uid="uid://ctd8ex660yv76" path="res://Models/Map/OBJ format Houses/building-steps-wide.obj" id="35_6q50m"]
+[ext_resource type="ArrayMesh" uid="uid://dammlj6abf20r" path="res://Models/Map/OBJ format cars/sedan.obj" id="36_3wkhs"]
+[ext_resource type="ArrayMesh" uid="uid://bgej1bcmjj4ip" path="res://Models/Map/OBJ format Industrial/building-d.obj" id="36_p7scu"]
+[ext_resource type="ArrayMesh" uid="uid://cmppa54d70yue" path="res://Models/Map/OBJ format Industrial/building-i.obj" id="37_ais8c"]
+[ext_resource type="ArrayMesh" uid="uid://b5g5td461hywi" path="res://Models/Map/OBJ format cars/suv-luxury.obj" id="37_g7fgw"]
+[ext_resource type="ArrayMesh" uid="uid://d0527q026s0jf" path="res://Models/Map/OBJ format cars/hatchback-sports.obj" id="38_o2e3l"]
+[ext_resource type="ArrayMesh" uid="uid://bhxnvay2wa2dn" path="res://Models/Map/OBJ format Industrial/building-h.obj" id="38_w6kiw"]
+[ext_resource type="ArrayMesh" uid="uid://cpywohvqyra8o" path="res://Models/Map/OBJ format cars/sedan-sports.obj" id="39_8pgc8"]
+[ext_resource type="ArrayMesh" uid="uid://t0l2irupuvjq" path="res://Models/Map/OBJ format Houses/building-sample-house-c.obj" id="39_yuqnf"]
+[ext_resource type="ArrayMesh" uid="uid://cp2iuulf5y8mk" path="res://Models/Map/OBJ format cars/firetruck.obj" id="40_d0wet"]
 [ext_resource type="PackedScene" uid="uid://d0n4q68ji3nbs" path="res://Spawner/spawner.tscn" id="42_k6upi"]
-[ext_resource type="ArrayMesh" uid="uid://bgj3uwei1pt02" path="res://Builidings/OBJ format cars/police.obj" id="43_vg5ke"]
-[ext_resource type="PackedScene" uid="uid://djww6i5f17nlq" path="res://Urban/tree-shrub.glb" id="43_yrcgf"]
-[ext_resource type="ArrayMesh" uid="uid://boshwoyom281s" path="res://Builidings/OBJ format Building/stairs-open.obj" id="44_cq1ty"]
+[ext_resource type="ArrayMesh" uid="uid://bgj3uwei1pt02" path="res://Models/Map/OBJ format cars/police.obj" id="43_vg5ke"]
+[ext_resource type="PackedScene" uid="uid://8cg1p3vwe42l" path="res://Urban/tree-shrub.glb" id="43_yrcgf"]
+[ext_resource type="ArrayMesh" uid="uid://boshwoyom281s" path="res://Models/Map/OBJ format Building/stairs-open.obj" id="44_cq1ty"]
 [ext_resource type="PackedScene" uid="uid://beixlgwttya4" path="res://Weapons/PickUpScenes/PickupPistol.tscn" id="45_641qa"]
 [ext_resource type="PackedScene" uid="uid://bkj602i768fai" path="res://Weapons/PickUpScenes/PickupSMG.tscn" id="46_mj4mu"]
 [ext_resource type="PackedScene" uid="uid://bi1yt0256vjqi" path="res://Enemies/Goleling.tscn" id="47_v4sb4"]
 [ext_resource type="PackedScene" uid="uid://c30gf4o8m6rqk" path="res://Weapons/PickUpScenes/PickupShotgun.tscn" id="47_ygnwl"]
-[ext_resource type="Script" uid="uid://b3l0egs3hgcw4" path="res://Scripts/SpawnerMaestro.gd" id="48_k4ykr"]
 [ext_resource type="PackedScene" uid="uid://d0j3lxcoc0uxw" path="res://Enemies/enemy_factory.tscn" id="48_o40lc"]
 [ext_resource type="PackedScene" uid="uid://yfsiw2joiynp" path="res://Weapons/PickUpScenes/PickupRifle.tscn" id="48_v4sb4"]
 [ext_resource type="Script" uid="uid://ctvwfrrao0734" path="res://Mapa/path_follow_3d.gd" id="48_xxfo4"]
-[ext_resource type="PackedScene" uid="uid://b3mi2ylce8myy" path="res://Player/Player.tscn" id="59_yuqnf"]
+[ext_resource type="PackedScene" uid="uid://bu58yhy4w7b74" path="res://Player/Player.tscn" id="59_yuqnf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vnpk6"]
 size = Vector3(42.626114, 0.20361328, 60.834045)
@@ -587,7 +584,6 @@ shadow_mesh = SubResource("ArrayMesh_hjo8p")
 data = PackedVector3Array(0.5, 0, 0.5, -0.5, 0, -0.5, 0.5, 0, -0.5, -0.5, 0, -0.5, 0.5, 0, 0.5, -0.5, 0, 0.5, 0.5, 0, 0.5, -0.5, 0, -0.5, 0.5, 0, -0.5, -0.5, 0, -0.5, 0.5, 0, 0.5, -0.5, 0, 0.5)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k4ykr"]
-load_path = "res://.godot/imported/colormap.png-3a365e6fe51f5ac4e21277825b2f4604.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mra3v"]
 resource_name = "colormap"
@@ -2596,7 +2592,6 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -7.046, -1, -22.086)
 shape = SubResource("BoxShape3D_vnpk6")
 
 [node name="Player" parent="." instance=ExtResource("59_yuqnf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.803589, 0, -1.1718788)
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012035847, -0.013655186, 0.00023174286)
@@ -2616,6 +2611,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_w6kiw")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_w6kiw")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB2"]
+
 [node name="BuildingSampleTowerC" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 43.9361, 0, -48.06108)
 mesh = ExtResource("14_ais8c")
@@ -2626,6 +2626,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerC/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_yuqnf")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerC/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_yuqnf")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerC"]
+
 [node name="BuildingSampleTowerB" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 36.56185, 0, 50.75331)
 mesh = ExtResource("12_13qcb")
@@ -2635,6 +2640,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_641qa")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_641qa")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB"]
 
 [node name="emptyBuilding" type="Node" parent="NavigationRegion3D/Mapa/buildings"]
 
@@ -2648,6 +2658,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open3"]
+
 [node name="CollisionShape3D3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 7.637709, 0, 30.76805)
 mesh = SubResource("ArrayMesh_kxmwk")
@@ -2657,6 +2672,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D3"]
 
 [node name="wall-b-open7" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.90723, 0, 30.51588)
@@ -2668,6 +2688,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open7/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open7/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open7"]
+
 [node name="wall-b-open8" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 17.07871, 0, 21.19826)
 mesh = SubResource("ArrayMesh_kxmwk")
@@ -2677,6 +2702,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open8/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open8/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open8"]
 
 [node name="CollisionShape3D4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 7.741431, 9.917243, 30.69087)
@@ -2688,6 +2718,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D4/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D4"]
+
 [node name="CollisionShape3D2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.91362, 9.917243, 30.51377)
 mesh = SubResource("ArrayMesh_kxmwk")
@@ -2697,6 +2732,11 @@ skeleton = NodePath("../CollisionShape3D4")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/CollisionShape3D2"]
 
 [node name="wall-b-open9" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 7.637709, 9.917243, 21.55324)
@@ -2708,6 +2748,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open9/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open9/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open9"]
+
 [node name="wall-b-open5" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 17.15099, 9.917243, 21.35346)
 mesh = SubResource("ArrayMesh_kxmwk")
@@ -2717,6 +2762,51 @@ skeleton = NodePath("../wall-b-open9")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open5/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open5/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_f1ox6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding/wall-b-open5"]
+
+[node name="wall-b-open4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 7.637709, 0, 21.55324)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D5" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 7.637709, 0, 30.76805)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("")
+
+[node name="wall-b-open10" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.90723, 0, 30.51588)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("")
+
+[node name="wall-b-open11" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 17.07871, 0, 21.19826)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D6" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 7.741431, 9.917243, 30.69087)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D7" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.91362, 9.917243, 30.51377)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("../CollisionShape3D4")
+
+[node name="wall-b-open12" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 7.637709, 9.917243, 21.55324)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("")
+
+[node name="wall-b-open6" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/emptyBuilding"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 17.15099, 9.917243, 21.35346)
+mesh = SubResource("ArrayMesh_kxmwk")
+skeleton = NodePath("../wall-b-open9")
 
 [node name="building" type="Node" parent="NavigationRegion3D/Mapa/buildings"]
 
@@ -2730,6 +2820,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner6/StaticBody3D"]
 shape = SubResource("ConvexPolygonShape3D_ep22w")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner6/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_ep22w")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner6"]
+
 [node name="wall-a-corner7" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-4.37114e-07, 0, -10, 0, 10, 0, 10, 0, -4.37114e-07, 6.683074, 0, -8.682092)
 mesh = SubResource("ArrayMesh_2iaaw")
@@ -2739,6 +2834,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner7/StaticBody3D"]
 shape = SubResource("ConvexPolygonShape3D_ep22w")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner7/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_ep22w")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner7"]
 
 [node name="wall-a-corner8" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.68132, 0, -8.562452)
@@ -2750,6 +2850,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner8/StaticBody3D"]
 shape = SubResource("ConvexPolygonShape3D_ep22w")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner8/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_ep22w")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner8"]
+
 [node name="building-corner-window-middle3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 57.03, 0, 21.27)
 mesh = ExtResource("32_61waa")
@@ -2759,6 +2864,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/building-corner-window-middle3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_qllwn")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/building-corner-window-middle3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_qllwn")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/building-corner-window-middle3"]
 
 [node name="building-sample-tower-a4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 43.15179, 0, 21.3405)
@@ -2770,6 +2880,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/building-sample-tower-a4/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_kgg81")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/building-sample-tower-a4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_kgg81")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/building-sample-tower-a4"]
+
 [node name="building-window-wide3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 32.88853, 0, 21.29392)
 mesh = ExtResource("30_pu1f6")
@@ -2779,6 +2894,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/building-window-wide3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_bv5of")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/building-window-wide3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_bv5of")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/building-window-wide3"]
 
 [node name="wall-a-door3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 6.19, 0, -28.61151)
@@ -2790,6 +2910,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-door3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_63gni")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-door3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_63gni")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-door3"]
+
 [node name="wall-a-corner9" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 16.64537, 0, -18.61667)
 mesh = SubResource("ArrayMesh_2iaaw")
@@ -2799,6 +2924,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner9/StaticBody3D"]
 shape = SubResource("ConvexPolygonShape3D_ep22w")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner9/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_ep22w")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/wall-a-corner9"]
 
 [node name="RoadAsphaltPavement" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 11.68538, 9.85625, -13.64459)
@@ -2810,6 +2940,11 @@ skeleton = NodePath("../../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/RoadAsphaltPavement/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_mj4mu")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/RoadAsphaltPavement/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_mj4mu")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/RoadAsphaltPavement"]
+
 [node name="BuildingP" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 52.93537, 0.8006913, 51.77)
 mesh = SubResource("ArrayMesh_frnj1")
@@ -2819,6 +2954,11 @@ skeleton = NodePath("../../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/BuildingP/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_chl77")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/BuildingP/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_chl77")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/BuildingP"]
 
 [node name="BuildingT" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 54.19076, 0, 36.41)
@@ -2830,6 +2970,62 @@ skeleton = NodePath("../../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/BuildingT/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_x4lnf")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building/BuildingT/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_x4lnf")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building/BuildingT"]
+
+[node name="wall-a-corner10" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-10, 0, 1.509958e-06, 0, 10, 0, -1.509958e-06, 0, -10, 6.654959, 0, -18.80489)
+mesh = SubResource("ArrayMesh_2iaaw")
+skeleton = NodePath("")
+
+[node name="wall-a-corner11" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-4.37114e-07, 0, -10, 0, 10, 0, 10, 0, -4.37114e-07, 6.683074, 0, -8.682092)
+mesh = SubResource("ArrayMesh_2iaaw")
+skeleton = NodePath("")
+
+[node name="wall-a-corner12" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.68132, 0, -8.562452)
+mesh = SubResource("ArrayMesh_2iaaw")
+skeleton = NodePath("")
+
+[node name="building-corner-window-middle4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 57.03, 0, 21.27)
+skeleton = NodePath("")
+
+[node name="building-sample-tower-a5" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 43.15179, 0, 21.3405)
+skeleton = NodePath("")
+
+[node name="building-window-wide4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 32.88853, 0, 21.29392)
+skeleton = NodePath("")
+
+[node name="wall-a-door4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 6.19, 0, -28.61151)
+mesh = SubResource("ArrayMesh_7kmwb")
+skeleton = NodePath("")
+
+[node name="wall-a-corner13" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 16.64537, 0, -18.61667)
+mesh = SubResource("ArrayMesh_2iaaw")
+skeleton = NodePath("")
+
+[node name="RoadAsphaltPavement2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 11.68538, 9.85625, -13.64459)
+mesh = SubResource("ArrayMesh_d0ynm")
+skeleton = NodePath("../../../../..")
+
+[node name="BuildingP2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 52.93537, 0.8006913, 51.77)
+mesh = SubResource("ArrayMesh_frnj1")
+skeleton = NodePath("../../../../..")
+
+[node name="BuildingT2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings/building"]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 54.19076, 0, 36.41)
+skeleton = NodePath("../../../../..")
+
 [node name="building-sample-tower-d3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 6.404816, 0, -48.48617)
 mesh = ExtResource("16_o2e3l")
@@ -2839,6 +3035,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-tower-d3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_hwl4t")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-tower-d3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_hwl4t")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-tower-d3"]
 
 [node name="building-sample-house-b3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -23.3, 0, -11.85)
@@ -2850,6 +3051,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-house-b3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_6fx6e")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-house-b3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_6fx6e")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-sample-house-b3"]
+
 [node name="window-brown-round-top2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 46.31965, 0, -4.303601)
 mesh = ExtResource("9_p7scu")
@@ -2859,6 +3065,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/window-brown-round-top2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_a856y")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/window-brown-round-top2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_a856y")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/window-brown-round-top2"]
 
 [node name="detail-bench2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, 44.39, 0, -40.79)
@@ -2870,6 +3081,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/detail-bench2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_ty51r")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/detail-bench2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_ty51r")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/detail-bench2"]
+
 [node name="CollisionShape3D3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -23.33, 0, 20.63)
 mesh = ExtResource("20_cq1ty")
@@ -2879,6 +3095,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_e61r6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_e61r6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D3"]
 
 [node name="CollisionShape3D" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 7.105192, 0, 41.58575)
@@ -2890,6 +3111,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_kqg4e")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_kqg4e")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/CollisionShape3D"]
+
 [node name="detail-dumpster-open2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 17.18, 0, -26.83)
 mesh = SubResource("ArrayMesh_kq5bq")
@@ -2899,6 +3125,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/detail-dumpster-open2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_h68s1")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/detail-dumpster-open2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_h68s1")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/detail-dumpster-open2"]
 
 [node name="BuildingWindowAwnings" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.67, 0, 51.5752)
@@ -2910,6 +3141,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_ygnwl")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_ygnwl")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings"]
+
 [node name="BuildingK" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -24.1, 0.3384554, 51.85923)
 mesh = ExtResource("30_300hm")
@@ -2919,6 +3155,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingK/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_aqegj")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingK/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_aqegj")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingK"]
 
 [node name="BuildingM" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -68.60804, 0, 22.97)
@@ -2930,6 +3171,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingM/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_081a8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingM/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_081a8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingM"]
+
 [node name="BuildingSampleTowerD" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -72.02769, 0, 50.41441)
 mesh = ExtResource("16_o2e3l")
@@ -2939,6 +3185,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerD/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8srjf")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerD/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8srjf")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerD"]
 
 [node name="BuildingSampleHouseA" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -61.08, 0, 45.23485)
@@ -2950,6 +3201,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseA/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_2y4xd")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseA/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_2y4xd")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseA"]
+
 [node name="BuildingA" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, -44.01, 0, 49.3547)
 mesh = SubResource("ArrayMesh_300hm")
@@ -2959,6 +3215,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingA/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_7pged")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingA/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_7pged")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingA"]
 
 [node name="BuildingStepsNarrow" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, -72.40051, 0, 36.88605)
@@ -2970,6 +3231,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsNarrow/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8kw2d")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsNarrow/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8kw2d")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsNarrow"]
+
 [node name="BuildingWindowAwnings2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -22.75878, 0, 41.04876)
 mesh = ExtResource("26_b2x0a")
@@ -2979,6 +3245,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_b444q")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_b444q")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingWindowAwnings2"]
 
 [node name="BuildingStepsWide" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -22.3239, 0, 30.54075)
@@ -2990,6 +3261,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_pu1f6")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_pu1f6")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingStepsWide"]
+
 [node name="BuildingD" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -70.88969, 0, -8.184968)
 mesh = ExtResource("36_p7scu")
@@ -2999,6 +3275,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingD/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_6q50m")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingD/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_6q50m")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingD"]
 
 [node name="BuildingI" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -69.90157, 0.8233464, -22.51616)
@@ -3010,6 +3291,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingI/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_3wkhs")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingI/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_3wkhs")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingI"]
+
 [node name="BuildingH" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -73.51312, 0, -42.58)
 mesh = ExtResource("38_w6kiw")
@@ -3019,6 +3305,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingH/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_g7fgw")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingH/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_g7fgw")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingH"]
 
 [node name="BuildingSampleHouseC" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -39.84957, 0, -13.15142)
@@ -3030,6 +3321,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseC/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_o2e3l")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseC/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_o2e3l")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleHouseC"]
+
 [node name="building-window-wide3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 32.36911, 0, -48.13532)
 mesh = ExtResource("30_pu1f6")
@@ -3039,6 +3335,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-window-wide3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_bv5of")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-window-wide3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_bv5of")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-window-wide3"]
 
 [node name="BuildingSampleTowerB3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 19.22672, 0, -48.07856)
@@ -3050,6 +3351,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_641qa")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_641qa")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingSampleTowerB3"]
+
 [node name="building-corner-window-middle3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 7.115064, 0, 51.08807)
 mesh = ExtResource("32_61waa")
@@ -3059,6 +3365,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-corner-window-middle3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_qllwn")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/building-corner-window-middle3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_qllwn")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/building-corner-window-middle3"]
 
 [node name="BuildingA2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -28.88, 0, -46.98)
@@ -3070,6 +3381,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingA2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_d0wet")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingA2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_d0wet")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingA2"]
+
 [node name="BuildingP" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -49.73694, 0.602794, -50.10442)
 mesh = SubResource("ArrayMesh_frnj1")
@@ -3079,6 +3395,133 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingP/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_vg5ke")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/buildings/BuildingP/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_vg5ke")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/buildings/BuildingP"]
+
+[node name="BuildingSampleTowerB4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, 56.34987, 0, -48.54499)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingSampleTowerC2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 43.9361, 0, -48.06108)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingSampleTowerB5" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 36.56185, 0, 50.75331)
+skeleton = NodePath("../../../..")
+
+[node name="emptyBuilding2" type="Node" parent="NavigationRegion3D/Mapa/buildings"]
+
+[node name="building2" type="Node" parent="NavigationRegion3D/Mapa/buildings"]
+
+[node name="building-sample-tower-d4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 6.404816, 0, -48.48617)
+skeleton = NodePath("")
+
+[node name="building-sample-house-b4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -23.3, 0, -11.85)
+skeleton = NodePath("")
+
+[node name="window-brown-round-top3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 46.31965, 0, -4.303601)
+skeleton = NodePath("")
+
+[node name="detail-bench3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, 44.39, 0, -40.79)
+mesh = SubResource("ArrayMesh_dvkni")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -23.33, 0, 20.63)
+skeleton = NodePath("")
+
+[node name="CollisionShape3D2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 7.105192, 0, 41.58575)
+skeleton = NodePath("")
+
+[node name="detail-dumpster-open3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 17.18, 0, -26.83)
+mesh = SubResource("ArrayMesh_kq5bq")
+skeleton = NodePath("")
+
+[node name="BuildingWindowAwnings3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.67, 0, 51.5752)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingK2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -24.1, 0.3384554, 51.85923)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingM2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -68.60804, 0, 22.97)
+mesh = SubResource("ArrayMesh_n80ku")
+skeleton = NodePath("../../../..")
+
+[node name="BuildingSampleTowerD2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -72.02769, 0, 50.41441)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingSampleHouseA2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -61.08, 0, 45.23485)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingA3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, -44.01, 0, 49.3547)
+mesh = SubResource("ArrayMesh_300hm")
+skeleton = NodePath("../../../..")
+
+[node name="BuildingStepsNarrow2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, -72.40051, 0, 36.88605)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingWindowAwnings4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -22.75878, 0, 41.04876)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingStepsWide2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -22.3239, 0, 30.54075)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingD2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -70.88969, 0, -8.184968)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingI2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -69.90157, 0.8233464, -22.51616)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingH2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, 10, 0, 10, 0, -10, 0, -4.371139e-07, -73.51312, 0, -42.58)
+skeleton = NodePath("../../../..")
+
+[node name="BuildingSampleHouseC2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -39.84957, 0, -13.15142)
+skeleton = NodePath("../../../..")
+
+[node name="building-window-wide4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 32.36911, 0, -48.13532)
+skeleton = NodePath("")
+
+[node name="BuildingSampleTowerB6" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-10, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -10, 19.22672, 0, -48.07856)
+skeleton = NodePath("../../../..")
+
+[node name="building-corner-window-middle4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 7.115064, 0, 51.08807)
+skeleton = NodePath("")
+
+[node name="BuildingA4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -28.88, 0, -46.98)
+mesh = SubResource("ArrayMesh_300hm")
+skeleton = NodePath("../../../..")
+
+[node name="BuildingP2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/buildings"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -49.73694, 0.602794, -50.10442)
+mesh = SubResource("ArrayMesh_frnj1")
+skeleton = NodePath("../../../..")
 
 [node name="Cars" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -3092,6 +3535,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Sedan2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_26wu8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Sedan2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_26wu8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Sedan2"]
+
 [node name="SuvLuxury" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -43.3655, 0, 32.22966)
 mesh = ExtResource("37_g7fgw")
@@ -3101,6 +3549,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/SuvLuxury/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_61waa")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/SuvLuxury/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_61waa")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/SuvLuxury"]
 
 [node name="HatchbackSports" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -48.90916, 0, 32.19296)
@@ -3112,6 +3565,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/HatchbackSports/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_4wp1o")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/HatchbackSports/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4wp1o")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/HatchbackSports"]
+
 [node name="SedanSports" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(-1.532089, 0, 1.285575, 0, 2, 0, -1.285575, 0, -1.532089, -48.70719, 0, 18.88843)
 mesh = ExtResource("39_8pgc8")
@@ -3121,6 +3579,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/SedanSports/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_lnkr3")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/SedanSports/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_lnkr3")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/SedanSports"]
 
 [node name="Firetruck" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(-0.2437386, 0, 1.985092, 0, 2, 0, -1.985092, 0, -0.2437386, -87.81019, 0, 13.51)
@@ -3132,6 +3595,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Firetruck/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_6qp0a")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Firetruck/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_6qp0a")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Firetruck"]
+
 [node name="truck-green3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(-5, 0, 7.54979e-07, 0, 5, 0, -7.54979e-07, 0, -5, -11.32, 0, -26.98)
 mesh = SubResource("ArrayMesh_k4ykr")
@@ -3141,6 +3609,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/truck-green3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_b4wox")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/truck-green3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_b4wox")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/truck-green3"]
 
 [node name="TruckGrey" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(1.953655, 0, 4.602524, 0, 5, 0, -4.602524, 0, 1.953655, 17.64, 0, 67.47508)
@@ -3152,6 +3625,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/TruckGrey/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_v4sb4")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/TruckGrey/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_v4sb4")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/TruckGrey"]
+
 [node name="Police" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -47.24, 0, 4.785432)
 mesh = ExtResource("43_vg5ke")
@@ -3162,6 +3640,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Police/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_deddi")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Police/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_deddi")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Police"]
+
 [node name="Sedan" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
 transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, -56.79195, 0, 23.54441)
 mesh = ExtResource("36_3wkhs")
@@ -3171,6 +3654,49 @@ skeleton = NodePath("../../buildings/BuildingSampleTowerD/StaticBody3D")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Sedan/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_y06e3")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Cars/Sedan/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_y06e3")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Cars/Sedan"]
+
+[node name="Sedan3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -37.89753, 0, 32.54071)
+skeleton = NodePath("../../../..")
+
+[node name="SuvLuxury2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -43.3655, 0, 32.22966)
+skeleton = NodePath("../../../..")
+
+[node name="HatchbackSports2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -48.90916, 0, 32.19296)
+skeleton = NodePath("../../../..")
+
+[node name="SedanSports2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(-1.532089, 0, 1.285575, 0, 2, 0, -1.285575, 0, -1.532089, -48.70719, 0, 18.88843)
+skeleton = NodePath("../../../..")
+
+[node name="Firetruck2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(-0.2437386, 0, 1.985092, 0, 2, 0, -1.985092, 0, -0.2437386, -87.81019, 0, 13.51)
+skeleton = NodePath("../../../..")
+
+[node name="truck-green4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(-5, 0, 7.54979e-07, 0, 5, 0, -7.54979e-07, 0, -5, -11.32, 0, -26.98)
+mesh = SubResource("ArrayMesh_k4ykr")
+skeleton = NodePath("")
+
+[node name="TruckGrey2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(1.953655, 0, 4.602524, 0, 5, 0, -4.602524, 0, 1.953655, 17.64, 0, 67.47508)
+mesh = SubResource("ArrayMesh_yuqnf")
+skeleton = NodePath("../../../..")
+
+[node name="Police2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -47.24, 0, 4.785432)
+skeleton = NodePath("../../../..")
+
+[node name="Sedan4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Cars"]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, -56.79195, 0, 23.54441)
+skeleton = NodePath("../../buildings/BuildingSampleTowerD/StaticBody3D")
 
 [node name="Steps" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -3184,6 +3710,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_ttfrd")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_ttfrd")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen"]
+
 [node name="StairsOpen2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Steps"]
 transform = Transform3D(-1.967012e-07, 0, 4.5, 0, 4.5, 0, -4.5, 0, -1.967012e-07, -29.52423, 0, -38.05723)
 mesh = ExtResource("44_cq1ty")
@@ -3193,6 +3724,19 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_ttfrd")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_ttfrd")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Steps/StairsOpen2"]
+
+[node name="StairsOpen3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Steps"]
+transform = Transform3D(-4, 0, -6.039832e-07, 0, 4, 0, 6.039832e-07, 0, -4, 24.82, 0, 25.42)
+skeleton = NodePath("../../../..")
+
+[node name="StairsOpen4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Steps"]
+transform = Transform3D(-1.967012e-07, 0, 4.5, 0, 4.5, 0, -4.5, 0, -1.967012e-07, -29.52423, 0, -38.05723)
+skeleton = NodePath("../../../..")
 
 [node name="lightTraffic" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -3206,6 +3750,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/lightTraffic/detail-light-traffic4/StaticBody3D"]
 shape = SubResource("ConvexPolygonShape3D_1d36f")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/lightTraffic/detail-light-traffic4/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_1d36f")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/lightTraffic/detail-light-traffic4"]
+
 [node name="detail-light-traffic3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/lightTraffic"]
 transform = Transform3D(-4.371139e-07, 0, -9.999999, 0, 10, 0, 9.999999, 0, -4.371139e-07, -13.40896, 0, -4.37076)
 mesh = SubResource("ArrayMesh_6q50m")
@@ -3215,6 +3764,21 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/lightTraffic/detail-light-traffic3/StaticBody3D"]
 shape = SubResource("ConvexPolygonShape3D_1d36f")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/lightTraffic/detail-light-traffic3/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_1d36f")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/lightTraffic/detail-light-traffic3"]
+
+[node name="detail-light-traffic5" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/lightTraffic"]
+transform = Transform3D(-9.999999, 0, -1.509958e-06, 0, 10, 0, 1.509958e-06, 0, -9.999999, -0.5010521, 0, -0.9509778)
+mesh = SubResource("ArrayMesh_6q50m")
+skeleton = NodePath("")
+
+[node name="detail-light-traffic6" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/lightTraffic"]
+transform = Transform3D(-4.371139e-07, 0, -9.999999, 0, 10, 0, 9.999999, 0, -4.371139e-07, -13.40896, 0, -4.37076)
+mesh = SubResource("ArrayMesh_6q50m")
+skeleton = NodePath("")
 
 [node name="Obstacles" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -3228,6 +3792,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/detail-barrier-type-a3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_rdhia")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/detail-barrier-type-a3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_rdhia")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Obstacles/detail-barrier-type-a3"]
+
 [node name="CollisionShape3D2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Obstacles"]
 transform = Transform3D(9.233041, 0, -3.840697, 0, 10, 0, 3.840697, 0, 9.233041, -19.27096, 0, 4.679141)
 mesh = SubResource("ArrayMesh_o2e3l")
@@ -3237,6 +3806,11 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/CollisionShape3D2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_160sr")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/CollisionShape3D2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_160sr")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Obstacles/CollisionShape3D2"]
 
 [node name="DetailBricksTypeB" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Obstacles"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.42875, 0, 21.70456)
@@ -3248,6 +3822,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/DetailBricksTypeB/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_xxfo4")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/DetailBricksTypeB/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_xxfo4")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Obstacles/DetailBricksTypeB"]
+
 [node name="WallStepsTypeA" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Obstacles"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 26.62466, 0, 46.15277)
 mesh = SubResource("ArrayMesh_d0wet")
@@ -3257,6 +3836,31 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/WallStepsTypeA/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_o40lc")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Obstacles/WallStepsTypeA/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_o40lc")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Obstacles/WallStepsTypeA"]
+
+[node name="detail-barrier-type-a4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Obstacles"]
+transform = Transform3D(2.795964, 0, 4.145187, 0, 5, 0, -4.145187, 0, 2.795964, 3.957529, 0, 7.018329)
+mesh = SubResource("ArrayMesh_g7fgw")
+skeleton = NodePath("")
+
+[node name="CollisionShape3D3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Obstacles"]
+transform = Transform3D(9.233041, 0, -3.840697, 0, 10, 0, 3.840697, 0, 9.233041, -19.27096, 0, 4.679141)
+mesh = SubResource("ArrayMesh_o2e3l")
+skeleton = NodePath("")
+
+[node name="DetailBricksTypeB2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Obstacles"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 16.42875, 0, 21.70456)
+mesh = SubResource("ArrayMesh_8pgc8")
+skeleton = NodePath("../../../..")
+
+[node name="WallStepsTypeA2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Obstacles"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 26.62466, 0, 46.15277)
+mesh = SubResource("ArrayMesh_d0wet")
+skeleton = NodePath("../../../..")
 
 [node name="Tree" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -3279,6 +3883,11 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Tree/tree-park-pine-large3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_wsgjb")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Tree/tree-park-pine-large3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_wsgjb")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Tree/tree-park-pine-large3"]
+
 [node name="tree-park-large3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Tree"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 54.45, 0, -21)
 mesh = SubResource("ArrayMesh_x4lnf")
@@ -3288,6 +3897,30 @@ skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Tree/tree-park-large3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_jwlt2")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Tree/tree-park-large3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_jwlt2")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Tree/tree-park-large3"]
+
+[node name="tree-shrub5" parent="NavigationRegion3D/Mapa/Tree" instance=ExtResource("43_yrcgf")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 32.75014, 0, -40.6296)
+
+[node name="tree-shrub6" parent="NavigationRegion3D/Mapa/Tree" instance=ExtResource("43_yrcgf")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 25.3915, 0, -40.71886)
+
+[node name="tree-shrub7" parent="NavigationRegion3D/Mapa/Tree" instance=ExtResource("43_yrcgf")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 29.42092, 0, -40.78406)
+
+[node name="tree-park-pine-large4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Tree"]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 31.71873, 1.018066, -18.67)
+mesh = SubResource("ArrayMesh_cq1ty")
+skeleton = NodePath("")
+
+[node name="tree-park-large4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Tree"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 54.45, 0, -21)
+mesh = SubResource("ArrayMesh_x4lnf")
+skeleton = NodePath("")
 
 [node name="Breach" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -3301,6 +3934,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Breach/DetailBeam/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_k4ykr")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Breach/DetailBeam/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_k4ykr")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Breach/DetailBeam"]
+
 [node name="DetailBeam2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Breach"]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 9.335046, 7.508909, 0.9949857)
 mesh = SubResource("ArrayMesh_aqegj")
@@ -3309,6 +3947,20 @@ mesh = SubResource("ArrayMesh_aqegj")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Breach/DetailBeam2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_k4ykr")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Breach/DetailBeam2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_k4ykr")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Breach/DetailBeam2"]
+
+[node name="DetailBeam3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Breach"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 9.335046, 7.508909, 12.66526)
+mesh = SubResource("ArrayMesh_aqegj")
+skeleton = NodePath("../../../..")
+
+[node name="DetailBeam4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Breach"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 9.335046, 7.508909, 0.9949857)
+mesh = SubResource("ArrayMesh_aqegj")
 
 [node name="Alley" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -3322,6 +3974,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted"]
+
 [node name="WallAFlatPainted2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -74.362, 0, -30.46755)
 mesh = SubResource("ArrayMesh_081a8")
@@ -3331,6 +3988,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted2/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted2"]
 
 [node name="WallAFlatPainted3" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -66.75204, 0, -25.41513)
@@ -3342,6 +4004,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted3/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted3"]
+
 [node name="WallAFlatPainted4" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -32.91675)
 mesh = SubResource("ArrayMesh_081a8")
@@ -3351,6 +4018,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted4/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted4"]
 
 [node name="WallAFlatPainted5" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -37.84717)
@@ -3362,6 +4034,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted5/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted5/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted5"]
+
 [node name="WallAFlatPainted6" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -42.80899)
 mesh = SubResource("ArrayMesh_081a8")
@@ -3371,6 +4048,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted6/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted6/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted6"]
 
 [node name="WallAFlatPainted7" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -47.76099)
@@ -3382,6 +4064,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted7/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted7/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted7"]
+
 [node name="WallAFlatPainted8" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -51.65675)
 mesh = SubResource("ArrayMesh_081a8")
@@ -3391,6 +4078,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted8/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted8/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted8"]
 
 [node name="WallAFlatPainted9" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, 5, 0, 5, 0, -5, 0, -2.185569e-07, -57.4483, 0, -42.86958)
@@ -3402,6 +4094,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted9/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted9/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted9"]
+
 [node name="WallAFlatPainted10" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, 5, 0, 5, 0, -5, 0, -2.185569e-07, -57.4483, 0, -37.9592)
 mesh = SubResource("ArrayMesh_081a8")
@@ -3411,6 +4108,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted10/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted10/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted10"]
 
 [node name="WallAFlatPainted11" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-2.185569e-07, 0, 5, 0, 5, 0, -5, 0, -2.185569e-07, -57.4483, 0, -32.94219)
@@ -3422,6 +4124,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted11/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted11/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted11"]
+
 [node name="WallAFlatPainted12" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -54.90004, 0, -30.46755)
 mesh = SubResource("ArrayMesh_081a8")
@@ -3431,6 +4138,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted12/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted12/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted12"]
 
 [node name="WallAFlatPainted13" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -49.95021, 0, -30.46755)
@@ -3442,6 +4154,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted13/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted13/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted13"]
+
 [node name="WallAFlatPainted14" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -45.00792, 0, -30.46755)
 mesh = SubResource("ArrayMesh_081a8")
@@ -3451,6 +4168,11 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted14/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted14/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted14"]
 
 [node name="WallAFlatPainted15" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -36.58494, 0, -30.46755)
@@ -3462,6 +4184,11 @@ skeleton = NodePath("../../../..")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted15/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_8pgc8")
 
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted15/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_8pgc8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallAFlatPainted15"]
+
 [node name="WallBrokenTypeA" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -40.53, 0, -30.645)
 mesh = SubResource("ArrayMesh_8srjf")
@@ -3471,6 +4198,91 @@ skeleton = NodePath("../../../..")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallBrokenTypeA/StaticBody3D"]
 shape = SubResource("ConcavePolygonShape3D_cq1ty")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/Mapa/Alley/WallBrokenTypeA/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_cq1ty")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="NavigationRegion3D/Mapa/Alley/WallBrokenTypeA"]
+
+[node name="WallAFlatPainted16" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -63.62347, 0, -30.46755)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted17" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -74.362, 0, -30.46755)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted18" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -66.75204, 0, -25.41513)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted19" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -32.91675)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted20" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -37.84717)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted21" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -42.80899)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted22" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -47.76099)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted23" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, -5, 0, 5, 0, 5, 0, -2.185569e-07, -61.20213, 0, -51.65675)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted24" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, 5, 0, 5, 0, -5, 0, -2.185569e-07, -57.4483, 0, -42.86958)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted25" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, 5, 0, 5, 0, -5, 0, -2.185569e-07, -57.4483, 0, -37.9592)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted26" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-2.185569e-07, 0, 5, 0, 5, 0, -5, 0, -2.185569e-07, -57.4483, 0, -32.94219)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted27" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -54.90004, 0, -30.46755)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted28" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -49.95021, 0, -30.46755)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted29" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -45.00792, 0, -30.46755)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallAFlatPainted30" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(-5, 0, -7.54979e-07, 0, 5, 0, 7.54979e-07, 0, -5, -36.58494, 0, -30.46755)
+mesh = SubResource("ArrayMesh_081a8")
+skeleton = NodePath("../../../..")
+
+[node name="WallBrokenTypeA2" type="MeshInstance3D" parent="NavigationRegion3D/Mapa/Alley"]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -40.53, 0, -30.645)
+mesh = SubResource("ArrayMesh_8srjf")
+skeleton = NodePath("../../../..")
 
 [node name="grass" type="Node" parent="NavigationRegion3D/Mapa"]
 
@@ -4052,30 +4864,60 @@ transform = Transform3D(-4.371139e-07, 0, -10, 0, 10, 0, 10, 0, -4.371139e-07, 6
 [node name="road-asphalt-straight64" parent="NavigationRegion3D/Mapa/road" instance=ExtResource("10_ais8c")]
 transform = Transform3D(-4.371139e-07, 0, 9.999999, 0, 10, 0, -9.999999, 0, -4.371139e-07, 71.17693, 0, -48.98171)
 
-[node name="Bottle" parent="NavigationRegion3D" instance=ExtResource("38_13qcb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.185371, 0.40286732, 31.568804)
+[node name="buildings2" type="Node" parent="NavigationRegion3D/Mapa"]
 
-[node name="Apple" parent="NavigationRegion3D" instance=ExtResource("40_ytn6j")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.902018, 0.04129529, 18.439665)
+[node name="Cars2" type="Node" parent="NavigationRegion3D/Mapa"]
+
+[node name="Steps2" type="Node" parent="NavigationRegion3D/Mapa"]
+
+[node name="lightTraffic2" type="Node" parent="NavigationRegion3D/Mapa"]
+
+[node name="Obstacles2" type="Node" parent="NavigationRegion3D/Mapa"]
+
+[node name="Tree2" type="Node" parent="NavigationRegion3D/Mapa"]
+
+[node name="Breach2" type="Node" parent="NavigationRegion3D/Mapa"]
+
+[node name="Alley2" type="Node" parent="NavigationRegion3D/Mapa"]
 
 [node name="PickupPistol" parent="." instance=ExtResource("45_641qa")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.08125, 1.7330117, 3.7125187)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.081, 1.5, 3.713)
 collision_mask = 9
+weapon_type = null
+rarity = null
+rotation_speed = null
+float_amplitude = null
+float_speed = null
+lifetime = null
 
 [node name="PickupSMG" parent="." instance=ExtResource("46_mj4mu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1695485, 1.0552006, 5.2530947)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.17, 1.5, 5.253)
 collision_layer = 15
 weapon_type = "subfusil"
+rarity = null
+rotation_speed = null
+float_amplitude = null
+float_speed = null
+lifetime = null
 
 [node name="PickupShotgun" parent="." instance=ExtResource("47_ygnwl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.644638, 1.8390918, 10.464311)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.645, 1.5, 10.464)
 collision_mask = 15
 weapon_type = "escopeta"
+rarity = null
+rotation_speed = null
+float_amplitude = null
+float_speed = null
+lifetime = null
 
 [node name="PickupRifle" parent="." instance=ExtResource("48_v4sb4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9111512, 1.4260969, 0)
 weapon_type = "fusil"
 rarity = "epica"
+rotation_speed = null
+float_amplitude = null
+float_speed = null
+lifetime = null
 
 [node name="CaminoGoeling" type="Path3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.130135, 0, 6.863161)
@@ -4095,22 +4937,12 @@ script = ExtResource("48_xxfo4")
 
 [node name="EnemyFactory" parent="." instance=ExtResource("48_o40lc")]
 
-[node name="Spawner" parent="." node_paths=PackedStringArray("enemigos", "pathfollow") instance=ExtResource("42_k6upi")]
+[node name="Spawner" parent="." node_paths=PackedStringArray("pathfollow") instance=ExtResource("42_k6upi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.774284, -1.5496368, 6.1641912)
-script = ExtResource("48_k4ykr")
-enemigos = NodePath("../EnemyFactory")
 goeling = ExtResource("47_v4sb4")
-MAX_ENEMIGOS = 2
 pathfollow = NodePath("../CaminoGoeling/PathFollow3D")
 
-[node name="Spawner2" parent="." node_paths=PackedStringArray("enemigos", "pathfollow") instance=ExtResource("42_k6upi")]
+[node name="Spawner2" parent="." node_paths=PackedStringArray("pathfollow") instance=ExtResource("42_k6upi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.224962, 0, -17.141499)
-script = ExtResource("48_k4ykr")
-enemigos = NodePath("../EnemyFactory")
 goeling = ExtResource("47_v4sb4")
-MAX_ENEMIGOS = 1
 pathfollow = NodePath("../CaminoGoeling2/PathFollow3D")
-
-[connection signal="body_exited" from="PickupPistol" to="PickupPistol" method="_on_body_exited"]
-[connection signal="body_exited" from="PickupSMG" to="PickupSMG" method="_on_body_exited"]
-[connection signal="body_exited" from="PickupShotgun" to="PickupShotgun" method="_on_body_exited"]

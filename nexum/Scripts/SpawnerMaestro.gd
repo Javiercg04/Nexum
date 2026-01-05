@@ -1,80 +1,73 @@
 extends Node3D
 class_name SpawnerMaestro
 
-@export var enemigos: EnemyFactory
+@export var enemy_factory: EnemyFactory
 @export var goeling: PackedScene 
-@export var radio_spawn: float = 2.0
-@export var MAX_ENEMIGOS: int = 5
-@export var pathfollow: PathFollow3D = null
+@export var spawn_radius: float = 2.0
+@export var path: Path3D = null
 
-var primera_escena: bool = true
-var objetivo_jugador : Player = null
-var contar_vivos: int = 0
-
-#var numero_ronda: int = 0
-
+var player : Player = null
 
 func _ready() -> void:
 	# Conectamos el timer por código (o hazlo por el editor si prefieres)
 	$Timer.start()
-	$Timer.timeout.connect(spawnear_enemigo)
+	$Timer.timeout.connect(spawn_enemy)
 
 
-func spawnear_enemigo():
+func spawn_enemy():
 	#Comprueba si el arbol esta en la escena
 	if not is_inside_tree() || not GameData._solicitar_spawn():
 		return
 	
 	#Importante para controlar el número de enemigos 
-	if contar_vivos >= MAX_ENEMIGOS:
+	if GameData.current_enemies >= GameData.MAX_ENEMIES:
 		return
 	
-	var type: String
-	#Para la alternancia entre enemigos:
-	if primera_escena: 
-		type = "zombie" 
-		primera_escena = false
-	else: 
-		type = "demon"
-		primera_escena = true
+	if enemy_factory:
+		
+		var type: String
 
-	var nuevo_enemigo = enemigos.select_enemy(type)
+		var rand = (randi() % 2)
+		if rand == 0:
+			type = "zombie"
+		else:
+			type = "demon"
+			
+		var new_enemy = enemy_factory.select_enemy(type)
 	
-	#var nuevo_enemigo = enemigos.select_enemy(enemigo_por_rondas())
+		if player:
+			new_enemy.player_target = player
 	
-	if  goeling == null:
-		return
-	#var nuevo_enemigo = enemigo_a_instanciar.instantiate()
-	var enemigo_path_follow = goeling.instantiate()
-	#Si no es null, debemos decirle únicamente a zombies y demons que vayan a por el jugador.
-	if objetivo_jugador:
-		nuevo_enemigo.player_target = objetivo_jugador
+		if get_parent():
+			var spawn_position = _obtener_posicion()
+		
+			if spawn_position == null:
+				print("No se pudo encontrar una posición válida de spawn")
+				return
+				
+			get_parent().add_child.call_deferred(new_enemy)
+			
+			new_enemy.global_position = spawn_position
+			
+			GameData.current_enemies += 1
+			
 	
-	#Obtenemos el padre del nodo para conseguir generarle un hijo
-	#Problema que me ha dado si una escena no está bien no encuentra al padre correctamente.
-	#if todos_spawneados == false: (Tengo que incluir la creación de los enemigos y el contador de tiempo a eso)
-	if get_parent():
-		get_parent().add_child(nuevo_enemigo)
-		nuevo_enemigo.global_position = _obtener_posicion()
-		contar_vivos += 1
-	#enemigos_restantes_por_spawnear -= 1
-	
-	#En este caso debe ser hijo del pathfollow para que siga la ruta
-	if pathfollow:
-		pathfollow.add_child(enemigo_path_follow)
-		enemigo_path_follow.global_position = _obtener_posicion()
-		#He decidido no contarlos, para que no solo pueda salir uno.
-
-
-	nuevo_enemigo.is_die.connect(GameData._enemigo_eliminado)
-	nuevo_enemigo.is_die.connect(_enemigo_eliminado)
-
-
+	if path:
+		if  goeling == null:
+			return
+			
+		var new_enemy = goeling.instantiate()
+		var path_follow = PathFollow3D.new()
+		path_follow.add_child(new_enemy)
+		path.add_child(path_follow)
+		
+		new_enemy.global_position = _obtener_posicion()
+		
 
 func _obtener_posicion():
 	# Calculamos un desplazamiento aleatorio en función de un radio aleatorio, modificable por nosotros.
-	var offset_x = randf_range(-radio_spawn, radio_spawn)
-	var offset_z = randf_range(-radio_spawn, radio_spawn)
+	var offset_x = randf_range(-spawn_radius, spawn_radius)
+	var offset_z = randf_range(-spawn_radius, spawn_radius)
 
 	#Nos devuelve una posición teniendo en cuenta la posición del spawner y el valor random dado.
 	#Mayor problema que nos da es que el spawner no este en la escena.
@@ -94,9 +87,6 @@ func _obtener_posicion():
 		return
 	
 	return pos_navegable
-
-func _enemigo_eliminado():
-	contar_vivos -= 1
 	
 #func enemigo_por_rondas() -> String:
 	#var prob_zombie= max(100 - (numero_ronda*^10),0) 

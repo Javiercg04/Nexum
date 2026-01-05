@@ -1,4 +1,5 @@
 extends Node3D
+class_name Weapon
 
 # --- CONFIGURACIÓN ---
 @export_group("Stats")
@@ -12,12 +13,16 @@ extends Node3D
 @export var spread: float = 0.0
 @export var damage_dropoff = true
 
+var model: String = ""
+
 # --- REFERENCIAS ---
 @onready var muzzle = $Muzzle
 @onready var timer = $ShootTimer
 @onready var model_container = $Model
 
 var can_shoot: bool = true
+
+var weapon_type = ""
 
 func configure(stats: Dictionary):
 	damage = stats["damage"]
@@ -27,6 +32,11 @@ func configure(stats: Dictionary):
 	automatic = stats["automatic"]
 	damage_dropoff = stats["damage_dropoff"]
 	max_range = stats["max_range"]
+	model = stats["model"]
+	bullet_scene = load(stats["bullet"])
+	
+	if model_container:
+		model_container.add_child(load(stats["model"]).instantiate())
 	
 	# Reiniciamos el timer con la nueva cadencia
 	if timer:
@@ -34,6 +44,7 @@ func configure(stats: Dictionary):
 
 func _ready():
 	timer.wait_time = fire_rate
+	model_container.add_child(load(model).instantiate())
 
 func shoot(target_point: Vector3 = Vector3.ZERO):
 	if not can_shoot or bullet_scene == null:

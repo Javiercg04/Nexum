@@ -6,12 +6,16 @@ func _ready() -> void:
 	navigation.target_desired_distance = 1.5
 	navigation.path_desired_distance = 0.5
 	strength = 3
-	set_movement_target_position(Vector3(0,1,0))
+	
+	
+	set_movement_target_position(Vector3(0,0,0))
 
 
 
 func _physics_process(delta: float) -> void:
 	
+	#if not is_on_floor()
+		
 	# 1. SEGURIDAD: Si no hay jugador, no hacemos nada (evita crashes)
 	if player_target == null:
 		return
@@ -36,6 +40,7 @@ func _physics_process(delta: float) -> void:
 	var next_path_position = navigation.get_next_path_position()
 	var direction = (next_path_position - current_position).normalized()
 	
+	
 	var moving = Vector2.ZERO
 		
 	if direction != Vector3.ZERO:
@@ -45,8 +50,12 @@ func _physics_process(delta: float) -> void:
 	if !navigation.is_navigation_finished():
 		moving = Vector2(1,0)
 		velocity = direction * speed
+		#velocity.x = direction.x * speed
+		#velocity.z = direction.z * speed
 
+		
 	anim_tree.set("parameters/Movement/blend_position",moving)
+	
 	move_and_slide()
 
 func _on_area_3d_area_entered(area: Area3D) -> void:

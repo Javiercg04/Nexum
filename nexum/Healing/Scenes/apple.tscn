@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://xol32lvrlo1d"]
 
 [ext_resource type="Script" uid="uid://ih167ln0o8db" path="res://Scripts/healing_element_on_floor.gd" id="1_446ii"]
-[ext_resource type="PackedScene" uid="uid://d32rob8l4qgah" path="res://Healing/apple.fbx" id="2_7mmqw"]
+[ext_resource type="PackedScene" uid="uid://ci7m28mpn0vhd" path="res://Healing/apple.fbx" id="2_7mmqw"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_iqaye"]
 radius = 0.115188815
@@ -25,12 +25,11 @@ shape = SubResource("SphereShape3D_iqaye")
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
 
 [node name="Area3D" type="Area3D" parent="Apple"]
-collision_layer = 2
-collision_mask = 2
+collision_layer = 16
+collision_mask = 16
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Apple/Area3D"]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0.3416443, 0)
 shape = SubResource("SphereShape3D_mw3en")
 
-[connection signal="body_entered" from="Apple" to="Apple" method="_on_body_entered"]
-[connection signal="mouse_entered" from="Apple" to="Apple" method="_on_mouse_entered"]
+[connection signal="area_entered" from="Apple/Area3D" to="Apple" method="_on_Area3D_body_entered"]

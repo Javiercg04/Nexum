@@ -4,8 +4,8 @@ class_name EnemyFactory
 @export var zombie_scene: PackedScene
 @export var demon_scene: PackedScene
 
-func select_enemy(enemie: String) -> Node3D:
-	match enemie:
+func select_enemy(enemy: String) -> Node3D:
+	match enemy:
 		"zombie":
 				return zombie_scene.instantiate()
 		"demon":
