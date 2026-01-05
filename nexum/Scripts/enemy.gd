@@ -17,6 +17,8 @@ var can_take_damage: bool = true
 var damage_cooldown: float = 1
 var dying: bool = false
 
+signal is_die
+
 var player_target : Player = null
 
 
@@ -56,6 +58,8 @@ func die() -> void:
 	
 	await get_tree().create_timer(2.0).timeout
 	drop_loot()
+	is_die.emit()
+	emit_signal("is_die")
 	queue_free()
 
 func take_damage(damage: float):
