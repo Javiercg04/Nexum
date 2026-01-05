@@ -6,7 +6,6 @@ class_name Player
 @onready var anim_player = $AnimationPlayer
 @onready var anim_tree = $AnimationTree
 @onready var state_machine = anim_tree.get("parameters/playback")
-@onready var camera = $Camera3D
 @onready var spring_arm: SpringArm3D = $SpringArm3D
 @onready var view_camera: Camera3D = get_viewport().get_camera_3d()
 @export var weapon_holder: Node3D
@@ -18,12 +17,17 @@ class_name Player
 #Variables de vida:
 var max_health: float = 100.0
 var current_health: float = 100.0
+
 var max_shield: float = 100.0
 var current_shield: float = 0.0
+
 var can_take_damage = true
 var damage_timeout = 1.0
-var weapon = null
-var melee = true
+
+var inventory: Array[Weapon] = [null,null,null,null]
+var current_slot: int = 0
+const MAX_ITEMS = 3
+var melee = false
 
 const BLEND_SPEED = 10.0
 
@@ -42,6 +46,21 @@ func rotar_hacia_mouse(delta: float):
 		var target_angle = atan2(look_direction.x, look_direction.z)
 		rotation.y = lerp_angle(rotation.y, target_angle, delta * 10.0)
 
+func _process(_delta):
+	if Input.is_action_just_pressed("scroll_down"):
+		weapon_holder.remove_child(inventory[current_slot])
+		current_slot = posmod(current_slot + 1, MAX_ITEMS)
+		if inventory[current_slot] != null:
+			weapon_holder.add_child(inventory[current_slot])
+		print(current_slot)
+		
+	if Input.is_action_just_pressed("scroll_up"):
+		weapon_holder.remove_child(inventory[current_slot])
+		current_slot = posmod(current_slot - 1, MAX_ITEMS)
+		if inventory[current_slot] != null:
+			weapon_holder.add_child(inventory[current_slot])
+		print(current_slot)
+		
 func _physics_process(delta: float) -> void:
 	# 1. Gravedad
 	if not is_on_floor():
@@ -73,7 +92,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		rotar_hacia_mouse(delta)
 
-	if !melee and weapon != null:
+	if !melee and inventory[current_slot] != null:
 		var apretando_boton = false
 		
 		# Lógica Híbrida:
@@ -82,7 +101,7 @@ func _physics_process(delta: float) -> void:
 			apretando_boton = true
 			
 		# 2. ¿Mantienes pulsado Y el arma es automática? (Para la ráfaga continua)
-		elif Input.is_action_pressed("attack") and weapon.get("automatic") == true:
+		elif Input.is_action_pressed("attack") and inventory[current_slot].get("automatic") == true:
 			apretando_boton = true
 		
 		if apretando_boton:
@@ -99,24 +118,27 @@ func _physics_process(delta: float) -> void:
 	
 	move_and_slide()
 	
-func add_weapon(weapon_scene: PackedScene, weapon_stats: Dictionary = {}):
-	# 1. Borrar arma anterior si existe
-	if weapon != null:
-		weapon.queue_free()
+func add_weapon(weapon: Weapon):
+	
+	if inventory[current_slot] == null:
+		inventory[current_slot] = weapon
+		weapon_holder.add_child(weapon)
+		return
+	
+	if free_slots() > 0:
+		var empty_slot = 0
+		while inventory[empty_slot] != null:
+			empty_slot += 1
+		inventory[empty_slot] = weapon
+		weapon_holder.add_child(weapon)
+		return
 
-	# 2. Instanciar nueva arma
-	var new_weapon = weapon_scene.instantiate()
-	weapon_holder.add_child(new_weapon)
-	
-	# 3. Configurar el arma si vienen datos en la llamada
-	if not weapon_stats.is_empty() and new_weapon.has_method("configure"):
-		new_weapon.configure(weapon_stats)
-		print("Arma configurada con rareza personalizada")
-	
-	# 4. Actualizar referencias
-	weapon = new_weapon
-	melee = false 
-	print("Arma equipada: ", new_weapon.name)
+func free_slots():
+	var free = 0
+	for w in inventory:
+		if w == null:
+			free += 1
+	return free
 
 func take_damage(damage: float):
 	var shield := $DataBars/Shield/Sprite3D
@@ -177,7 +199,7 @@ func _unhandled_input(event: InputEvent) -> void:
 				if weapon_hitbox:
 					weapon_hitbox.monitoring = false
 				
-				
+		
 func heal(amount: float) -> void:
 	current_health = min(current_health + amount, max_health)
 	$DataBars/Health/Sprite3D.heal(amount)
@@ -200,10 +222,9 @@ func realizar_disparo():
 	anim_tree.set("parameters/BlendTree/Transition/transition_request", "shoot")
 	anim_tree.set("parameters/BlendTree/AttackType/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE)
 	
-	# Ordenar al arma disparar
-	if weapon.has_method("shoot"):
+	if inventory[current_slot].has_method("shoot"):
 		var target = get_mouse_position_3d()
 		if target:
-			weapon.shoot(target)
+			inventory[current_slot].shoot(target)
 		else:
-			weapon.shoot()
+			inventory[current_slot].shoot()
