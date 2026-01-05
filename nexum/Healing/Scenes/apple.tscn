@@ -1,12 +1,12 @@
-[gd_scene load_steps=5 format=3 uid="uid://dl2k7fykmv63"]
+[gd_scene load_steps=5 format=3 uid="uid://xol32lvrlo1d"]
 
 [ext_resource type="Script" uid="uid://ih167ln0o8db" path="res://Scripts/healing_element_on_floor.gd" id="1_n78qv"]
 [ext_resource type="PackedScene" uid="uid://ci7m28mpn0vhd" path="res://Healing/apple.fbx" id="2_whgpf"]
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_xniv1"]
+[sub_resource type="SphereShape3D" id="SphereShape3D_iqaye"]
 radius = 0.115188815
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_aq6lu"]
+[sub_resource type="SphereShape3D" id="SphereShape3D_mw3en"]
 radius = 0.13786598
 
 [node name="RigidBody3D" type="RigidBody3D"]
@@ -14,18 +14,18 @@ collision_layer = 16
 collision_mask = 16
 script = ExtResource("1_n78qv")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Apple"]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.0054017305, 0.30066508, -0.0056396425)
-shape = SubResource("SphereShape3D_xniv1")
+shape = SubResource("SphereShape3D_iqaye")
 
-[node name="apple" parent="." instance=ExtResource("2_whgpf")]
+[node name="apple" parent="Apple" instance=ExtResource("2_7mmqw")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
 
 [node name="Area3D" type="Area3D" parent="."]
 collision_layer = 16
 collision_mask = 16
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Apple/Area3D"]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0.3416443, 0)
 shape = SubResource("SphereShape3D_aq6lu")
 

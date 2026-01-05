@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://dj2fl3r7v2gn1"]
+[gd_scene load_steps=18 format=3 uid="uid://b5n5cu83arukk"]
 
 [ext_resource type="PackedScene" uid="uid://c5bxdyoap3lng" path="res://Models/Entities/character-l.fbx" id="1_m4rhk"]
 [ext_resource type="Script" uid="uid://bjvpq7v24ak61" path="res://Scripts/zombie.gd" id="2_7toqp"]
@@ -101,6 +101,7 @@ shape = SubResource("BoxShape3D_nckgq")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." index="4"]
 path_desired_distance = 0.1
+target_desired_distance = 0.1
 debug_enabled = true
 debug_path_custom_color = Color(0.6835098, 0, 0.1900416, 1)
 

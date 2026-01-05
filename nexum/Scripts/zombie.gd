@@ -32,7 +32,7 @@ func _physics_process(delta: float) -> void:
 	set_movement_target_position(player_target.global_position)
 	
 	# 2. LÓGICA DE ATAQUE
-	if navigation.is_navigation_finished() && !onCooldown:
+	if navigation.is_navigation_finished() && !onCooldowm:
 		attack()
 	
 	# 3. LÓGICA DE MOVIMIENTO 
@@ -65,7 +65,7 @@ func _on_area_3d_area_entered(area: Area3D) -> void:
 		set_deferred("monitoring", false)
 
 func attack():
-	onCooldown = true
+	onCooldowm = true
 	state_machine.travel("attack")
 	await get_tree().create_timer(0.2).timeout
 	weapon_hitbox.monitoring = true
@@ -73,4 +73,4 @@ func attack():
 	#deal_damage()
 	await get_tree().create_timer(attack_cooldown).timeout
 	weapon_hitbox.monitoring = false
-	onCooldown = false
+	onCooldowm = false

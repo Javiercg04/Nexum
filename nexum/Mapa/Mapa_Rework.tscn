@@ -347,8 +347,11 @@ script = ExtResource("1_w2eda")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.7071067, 0.7071067, 0, -0.7071067, 0.7071067, 0.6139784, 0, -2.6498523)
 
+[node name="Player" parent="." instance=ExtResource("11_2x47b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.04445, 3.295085, 73.71187)
+
 [node name="Zombie" parent="." instance=ExtResource("3_x7brs")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.594684, 2.6570535, 3.6200104)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.023697, 2.6570535, 0)
 
 [node name="Sidewalk" type="Node3D" parent="."]
 visible = false
