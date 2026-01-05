@@ -97,14 +97,14 @@ transitions = ["Start", "BlendTree", SubResource("AnimationNodeStateMachineTrans
 [sub_resource type="BoxShape3D" id="BoxShape3D_8g4oa"]
 size = Vector3(1.6190491, 2.7250977, 0.81677246)
 
-[node name="Player" node_paths=PackedStringArray("weapon_holder") instance=ExtResource("1_xhfnw")]
+[node name="character-d" node_paths=PackedStringArray("weapon_holder") groups=["player"] instance=ExtResource("1_xhfnw")]
 collision_layer = 3
 collision_mask = 3
 script = ExtResource("2_tok1r")
 weapon_holder = NodePath("character-d/root/torso/arm-left/WeaponHolder")
 
 [node name="root" parent="character-d" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08959908, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08564831, 0)
 
 [node name="leg-left" parent="character-d/root" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.5030833, 0.86423767, 0, -0.86423767, 0.5030833, 0.2, 1, 2.0348877e-14)

@@ -21,6 +21,3 @@ func _ready() -> void:
 	cameras[current_index].current = true
 	pass
 	
-func _input(event):
-	if event.is_action_pressed("camera"):
-		switch_camera()

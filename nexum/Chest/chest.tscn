@@ -1,0 +1,53 @@
+[gd_scene load_steps=7 format=3 uid="uid://bqleq750jf5r5"]
+
+[ext_resource type="Script" uid="uid://btqenaj3it14l" path="res://Scripts/chest.gd" id="1_vbo4i"]
+[ext_resource type="PackedScene" uid="uid://bkj602i768fai" path="res://Weapons/PickUpScenes/PickupSMG.tscn" id="2_urnrk"]
+[ext_resource type="PackedScene" uid="uid://cygu0yi6ysnhr" path="res://Weapons/crate-wide.fbx" id="3_5giyv"]
+[ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickUpScenes/PickupWeapon.tscn" id="3_gj4rf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_coe67"]
+size = Vector3(1, 0.5, 1.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vbo4i"]
+size = Vector3(0.38051033, 0.1496582, 0.5884247)
+
+[node name="Node3D" type="Node3D"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="RigidBody3D" type="RigidBody3D" parent="."]
+script = ExtResource("1_vbo4i")
+pickup_scene = ExtResource("2_urnrk")
+weapon_scene = ExtResource("3_gj4rf")
+
+[node name="chest" parent="RigidBody3D" instance=ExtResource("3_5giyv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15578294, 0, 0.05131805)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14331055, 0.18331039, 0.058166504)
+shape = SubResource("BoxShape3D_coe67")
+
+[node name="WeaponSpawn" type="Marker3D" parent="RigidBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.125447, 0.3187275, 0.05131805)
+
+[node name="Label3D" type="Label3D" parent="RigidBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.61271334, 0)
+pixel_size = 0.007
+billboard = 1
+text = "[E] Abrir Cofre
+"
+
+[node name="Area3D" type="Area3D" parent="RigidBody3D"]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D/Area3D"]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.1295867, 0.16285014, 0.060951233)
+shape = SubResource("BoxShape3D_vbo4i")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+light_color = Color(0.078431375, 0.7921569, 0, 1)
+light_energy = 100.0
+light_specular = 0.0
+light_cull_mask = 4294967294
+omni_range = 2.7617917

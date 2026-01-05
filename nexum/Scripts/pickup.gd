@@ -27,11 +27,13 @@ var rarity_materials = {
 @export var float_speed: float = 2.0
 var base_height: float = 0.0
 var time: float = 0.0
+@export var lifetime: float = 10.0
 
 var player_in_range = null 
 
 func _ready() -> void:
 	base_height = position.y
+	init_destroy()
 	if label_prompt: label_prompt.visible = false
 	update_visuals()
 
@@ -91,6 +93,19 @@ func update_visuals():
 	if mesh:
 		print("mesh")
 		mesh.add_child(load(type_model.get(weapon_type)).instantiate())
+			
+func init_destroy():
+	# 1. Esperamos los 10 segundos
+	await get_tree().create_timer(lifetime).timeout
+	
+	if not is_instance_valid(self) or not is_inside_tree():
+		return
+
+	var tween = create_tween()
+	tween.tween_property(self, "scale", Vector3.ZERO, 0.5).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_IN)
+	
+	await tween.finished
+	queue_free()
 
 func _update_prompt_text() -> void:
 	if not label_prompt:

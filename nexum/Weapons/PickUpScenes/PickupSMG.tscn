@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://l1y8tfmp7pad" path="res://Scripts/pickup.gd" id="1_5rf3h"]
 [ext_resource type="PackedScene" uid="uid://btsxnowvqk444" path="res://Weapons/Guns/SMG.tscn" id="2_5rf3h"]
-[ext_resource type="PackedScene" uid="uid://b30gdax41lxj0" path="res://Weapons/blaster-d.fbx" id="3_5rf3h"]
+[ext_resource type="PackedScene" uid="uid://761ftk1w6hon" path="res://Weapons/blaster-d.fbx" id="3_5rf3h"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_nre71"]
 radius = 1.5399755

@@ -62,7 +62,7 @@ light_cull_mask = 4294967294
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5012611, 0)
 pixel_size = 0.007
 billboard = 1
-text = "
+text = "[E] Recoger Rifle
 "
 
 [node name="Particles" type="GPUParticles3D" parent="."]

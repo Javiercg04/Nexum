@@ -13,59 +13,61 @@ class_name Enemy
 @export var max_health: float = 100.0
 var health: float = 100.0
 @export var attack_cooldown: float = 1
-var onCooldown: bool = false 
+var onCooldowm: bool = false
 var can_take_damage: bool = true
 var damage_cooldown: float = 1
 var dying: bool = false
 
-var player_target : CharacterBody3D = null 
+var player_target : Player = null
 
-@export_group("Loot Settings")
-@export var bottle_scene: PackedScene
-@export var apple_scene: PackedScene
 
-var drop_items := {
+@export var drop_items := {
 	"nothing": { "scene": null, "chance": 20 },
-	"bottle": { "scene": null, "chance": 40 },
-	"apple": { "scene": null, "chance": 40 }
+	"bottle": {
+		"scene": preload("res://Shield/Scenes/bottle.tscn"),
+		"chance": 40
+	},
+	"apple": {
+		"scene": preload("res://Healing/Scenes/apple.tscn"),
+		"chance": 40
+	}
 }
 
+#Weapons:
 var weapon: Node3D = null
 
-func _ready():
-	if bottle_scene:
-		drop_items["bottle"]["scene"] = bottle_scene
-	if apple_scene:
-		drop_items["apple"]["scene"] = apple_scene
-
-	navigation.target_desired_distance = 1.5
 
 func set_movement_target_position(target: Vector3):
 	navigation.set_target_position(target)
+	pass
+
 
 func die() -> void:
-	if dying: return
+	if dying:
+		return
+		
 	dying = true
 
 	set_physics_process(false)
 	velocity = Vector3.ZERO
+
 	$CollisionShape3D.set_deferred("disabled", true)
+	
 	state_machine.travel("die")
 	GameData.add_kill_score(enemy_type)
 	
 	await get_tree().create_timer(2.0).timeout
-	
-	if is_instance_valid(self): 
-		drop_loot()
-		queue_free()
+	drop_loot()
+	queue_free()
 
 func take_damage(damage: float):
 	print("attacked")
 	print(GameData.score)
 	if can_take_damage:
-		if has_node("Health/Sprite3D"):
-			$Health/Sprite3D.take_damage(damage)
-			
+		var health_bar := $Health/Sprite3D
+		
+		if health_bar:
+			health_bar.take_damage(damage)
 		health -= damage
 		
 		if health <= 0:
@@ -75,18 +77,19 @@ func take_damage(damage: float):
 		can_take_damage = false
 		await get_tree().create_timer(damage_cooldown).timeout
 		can_take_damage = true
-
+		
+		
 func drop_loot():
 	var random = randi() % 100
-	var accumulated := 0
 	
+	var accumulated := 0
 	for item in drop_items.values():
 		accumulated += item["chance"]
 		if random < accumulated:
 			if item["scene"] == null:
 				return
-			
 			var instance = item["scene"].instantiate()
-			get_tree().current_scene.call_deferred("add_child", instance)
+			get_parent().add_child(instance)
 			instance.global_position = global_position
 			return
+	
