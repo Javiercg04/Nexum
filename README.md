@@ -25,22 +25,24 @@ https://www.kenney.nl/assets/blocky-characters
 ### 👤 Javier
 - [ ] **Spawn de Enemigos**
 - [ ] **Rutas de Spawn**
-- [ ] **Tutorial**
+- [x] **Tutorial**
 
 ### 👤 Jorge
 - [x] **Sistema disparo**
 - [x] **Diversidad Armas**
-- [ ] **Sistema de puntuación**
+- [x] **Sistema de puntuación**
 
 ### 👤 Juanka
 - [ ] **Diversidad Enemigos**
 - [x] **Cámara Atraviesa Paredes**
-- [ ] **Pulir Mapa**
+- [x] **Pulir Mapa**
+- [ ] **Interfaz**
 
 ### 👤 Martin
-- [ ] **Logros**
+- [x] **Logros**
 - [ ] **Volumen**
-- [ ] **Controles**
+- [x] **Controles**
+- [ ] **Sonidos**
 
 ### 👤 Germán
 - [ ] **Cofres y Generación Objetos**
@@ -48,7 +50,6 @@ https://www.kenney.nl/assets/blocky-characters
 - [x] **Loot Enemigos**
 
 ### 🛠️ Tareas Generales / Sin Asignar
-- [ ] **Interfaz**
 - [ ] **Lógica del Juego (Rondas, Enemigos por Ronda, Tipo de Enemigos por Ronda)**
-- [ ] **Sonidos**
+
 
