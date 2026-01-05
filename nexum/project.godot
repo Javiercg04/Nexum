@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 GameData="*res://Scripts/GameData.gd"
 Achievements="*res://Scripts/Achievements.gd"
+Keybinds="*res://Scripts/KeyBinds.gd"
 
 [display]
 

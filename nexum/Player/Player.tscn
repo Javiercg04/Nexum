@@ -98,25 +98,25 @@ viewport_path = NodePath("SubViewport")
 viewport_path = NodePath("SubViewport")
 
 [node name="character-d" node_paths=PackedStringArray("weapon_holder") groups=["player"] instance=ExtResource("1_xhfnw")]
-collision_layer = 17
-collision_mask = 17
+collision_layer = 49
+collision_mask = 49
 script = ExtResource("2_tok1r")
 weapon_holder = NodePath("character-d/root/torso/arm-left/WeaponHolder")
 
 [node name="root" parent="character-d" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.002226052, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06268069, 0)
 
 [node name="leg-left" parent="character-d/root" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.9999211, 0.012550665, 0, -0.012550665, 0.9999211, 0.2, 1, 2.0348877e-14)
+transform = Transform3D(1, 0, 0, 0, 0.7239566, 0.6898453, 0, -0.6898453, 0.7239566, 0.2, 1, 2.0348877e-14)
 
 [node name="leg-right" parent="character-d/root" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.99992085, -0.012550717, 0, 0.012550717, 0.99992085, -0.2, 1, 2.183782e-14)
+transform = Transform3D(1, 0, 0, 0, 0.7239565, -0.689845, 0, 0.689845, 0.7239565, -0.2, 1, 2.183782e-14)
 
 [node name="torso" parent="character-d/root" index="2"]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0.7, 0)
 
 [node name="arm-left" parent="character-d/root/torso" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.95321286, 0.30229872, 0, -0.30229872, 0.95321286, 0.39999998, 1.1, -0.099999994)
+transform = Transform3D(1, 0, 0, 0, 0.91758114, -0.3975475, 0, 0.3975475, 0.91758114, 0.39999998, 1.1, -0.099999994)
 
 [node name="Area3D2" type="Area3D" parent="character-d/root/torso/arm-left" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.99999946, 0.0010894275, 0, -0.0010894275, 0.99999946, -0.39999986, -1.79989, 0.10196082)
@@ -145,10 +145,10 @@ shape = SubResource("BoxShape3D_6ysni")
 transform = Transform3D(-1, 8.742276e-08, 3.82137e-15, 0, -4.371138e-08, 0.9999998, 8.742278e-08, 0.9999998, 4.371138e-08, 0.2107017, -1.2219224, 0)
 
 [node name="arm-right" parent="character-d/root/torso" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.999975, 0.00705568, 0, -0.00705568, 0.999975, -0.4000001, 1.1, -0.099999994)
+transform = Transform3D(1, 0, 0, 0, 0.74982285, 0.6616385, 0, -0.6616385, 0.74982285, -0.4000001, 1.1, -0.099999994)
 
 [node name="head" parent="character-d/root/torso" index="2"]
-transform = Transform3D(0.099999875, 0, -0.00014277644, 0, 0.1, 0, 0.00014277644, 0, 0.099999875, 0, 1.2, 0)
+transform = Transform3D(0.096666135, 0, -0.025605733, 0, 0.1, 0, 0.025605733, 0, 0.096666135, 0, 1.2, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010131836, 1.3498015, 0.00033569336)

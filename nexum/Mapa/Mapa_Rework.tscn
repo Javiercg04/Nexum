@@ -1,7 +1,7 @@
-[gd_scene load_steps=110 format=4 uid="uid://c4dyxe6l8uvxn"]
+[gd_scene load_steps=111 format=4 uid="uid://c4dyxe6l8uvxn"]
 
 [ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Mapa/mapa.gd" id="1_w2eda"]
-[ext_resource type="PackedScene" uid="uid://dj2fl3r7v2gn1" path="res://Enemies/zombie.tscn" id="3_x7brs"]
+[ext_resource type="PackedScene" uid="uid://b5n5cu83arukk" path="res://Enemies/zombie.tscn" id="3_x7brs"]
 [ext_resource type="PackedScene" uid="uid://bu0kjoujgxsrs" path="res://Urban/road-asphalt-straight.glb" id="6_0je8x"]
 [ext_resource type="PackedScene" uid="uid://b7xlrq8tgch78" path="res://Urban/road-asphalt-corner-outer.glb" id="9_h6c4k"]
 [ext_resource type="ArrayMesh" uid="uid://bpsub41lgghiw" path="res://Models/Map/OBJ format Building/floor-half.obj" id="10_nfscu"]
@@ -59,7 +59,8 @@
 [ext_resource type="PackedScene" uid="uid://bx4dgib0pl25b" path="res://Urban/road-asphalt-pavement.glb" id="57_j7rpo"]
 [ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="58_q5yaa"]
 [ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Shield/Scenes/bottle.tscn" id="59_nu8gx"]
-[ext_resource type="PackedScene" uid="uid://dl2k7fykmv63" path="res://Healing/Scenes/apple.tscn" id="60_4xp58"]
+[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Healing/Scenes/apple.tscn" id="60_4xp58"]
+[ext_resource type="PackedScene" uid="uid://bqleq750jf5r5" path="res://Chest/chest.tscn" id="61_52f1e"]
 
 [sub_resource type="Curve3D" id="Curve3D_x7brs"]
 _data = {
@@ -346,9 +347,6 @@ script = ExtResource("1_w2eda")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.7071067, 0.7071067, 0, -0.7071067, 0.7071067, 0.6139784, 0, -2.6498523)
-
-[node name="Player" parent="." instance=ExtResource("11_2x47b")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.04445, 3.295085, 73.71187)
 
 [node name="Zombie" parent="." instance=ExtResource("3_x7brs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.023697, 2.6570535, 0)
@@ -3235,3 +3233,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.207285, -0.01011448, 65.19
 
 [node name="RigidBody3D2" parent="." instance=ExtResource("60_4xp58")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6813107, -0.01011448, 68.20295)
+
+[node name="Node3D" parent="." instance=ExtResource("61_52f1e")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9273168, 1.855113, 73.74181)
