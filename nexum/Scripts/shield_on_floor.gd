@@ -25,9 +25,10 @@ func _process(delta: float) -> void:
 	position.y = base_height + sin(time * float_speed) * float_amplitude
 
 func _on_Area3D_body_entered(body: Node) -> void:
+	print("entra")
 	if activated:
 		return
-	if body is CharacterBody3D:
+	if body is Player:
 		activated = true
 		
 		if body.has_method("get_shield"):
