@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickUpScenes/PickupWeapon.tscn" id="3_gj4rf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_coe67"]
-size = Vector3(0.66259766, 0.47998047, 1.2852783)
+size = Vector3(1, 0.5, 1.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vbo4i"]
 size = Vector3(0.38051033, 0.1496582, 0.5884247)

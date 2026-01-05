@@ -96,7 +96,7 @@ func roll_weapon() -> Dictionary:
 	var type = keys.pick_random()
 
 	return {
-		"type": "escopeta",
+		"type": type,
 		"scene": weapon_scene
 	}
 

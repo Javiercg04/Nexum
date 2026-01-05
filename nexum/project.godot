@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameData="*res://Scripts/GameData.gd"
+Keybinds="*res://Scripts/KeyBinds.gd"
 
 [display]
 
