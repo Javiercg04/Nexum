@@ -5,18 +5,21 @@ extends RigidBody3D
 @export var points_increment: int = 5
 @export var auto_close_time: float = 1.5
 
-@export var possible_weapons := {
-	"pistola": preload("res://Weapons/PickUpScenes/PickupPistol.tscn"),
-	"subfusil": preload("res://Weapons/PickUpScenes/PickupSMG.tscn"),
-	"escopeta": preload("res://Weapons/PickUpScenes/PickupShotgun.tscn"),
-	"fusil": preload("res://Weapons/PickUpScenes/PickupRifle.tscn")
-}
+var possible_weapons = ["pistola", "subfusil", "escopeta","fusil"]
+@export var weapon_scene: PackedScene
+
+#@export var possible_weapons := {
+	#"pistola": preload("res://Weapons/PickUpScenes/PickupPistol.tscn"),
+	#"subfusil": preload("res://Weapons/PickUpScenes/PickupSMG.tscn"),
+	#"escopeta": preload("res://Weapons/PickUpScenes/PickupShotgun.tscn"),
+	#"fusil": preload("res://Weapons/PickUpScenes/PickupRifle.tscn")
+#}
 
 @export var rarity_weights := {
-	"comun": 60,
-	"rara": 25,
-	"epica": 10,
-	"legendaria": 5
+	"common": 60,
+	"rare": 25,
+	"epic": 10,
+	"legendary": 5
 }
 
 @onready var anim_player: AnimationPlayer = $chest/AnimationPlayer
@@ -80,6 +83,7 @@ func spawn_pickup():
 	pickup.global_transform = spawn_point.global_transform
 	
 	pickup.rarity = rarity
+	pickup.weapon_type = weapon_data.type
 	
 	if pickup.has_method("update_visuals"):
 		pickup.update_visuals()
@@ -88,12 +92,12 @@ func spawn_pickup():
 
 
 func roll_weapon() -> Dictionary:
-	var keys = possible_weapons.keys()
+	var keys = possible_weapons
 	var type = keys.pick_random()
 
 	return {
-		"type": type,
-		"scene": possible_weapons[type]
+		"type": "escopeta",
+		"scene": weapon_scene
 	}
 
 

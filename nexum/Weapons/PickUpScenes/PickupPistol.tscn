@@ -1,41 +1,22 @@
-[gd_scene load_steps=10 format=3 uid="uid://beixlgwttya4"]
+[gd_scene load_steps=8 format=3 uid="uid://beixlgwttya4"]
 
 [ext_resource type="Script" uid="uid://l1y8tfmp7pad" path="res://Scripts/pickup.gd" id="1_fci00"]
 [ext_resource type="PackedScene" uid="uid://bhhqtkkpile1r" path="res://Weapons/Guns/pistol.tscn" id="2_nre71"]
-[ext_resource type="PackedScene" uid="uid://buaubgkrjy8ar" path="res://Weapons/blaster-a.fbx" id="3_c4p0p"]
+[ext_resource type="PackedScene" uid="uid://dlq3n6kpr32ph" path="res://Weapons/blaster-a.fbx" id="3_c4p0p"]
+[ext_resource type="Material" uid="uid://ctsj1alpvoldk" path="res://Weapons/RarityMaterials/lengendary.tres" id="4_afn7u"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_nre71"]
 radius = 1.2818133
 
-[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_nre71"]
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_pia5b"]
 emission_shape = 1
 emission_sphere_radius = 1.0
 gravity = Vector3(0, 0, 0)
 scale_min = 0.099999994
 scale_max = 0.29999998
 
-[sub_resource type="Gradient" id="Gradient_c4p0p"]
-offsets = PackedFloat32Array(0.24545455, 1)
-colors = PackedColorArray(0.6756453, 0.6149179, 0, 1, 0, 0, 0, 0)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_6n6sv"]
-gradient = SubResource("Gradient_c4p0p")
-fill = 1
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k5smi"]
-transparency = 1
-blend_mode = 1
-shading_mode = 0
-vertex_color_use_as_albedo = true
-albedo_texture = SubResource("GradientTexture2D_6n6sv")
-billboard_mode = 3
-billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false
-
-[sub_resource type="QuadMesh" id="QuadMesh_dham3"]
-material = SubResource("StandardMaterial3D_k5smi")
+[sub_resource type="QuadMesh" id="QuadMesh_pia5b"]
+material = ExtResource("4_afn7u")
 
 [node name="PickupPistol" type="Area3D"]
 collision_mask = 8
@@ -68,8 +49,8 @@ text = "[E] Recoger Pistola
 [node name="Particles" type="GPUParticles3D" parent="."]
 amount = 100
 lifetime = 1.5
-process_material = SubResource("ParticleProcessMaterial_nre71")
-draw_pass_1 = SubResource("QuadMesh_dham3")
+process_material = SubResource("ParticleProcessMaterial_pia5b")
+draw_pass_1 = SubResource("QuadMesh_pia5b")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

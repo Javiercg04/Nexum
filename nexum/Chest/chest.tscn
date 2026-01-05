@@ -1,8 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://bqleq750jf5r5"]
+[gd_scene load_steps=7 format=3 uid="uid://bqleq750jf5r5"]
 
 [ext_resource type="Script" uid="uid://btqenaj3it14l" path="res://Scripts/chest.gd" id="1_vbo4i"]
 [ext_resource type="PackedScene" uid="uid://bkj602i768fai" path="res://Weapons/PickUpScenes/PickupSMG.tscn" id="2_urnrk"]
 [ext_resource type="PackedScene" uid="uid://cygu0yi6ysnhr" path="res://Weapons/crate-wide.fbx" id="3_5giyv"]
+[ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickUpScenes/PickupWeapon.tscn" id="3_gj4rf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_coe67"]
 size = Vector3(0.66259766, 0.47998047, 1.2852783)
@@ -16,6 +17,7 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 [node name="RigidBody3D" type="RigidBody3D" parent="."]
 script = ExtResource("1_vbo4i")
 pickup_scene = ExtResource("2_urnrk")
+weapon_scene = ExtResource("3_gj4rf")
 
 [node name="chest" parent="RigidBody3D" instance=ExtResource("3_5giyv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15578294, 0, 0.05131805)

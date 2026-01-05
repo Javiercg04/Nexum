@@ -34,7 +34,8 @@ particles_anim_h_frames = 1
 particles_anim_v_frames = 1
 particles_anim_loop = false
 
-[sub_resource type="QuadMesh" id="QuadMesh_dham3"]
+[sub_resource type="QuadMesh" id="QuadMesh_5rf3h"]
+resource_local_to_scene = true
 material = SubResource("StandardMaterial3D_k5smi")
 
 [node name="PickupSMG" type="Area3D"]
@@ -69,7 +70,7 @@ text = "[E] Recoger Subfusil
 amount = 100
 lifetime = 1.5
 process_material = SubResource("ParticleProcessMaterial_5rf3h")
-draw_pass_1 = SubResource("QuadMesh_dham3")
+draw_pass_1 = SubResource("QuadMesh_5rf3h")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

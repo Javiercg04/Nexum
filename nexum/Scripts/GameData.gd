@@ -9,7 +9,9 @@ var weapon_stats = {
 		"shot_count": 1,
 		"automatic": false,
 		"damage_dropoff": false,
-		"max_range": 10
+		"max_range": 10,
+		"model": "res://Weapons/blaster-a.fbx",
+		"bullet": "res://Weapons/Bullets/bullet_pistol.tscn"
 		
 	},
 	"subfusil": {
@@ -19,7 +21,9 @@ var weapon_stats = {
 		"shot_count": 1,
 		"automatic": true,
 		"damage_dropoff": false,
-		"max_range": 10
+		"max_range": 10,
+		"model": "res://Weapons/blaster-d.fbx",
+		"bullet": "res://Weapons/Bullets/bullet_SMG.tscn"
 	},
 	"escopeta": {
 		"damage": 20, 
@@ -28,7 +32,9 @@ var weapon_stats = {
 		"shot_count": 5,
 		"automatic": false,
 		"damage_dropoff": true,
-		"max_range": 10
+		"max_range": 10,
+		"model":  "res://Weapons/blaster-l.fbx",
+		"bullet": "res://Weapons/Bullets/bullet_shotgun.tscn"
 	},
 	"fusil": {
 		"damage": 17, 
@@ -37,16 +43,18 @@ var weapon_stats = {
 		"shot_count": 1,
 		"automatic": true,
 		"damage_dropoff": true,
-		"max_range": 50.0
+		"max_range": 50.0,
+		"model": "res://Weapons/blaster-f.fbx",
+		"bullet": "res://Weapons/Bullets/bullet_rifle.tscn"
 	}
 }
 
 ## Multiplicadores de daño en función de la rareza del arma
 var rarity_multipliers = {
-	"comun": 1.0,      
-	"rara": 1.5,       
-	"epica": 2.0,      
-	"legendaria": 3.0  
+	"common": 1.0,      
+	"rare": 1.5,       
+	"epic": 2.0,      
+	"legendary": 3.0  
 }
 
 ## Funcion para obtener las stats de un arma y rareza concretas
