@@ -1,9 +1,13 @@
 extends Enemy
 
-
+@onready var fly: AudioStreamPlayer2D = $Fly
+@onready var sound = $Fly
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	health = max_health
+	sound.bus = "Sounds"
+	sound.stream.loop = true
+	sound.play()
 	pass # Replace with function body.
 
 

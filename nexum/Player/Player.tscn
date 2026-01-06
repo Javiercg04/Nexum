@@ -108,13 +108,13 @@ shield = NodePath("Shield")
 inventory = NodePath("Inventory")
 
 [node name="root" parent="character-d" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00617608, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009688806, 0)
 
 [node name="leg-left" parent="character-d/root" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.9990207, 0.044237647, 0, -0.044237647, 0.9990207, 0.2, 1, 2.0348877e-14)
+transform = Transform3D(1, 0, 0, 0, 0.9952006, 0.097853415, 0, -0.097853415, 0.9952006, 0.2, 1, 2.0348877e-14)
 
 [node name="leg-right" parent="character-d/root" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.9990206, -0.04423778, 0, 0.04423778, 0.9990206, -0.2, 1, 2.183782e-14)
+transform = Transform3D(1, 0, 0, 0, 0.99520046, -0.09785358, 0, 0.09785358, 0.99520046, -0.2, 1, 2.183782e-14)
 
 [node name="torso" parent="character-d/root" index="2"]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0.7, 0)
@@ -139,10 +139,10 @@ shape = SubResource("BoxShape3D_6ysni")
 transform = Transform3D(-1, 8.742276e-08, 3.82137e-15, 0, -4.371138e-08, 0.9999998, 8.742278e-08, 0.9999998, 4.371138e-08, 0.2107017, -1.2219224, 0)
 
 [node name="arm-right" parent="character-d/root/torso" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.99968654, 0.025030432, 0, -0.025030432, 0.99968654, -0.4000001, 1.1, -0.099999994)
+transform = Transform3D(1, 0, 0, 0, 0.9984426, 0.05578691, 0, -0.05578691, 0.9984426, -0.4000001, 1.1, -0.099999994)
 
 [node name="head" parent="character-d/root/torso" index="2"]
-transform = Transform3D(0.09999869, 0, -0.00050963304, 0, 0.1, 0, 0.00050963304, 0, 0.09999869, 0, 1.2, 0)
+transform = Transform3D(0.09999344, 0, -0.0011436008, 0, 0.1, 0, 0.0011436008, 0, 0.09999344, 0, 1.2, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010131836, 1.3498015, 0.00033569336)

@@ -15,6 +15,7 @@ class_name Player
 @export var JUMP_VELOCITY = 5.5
 @export var strength = 10
 
+
 #Variables de vida:
 @export var health: Health
 @export var shield: Shield
@@ -87,6 +88,7 @@ func _physics_process(delta: float) -> void:
 		# 2. ¿Mantienes pulsado Y el arma es automática? (Para la ráfaga continua)
 		elif Input.is_action_pressed("attack") and inventory.get_current_weapon().get("automatic") == true:
 			apretando_boton = true
+			
 		
 		if apretando_boton:
 			rotar_hacia_mouse(delta) 
