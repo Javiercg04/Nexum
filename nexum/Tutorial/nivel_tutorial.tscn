@@ -2,13 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://bu58yhy4w7b74" path="res://Player/Player.tscn" id="1_ccvan"]
 [ext_resource type="PackedScene" uid="uid://doq4eor27xvcr" path="res://Urban/grass.glb" id="1_ch4xu"]
-[ext_resource type="PackedScene" uid="uid://dj2fl3r7v2gn1" path="res://Enemies/zombie.tscn" id="2_aunbi"]
+[ext_resource type="PackedScene" uid="uid://b5n5cu83arukk" path="res://Enemies/zombie.tscn" id="2_aunbi"]
 [ext_resource type="PackedScene" uid="uid://dgonrd3o7ri4l" path="res://Urban/wall-fence.glb" id="2_ccvan"]
 [ext_resource type="PackedScene" uid="uid://bu0kjoujgxsrs" path="res://Urban/road-asphalt-straight.glb" id="3_aunbi"]
 [ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="3_c62tp"]
 [ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Shield/Scenes/bottle.tscn" id="3_ndpj1"]
 [ext_resource type="PackedScene" uid="uid://t3iytvp3vkte" path="res://Urban/road-asphalt-damaged.glb" id="4_ndpj1"]
-[ext_resource type="PackedScene" uid="uid://dl2k7fykmv63" path="res://Healing/Scenes/apple.tscn" id="4_vy5pf"]
+[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Healing/Scenes/apple.tscn" id="4_vy5pf"]
 [ext_resource type="PackedScene" uid="uid://bx4dgib0pl25b" path="res://Urban/road-asphalt-pavement.glb" id="5_vy5pf"]
 [ext_resource type="PackedScene" uid="uid://b7xlrq8tgch78" path="res://Urban/road-asphalt-corner-outer.glb" id="6_c62tp"]
 [ext_resource type="PackedScene" uid="uid://d3d7ylr2rv3x5" path="res://Urban/road-asphalt-side.glb" id="7_jkixm"]
@@ -41,8 +41,8 @@
 [ext_resource type="ArrayMesh" uid="uid://bgj3uwei1pt02" path="res://Models/Map/OBJ format cars/police.obj" id="34_8awia"]
 [ext_resource type="ArrayMesh" uid="uid://boshwoyom281s" path="res://Models/Map/OBJ format Building/stairs-open.obj" id="35_dxkb5"]
 [ext_resource type="PackedScene" uid="uid://8cg1p3vwe42l" path="res://Urban/tree-shrub.glb" id="36_6i7f0"]
-[ext_resource type="Script" uid="uid://bwxmokiul2tyk" path="res://Tutorial/tutorial.gd" id="41_ndpj1"]
-[ext_resource type="PackedScene" uid="uid://beixlgwttya4" path="res://Weapons/PickUpScenes/PickupPistol.tscn" id="43_c62tp"]
+[ext_resource type="Script" uid="uid://cv6qdegc532ic" path="res://Tutorial/tutorial.gd" id="41_ndpj1"]
+[ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickUpScenes/PickupWeapon.tscn" id="43_c62tp"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ch4xu"]
 size = Vector3(42.626114, 0.20361328, 60.834045)
@@ -2584,16 +2584,16 @@ transform = Transform3D(0.8595046, 0.035173923, 0.5099163, -0.0010615824, 0.9977
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -7.046, -1, -22.086)
 shape = SubResource("BoxShape3D_ch4xu")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
-navigation_mesh = SubResource("NavigationMesh_0cpkn")
-
-[node name="Bottle" parent="NavigationRegion3D" groups=["Objetos_Tutorial"] instance=ExtResource("3_ndpj1")]
+[node name="Bottle" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("3_ndpj1")]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.566369, 0, 2.7532568)
 
-[node name="Apple" parent="NavigationRegion3D" groups=["Objetos_Tutorial"] instance=ExtResource("4_vy5pf")]
+[node name="Apple" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("4_vy5pf")]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7300067, 0, -9.093874)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_0cpkn")
 
 [node name="Mapa" type="Node" parent="NavigationRegion3D"]
 
@@ -4075,8 +4075,6 @@ debug_color = Color(0.1764706, 0.41960785, 1, 0.41960785)
 
 [node name="PickupPistol" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("43_c62tp")]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.209193, 1.7330117, 9.365341)
-collision_mask = 9
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.267861, 0, 7.2649107)
 
 [connection signal="body_entered" from="TutorialTrigger/Area3D_Movimiento" to="TutorialManager" method="_on_area_3d_body_entered"]
-[connection signal="body_exited" from="PickupPistol" to="PickupPistol" method="_on_body_exited"]

@@ -45,13 +45,13 @@ func update_instruction() -> void:
 			label.text = "Pulsa CLICK IZQUIERDO para atacar al objetivo."
 		Steps.OBJECTS:
 			%Apple.show()
-			if %Player.current_health < 100:
+			if %Player.health.current_health < 100:
 				%Zombie.hide()
 			label.text = "Al matar enemigos podrán aparecer, para que puedas aumentar tu nivel de vida, acercate a ellos para poder obtenerlo."
 		Steps.FINISHED:
 			label.text = "¡Tutorial completado!"
 			await get_tree().create_timer(2.0).timeout
-			get_tree().change_scene_to_file("res://Mapa/Mapa.tscn")
+			get_tree().change_scene_to_file("res://Mapa/Mapa_Rework.tscn")
 
 # Esta función la llamaremos desde fuera cuando el jugador cumpla una tarea
 func complete_step(step_completed: int) -> void:

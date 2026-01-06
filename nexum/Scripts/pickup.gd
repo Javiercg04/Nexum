@@ -2,7 +2,7 @@ extends Area3D
 class_name PickupWeapon
 
 var weapon_scene_to_give: PackedScene = load("res://Weapons/Guns/weapon.tscn")
-@export_enum("pistola", "subfusil", "escopeta", "fusil") var weapon_type: String = "pistola"
+@export_enum("pistol", "SMG", "shotgun", "rifle") var weapon_type: String = "pistol"
 @export_enum("common", "rare", "epic", "legendary") var rarity: String = "epic"
 @onready var label_prompt: Label3D = $Label3D
 @onready var particles = $Particles

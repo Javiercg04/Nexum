@@ -19,6 +19,7 @@ var model: String = ""
 @onready var muzzle = $Muzzle
 @onready var timer = $ShootTimer
 @onready var model_container = $Model
+@onready var sound = $Shoot
 
 var can_shoot: bool = true
 
