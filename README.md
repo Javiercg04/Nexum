@@ -23,8 +23,8 @@ https://www.kenney.nl/assets/blocky-characters
 ## Lista de Tareas (Por Responsable)
 
 ### 👤 Javier
-- [ ] **Spawn de Enemigos**
-- [ ] **Rutas de Spawn**
+- [x] **Spawn de Enemigos**
+- [x] **Rutas de Spawn**
 - [x] **Tutorial**
 
 ### 👤 Jorge
@@ -45,7 +45,7 @@ https://www.kenney.nl/assets/blocky-characters
 - [ ] **Sonidos**
 
 ### 👤 Germán
-- [ ] **Cofres y Generación Objetos**
+- [x] **Cofres y Generación Objetos**
 - [ ] **Diversidad Objetos**
 - [x] **Loot Enemigos**
 
