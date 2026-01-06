@@ -24,6 +24,8 @@ var can_shoot: bool = true
 
 var weapon_type = ""
 
+@onready var sound = $Shoot
+
 func configure(stats: Dictionary):
 	damage = stats["damage"]
 	fire_rate = stats["fire_rate"]
@@ -90,6 +92,7 @@ func shoot(target_point: Vector3 = Vector3.ZERO):
 				new_bullet.rotate_y(deg_to_rad(randf_range(-spread * 5, spread * 5)))
 				
 		
+		sound.play()
 
 	# 4. Control de cadencia 
 	can_shoot = false
