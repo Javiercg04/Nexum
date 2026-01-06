@@ -41,15 +41,15 @@ func _process(_delta):
 		_ui_update()
 		
 	if Input.is_action_just_pressed("slot1"):
-		current_slot = 1
+		current_slot = 0
 		inventory_changed.emit()
 		_ui_update()
 	if Input.is_action_just_pressed("slot2"):
-		current_slot = 2
+		current_slot = 1
 		inventory_changed.emit()
 		_ui_update()
 	if Input.is_action_just_pressed("slot3"):
-		current_slot = 3
+		current_slot = 2
 		inventory_changed.emit()
 		_ui_update()
 	
@@ -125,6 +125,7 @@ func _ui_update():
 func drop_item():
 	var pickup = pickup_weapon.instantiate()
 	pickup.global_transform = get_parent().global_transform
+	pickup.position.y = 1.5
 	
 	
 	pickup.rarity = inventory[current_slot].rarity
