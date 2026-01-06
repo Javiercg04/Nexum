@@ -1,6 +1,6 @@
 [gd_scene load_steps=16 format=3 uid="uid://bw7riqny21nc"]
 
-[ext_resource type="PackedScene" uid="uid://wm0sp5nxaj57" path="res://Models/Entities/Demon.fbx" id="1_6nm76"]
+[ext_resource type="PackedScene" uid="uid://te4jtxh7g006" path="res://Models/Entities/Demon.fbx" id="1_6nm76"]
 [ext_resource type="Script" uid="uid://cq5p4jlej6uns" path="res://Scripts/demon.gd" id="2_v1ooq"]
 [ext_resource type="PackedScene" uid="uid://cxakgkyja58j3" path="res://Player/healthbar.tscn" id="3_3h252"]
 [ext_resource type="AudioStream" uid="uid://cgnw7udh3e4oa" path="res://Sounds/Demon.mp3" id="4_4cmtl"]

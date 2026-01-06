@@ -5,7 +5,7 @@ extends RigidBody3D
 @export var points_increment: int = 5
 @export var auto_close_time: float = 1.5
 
-var possible_weapons = ["pistola", "subfusil", "escopeta","fusil"]
+var possible_weapons = ["pistol", "SMG", "shotgun","rifle"]
 @export var weapon_scene: PackedScene
 
 #@export var possible_weapons := {

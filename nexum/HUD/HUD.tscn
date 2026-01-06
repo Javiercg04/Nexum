@@ -1,11 +1,8 @@
-[gd_scene load_steps=9 format=3 uid="uid://bdhgovlyljxwa"]
+[gd_scene load_steps=5 format=3 uid="uid://bdhgovlyljxwa"]
 
 [ext_resource type="FontFile" uid="uid://ckjvfh1k43gbs" path="res://HUD/BlackOpsOne-Regular.ttf" id="1_b7ubu"]
-[ext_resource type="Script" path="res://Scripts/hud.gd" id="1_k5de2"]
+[ext_resource type="Script" uid="uid://ikilj70r5fv1" path="res://Scripts/hud.gd" id="1_k5de2"]
 [ext_resource type="Texture2D" uid="uid://dh4rxpsfjrjsw" path="res://HUD/money.png" id="3_ja1d4"]
-[ext_resource type="Texture2D" uid="uid://da78e0xjeftby" path="res://HUD/blaster-a.png" id="4_lkt0t"]
-[ext_resource type="Texture2D" uid="uid://db21p0xd4nt1h" path="res://HUD/blaster-d.png" id="5_6i5cd"]
-[ext_resource type="Texture2D" uid="uid://v6ph5l5leua1" path="res://HUD/blaster-l.png" id="6_t1yhm"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_5xyro"]
 font = ExtResource("1_b7ubu")
@@ -13,18 +10,6 @@ font_size = 36
 outline_size = 8
 outline_color = Color(0, 0, 0, 1)
 shadow_offset = Vector2(4, 4)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fwgky"]
-bg_color = Color(0, 0, 0, 0)
-border_width_left = 5
-border_width_top = 5
-border_width_right = 5
-border_width_bottom = 5
-border_color = Color(1, 1, 1, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
 
 [node name="HUD" type="CanvasLayer"]
 
@@ -56,40 +41,3 @@ layout_mode = 2
 size_flags_horizontal = 4
 label_settings = SubResource("LabelSettings_5xyro")
 script = ExtResource("1_k5de2")
-
-[node name="HBoxContainer2" type="HBoxContainer" parent="."]
-layout_direction = 2
-anchors_preset = 2
-anchor_top = 1.0
-anchor_bottom = 1.0
-offset_top = -100.0
-offset_right = 300.0
-grow_vertical = 0
-theme_override_constants/separation = 5
-
-[node name="PanelContainer" type="PanelContainer" parent="HBoxContainer2"]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_fwgky")
-
-[node name="TextureRect" type="TextureRect" parent="HBoxContainer2/PanelContainer"]
-layout_mode = 2
-texture = ExtResource("4_lkt0t")
-expand_mode = 2
-
-[node name="PanelContainer2" type="PanelContainer" parent="HBoxContainer2"]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_fwgky")
-
-[node name="TextureRect" type="TextureRect" parent="HBoxContainer2/PanelContainer2"]
-layout_mode = 2
-texture = ExtResource("5_6i5cd")
-expand_mode = 2
-
-[node name="PanelContainer3" type="PanelContainer" parent="HBoxContainer2"]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_fwgky")
-
-[node name="TextureRect" type="TextureRect" parent="HBoxContainer2/PanelContainer3"]
-layout_mode = 2
-texture = ExtResource("6_t1yhm")
-expand_mode = 2
