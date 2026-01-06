@@ -40,6 +40,24 @@ func _process(_delta):
 		inventory_changed.emit()
 		_ui_update()
 		
+	if Input.is_action_just_pressed("slot1"):
+		current_slot = 1
+		inventory_changed.emit()
+		_ui_update()
+	if Input.is_action_just_pressed("slot2"):
+		current_slot = 2
+		inventory_changed.emit()
+		_ui_update()
+	if Input.is_action_just_pressed("slot3"):
+		current_slot = 3
+		inventory_changed.emit()
+		_ui_update()
+	
+	if Input.is_action_just_pressed("drop"):
+		drop_item()
+		inventory_changed.emit()
+		_ui_update()
+		
 
 func get_weapon(index: int) -> Weapon:
 	return inventory[index]
@@ -64,16 +82,7 @@ func add_weapon(weapon: Weapon):
 		return
 	
 	else:
-		var pickup = pickup_weapon.instantiate()
-		pickup.global_transform = get_parent().global_transform
-		
-		pickup.rarity = inventory[current_slot].rarity
-		pickup.weapon_type = inventory[current_slot].weapon_type
-		
-		if pickup.has_method("update_visuals"):
-			pickup.update_visuals()
-
-		get_tree().current_scene.add_child(pickup)
+		drop_item()
 		
 		inventory[current_slot] = weapon
 		inventory_changed.emit()
@@ -112,3 +121,15 @@ func _ui_update():
 			panel.self_modulate = Color(0.257, 1.5, 1.5, 1.0) # Brilla
 		else:
 			panel.self_modulate = Color(1, 1, 1) # Normal
+
+func drop_item():
+	var pickup = pickup_weapon.instantiate()
+	pickup.global_transform = get_parent().global_transform
+	
+	pickup.rarity = inventory[current_slot].rarity
+	pickup.weapon_type = inventory[current_slot].weapon_type
+	
+	if pickup.has_method("update_visuals"):
+		pickup.update_visuals()
+
+	get_tree().current_scene.add_child(pickup)
