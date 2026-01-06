@@ -126,6 +126,7 @@ func drop_item():
 	var pickup = pickup_weapon.instantiate()
 	pickup.global_transform = get_parent().global_transform
 	
+	
 	pickup.rarity = inventory[current_slot].rarity
 	pickup.weapon_type = inventory[current_slot].weapon_type
 	

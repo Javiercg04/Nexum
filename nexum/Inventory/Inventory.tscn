@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://c5pppotg3exdv"]
 
-[ext_resource type="Script" uid="uid://cgh53ok2pe31m" path="res://inventory.gd" id="1_nednh"]
+[ext_resource type="Script" uid="uid://cgh53ok2pe31m" path="res://Scripts/inventory.gd" id="1_nednh"]
 [ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickUpScenes/PickupWeapon.tscn" id="2_xjbm4"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6uu66"]
