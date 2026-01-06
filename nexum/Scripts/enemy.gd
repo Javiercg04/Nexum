@@ -21,14 +21,30 @@ var player_target : Player = null
 
 
 @export var drop_items := {
-	"nothing": { "scene": null, "chance": 20 },
+	"nothing": { "scene": null, "chance": 10 },
+	"glass": {
+		"scene": preload("res://Shield/Scenes/glass.tscn"),
+		"chance": 20
+	},
 	"bottle": {
 		"scene": preload("res://Shield/Scenes/bottle.tscn"),
-		"chance": 40
+		"chance": 15
+	},
+	"barrel": {
+		"scene": preload("res://Shield/Scenes/barrel.tscn"),
+		"chance": 10
 	},
 	"apple": {
 		"scene": preload("res://Healing/Scenes/apple.tscn"),
-		"chance": 40
+		"chance": 20
+	},
+	"burger": {
+		"scene": preload("res://Healing/Scenes/burger.tscn"),
+		"chance": 15
+	},
+	"cake": {
+		"scene": preload("res://Healing/Scenes/cake.tscn"),
+		"chance": 10
 	}
 }
 
