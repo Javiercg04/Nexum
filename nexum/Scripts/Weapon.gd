@@ -6,7 +6,7 @@ class_name Weapon
 @export var damage: int = 10
 @export var fire_rate: float = 0.5 
 @export var automatic: bool = false
-@export var bullet_scene: PackedScene 
+@export var bullet_scene: PackedScene
 
 @export var shot_count: int = 1
 @export var max_range: float = 20.0
@@ -23,8 +23,9 @@ var model: String = ""
 var can_shoot: bool = true
 
 var weapon_type = ""
+var rarity = ""
 
-func configure(stats: Dictionary):
+func configure(stats: Dictionary, _weapon_type: String, _rarity: String):
 	damage = stats["damage"]
 	fire_rate = stats["fire_rate"]
 	spread = stats["spread"]
@@ -34,6 +35,8 @@ func configure(stats: Dictionary):
 	max_range = stats["max_range"]
 	model = stats["model"]
 	bullet_scene = load(stats["bullet"])
+	weapon_type = _weapon_type
+	rarity = _rarity
 	
 	if model_container:
 		model_container.add_child(load(stats["model"]).instantiate())

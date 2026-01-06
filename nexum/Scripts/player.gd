@@ -16,21 +16,19 @@ class_name Player
 @export var strength = 10
 
 #Variables de vida:
-var max_health: float = 100.0
-var current_health: float = 100.0
-
-var max_shield: float = 100.0
-var current_shield: float = 0.0
+@export var health: Health
+@export var shield: Shield
+@export var inventory: Inventory
 
 var can_take_damage = true
 var damage_timeout = 1.0
 
-var inventory: Array[Weapon] = [null,null,null,null]
-var current_slot: int = 0
-const MAX_ITEMS = 3
 var melee = false
 
 const BLEND_SPEED = 10.0
+
+func _ready():
+	inventory.inventory_changed.connect(_on_inventory_changed)
 
 func get_mouse_position_3d() -> Vector3:
 	var mouse_pos = get_viewport().get_mouse_position()
@@ -47,21 +45,6 @@ func rotar_hacia_mouse(delta: float):
 		var target_angle = atan2(look_direction.x, look_direction.z)
 		rotation.y = lerp_angle(rotation.y, target_angle, delta * 10.0)
 
-func _process(_delta):
-	if Input.is_action_just_pressed("scroll_down"):
-		weapon_holder.remove_child(inventory[current_slot])
-		current_slot = posmod(current_slot + 1, MAX_ITEMS)
-		if inventory[current_slot] != null:
-			weapon_holder.add_child(inventory[current_slot])
-		print(current_slot)
-		
-	if Input.is_action_just_pressed("scroll_up"):
-		weapon_holder.remove_child(inventory[current_slot])
-		current_slot = posmod(current_slot - 1, MAX_ITEMS)
-		if inventory[current_slot] != null:
-			weapon_holder.add_child(inventory[current_slot])
-		print(current_slot)
-		
 func _physics_process(delta: float) -> void:
 	# 1. Gravedad
 	if not is_on_floor():
@@ -93,7 +76,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		rotar_hacia_mouse(delta)
 
-	if !melee and inventory[current_slot] != null:
+	if !melee and inventory.get_current_weapon() != null:
 		var apretando_boton = false
 		
 		# Lógica Híbrida:
@@ -102,16 +85,16 @@ func _physics_process(delta: float) -> void:
 			apretando_boton = true
 			
 		# 2. ¿Mantienes pulsado Y el arma es automática? (Para la ráfaga continua)
-		elif Input.is_action_pressed("attack") and inventory[current_slot].get("automatic") == true:
+		elif Input.is_action_pressed("attack") and inventory.get_current_weapon().get("automatic") == true:
 			apretando_boton = true
 		
 		if apretando_boton:
 			rotar_hacia_mouse(delta) 
-			realizar_disparo()
+			shoot()
 
 	var move_speed = Vector2(velocity.x,velocity.z).length()
 	
-	if !melee:
+	if inventory.get_current_weapon():
 		var target_hold = 0.0 if move_speed > 0 else 1.0
 		var current_hold = anim_tree.get("parameters/BlendTree/Blend2/blend_amount")
 		var new_hold = lerp(float(current_hold), target_hold, delta * BLEND_SPEED)
@@ -120,46 +103,26 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	
 func add_weapon(weapon: Weapon):
+	inventory.add_weapon(weapon)
 	
-	if inventory[current_slot] == null:
-		inventory[current_slot] = weapon
-		weapon_holder.add_child(weapon)
-		return
 	
-	if free_slots() > 0:
-		var empty_slot = 0
-		while inventory[empty_slot] != null:
-			empty_slot += 1
-		inventory[empty_slot] = weapon
-		weapon_holder.add_child(weapon)
-		return
-
-func free_slots():
-	var free = 0
-	for w in inventory:
-		if w == null:
-			free += 1
-	return free
+func _on_inventory_changed():
+	for child in weapon_holder.get_children():
+		weapon_holder.remove_child(child)
+	if inventory.get_current_weapon():
+		weapon_holder.add_child(inventory.get_current_weapon())
 
 func take_damage(damage: float):
-	var shield := $DataBars/Shield/Sprite3D
-	var health := $DataBars/Health/Sprite3D
 	
-	if shield.real_value > 0:
+	if shield.current_shield >= damage:
 		shield.take_damage(damage)
-		current_shield -= max(0,damage)
-		if shield.real_value <= 0:
-			var leftover = -shield.real_value
-			if leftover > 0:
-				health.take_damage(leftover)
-				current_health -= leftover
-	else:
-		health.take_damage(damage)
-		current_health -= damage
-	
-	if current_health <= 0:
-		die()
 		return
+	else:
+		var shield_damage = shield.current_shield
+		var leftover = damage - shield_damage
+		
+		shield.take_damage(shield_damage)
+		health.take_damage(leftover)
 	
 	can_take_damage = false
 	await get_tree().create_timer(damage_timeout).timeout
@@ -168,8 +131,9 @@ func take_damage(damage: float):
 func die():
 	if not is_physics_processing():
 		return
-	set_physics_process(false) 
-	velocity = Vector3.ZERO    
+		
+	set_physics_process(false)
+	velocity = Vector3.ZERO
 
 	$CollisionShape3D.set_deferred("disabled", true)
 	
@@ -181,7 +145,7 @@ func die():
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("attack"):
 		if !anim_tree.get("parameters/BlendTree/AttackType/active"):
-			if melee:
+			if not inventory.get_current_weapon():
 				# 1. Le decimos al AnimationTree que cambie a la rama de "attack"
 				anim_tree.set("parameters/BlendTree/Transition/transition_request", "attack")
 				
@@ -202,12 +166,11 @@ func _unhandled_input(event: InputEvent) -> void:
 				
 		
 func heal(amount: float) -> void:
-	current_health = min(current_health + amount, max_health)
-	$DataBars/Health/Sprite3D.heal(amount)
+	health.heal(amount)
 	
 func get_shield(amount: float) -> void:
-	current_shield = min(current_shield + amount, max_shield)
-	$DataBars/Shield/Sprite3D.get_shield(amount)
+	print(amount)
+	shield.grant_shield(amount)
 
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
@@ -218,14 +181,14 @@ func _on_area_3d_area_entered(area: Area3D) -> void:
 		set_deferred("monitoring", false)
 		
 		
-func realizar_disparo():
+func shoot():
 	# Activar animación
 	anim_tree.set("parameters/BlendTree/Transition/transition_request", "shoot")
 	anim_tree.set("parameters/BlendTree/AttackType/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE)
 	
-	if inventory[current_slot].has_method("shoot"):
+	if inventory.get_current_weapon().has_method("shoot"):
 		var target = get_mouse_position_3d()
 		if target:
-			inventory[current_slot].shoot(target)
+			inventory.get_current_weapon().shoot(target)
 		else:
-			inventory[current_slot].shoot()
+			inventory.get_current_weapon().shoot()

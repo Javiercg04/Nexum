@@ -47,10 +47,18 @@ func die() -> void:
 		
 	dying = true
 
+	var map = get_tree().current_scene
+	reparent(map,true)
+	var parent = get_parent()
+	
+	if parent is PathFollow3D:
+		parent.queue_free()
+	
 	set_physics_process(false)
 	velocity = Vector3.ZERO
 
 	$CollisionShape3D.set_deferred("disabled", true)
+	$Hurtbox/CollisionShape3D.set_deferred("disabled",true)
 	
 	state_machine.travel("die")
 	GameData.add_kill_score(enemy_type)
@@ -61,8 +69,6 @@ func die() -> void:
 	queue_free()
 
 func take_damage(damage: float):
-	print("attacked")
-	print(GameData.score)
 	
 	var health_bar := $Health/Sprite3D
 	
@@ -85,7 +91,7 @@ func drop_loot():
 			if item["scene"] == null:
 				return
 			var instance = item["scene"].instantiate()
-			get_parent().add_child(instance)
+			get_tree().root.add_child(instance)
 			instance.global_position = global_position
 			return
 	

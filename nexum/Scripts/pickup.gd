@@ -1,4 +1,5 @@
 extends Area3D
+class_name PickupWeapon
 
 var weapon_scene_to_give: PackedScene = load("res://Weapons/Guns/weapon.tscn")
 @export_enum("pistola", "subfusil", "escopeta", "fusil") var weapon_type: String = "pistola"
@@ -8,10 +9,10 @@ var weapon_scene_to_give: PackedScene = load("res://Weapons/Guns/weapon.tscn")
 @onready var mesh = $MeshInstance3D
 
 var type_model = {
-	"pistola": "res://Weapons/blaster-a.fbx",
-	"subfusil": "res://Weapons/blaster-d.fbx",
-	"escopeta": "res://Weapons/blaster-l.fbx",
-	"fusil": "res://Weapons/blaster-f.fbx"
+	"pistol": "res://Weapons/blaster-a.fbx",
+	"SMG": "res://Weapons/blaster-d.fbx",
+	"shotgun": "res://Weapons/blaster-l.fbx",
+	"rifle": "res://Weapons/blaster-f.fbx"
 }
 
 var rarity_materials = {
@@ -51,30 +52,25 @@ func _on_body_entered(body):
 	if body.has_method("add_weapon"):
 		player_in_range = body  
 		if label_prompt:
-			print("DEBUG: Jugador entró")
 			_update_prompt_text()
 			label_prompt.visible = true 
 		
 
 func _on_body_exited(body: Node3D) -> void:
-	print(body,player_in_range)
 	if body == player_in_range:
-		print("DEBUG: Jugador salió")
 		player_in_range = null
 		if label_prompt: label_prompt.visible = false
 
 func pick_up_weapon():
-	print("DEBUG: Intentando recoger...")
 	if weapon_scene_to_give == null:
 		return
 		
 	if player_in_range != null:
 		# 1. Buscamos los stats en el diccionario global
 		var stats = GameData.get_weapon_config(weapon_type, rarity)
-		print(stats)
 		
 		var weapon: Weapon = weapon_scene_to_give.instantiate()
-		weapon.configure(stats)
+		weapon.configure(stats, weapon_type, rarity)
 		
 		# 2. Se lo damos al jugador
 		player_in_range.add_weapon(weapon)
@@ -84,14 +80,11 @@ func pick_up_weapon():
 		
 func update_visuals():
 	if particles:
-		print(particles)
 		var base_mesh = particles.draw_pass_1
 		if base_mesh and base_mesh.material:
-			print(rarity_materials.get(rarity))
 			var unique_material = load(rarity_materials.get(rarity, "res://Weapons/RarityMaterials/common.tres"))
 			particles.material_override = unique_material
 	if mesh:
-		print("mesh")
 		mesh.add_child(load(type_model.get(weapon_type)).instantiate())
 			
 func init_destroy():

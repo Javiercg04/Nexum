@@ -6,6 +6,8 @@ class_name SpawnerMaestro
 @export var spawn_radius: float = 2.0
 @export var path: Path3D = null
 
+var local_enemies_count: int = 0
+
 var player : Player = null
 
 func _ready() -> void:
