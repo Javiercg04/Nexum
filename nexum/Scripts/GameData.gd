@@ -10,7 +10,7 @@ var current_enemies: int = 0
 const MAX_ENEMIES: int = 50
 
 var weapon_stats = {
-	"pistola": {
+	"pistol": {
 		"damage": 10,
 		"fire_rate": 0.5,
 		"spread": 0.0,
@@ -22,7 +22,7 @@ var weapon_stats = {
 		"bullet": "res://Weapons/Bullets/bullet_pistol.tscn"
 		
 	},
-	"subfusil": {
+	"SMG": {
 		"damage": 5,
 		"fire_rate": 0.1,
 		"spread": 0.0,
@@ -33,7 +33,7 @@ var weapon_stats = {
 		"model": "res://Weapons/blaster-d.fbx",
 		"bullet": "res://Weapons/Bullets/bullet_SMG.tscn"
 	},
-	"escopeta": {
+	"shotgun": {
 		"damage": 20, 
 		"fire_rate": 1.0,
 		"spread": 2.0,
@@ -44,7 +44,7 @@ var weapon_stats = {
 		"model":  "res://Weapons/blaster-l.fbx",
 		"bullet": "res://Weapons/Bullets/bullet_shotgun.tscn"
 	},
-	"fusil": {
+	"rifle": {
 		"damage": 17, 
 		"fire_rate": 0.3,
 		"spread": 0.01,
@@ -127,4 +127,3 @@ func add_kill_score(enemy_type: String):
 	score += final_points
 	emit_signal("score_updated", score)
 	
-	print("Muerte: ", enemy_type, " | Puntos: ", final_points, " | Total: ", score)

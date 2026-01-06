@@ -3229,7 +3229,7 @@ depth = 50.0
 polygon = PackedVector2Array(100, -80, 100, 80, -100, 80, -100, -80, 100, -80, -101, -81, -101, 81, 101, 81, 101, -81)
 
 [node name="Player" parent="." instance=ExtResource("11_2x47b")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020376682, 0, -14.702923)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020376682, 0, 12.234142)
 
 [node name="RigidBody3D" parent="." instance=ExtResource("59_nu8gx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.207285, -0.01011448, 65.19538)
