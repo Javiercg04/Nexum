@@ -133,3 +133,5 @@ func drop_item():
 		pickup.update_visuals()
 
 	get_tree().current_scene.add_child(pickup)
+	
+	inventory[current_slot] = null
