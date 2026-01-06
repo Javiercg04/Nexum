@@ -17,9 +17,10 @@ config/icon="res://icon.svg"
 
 [autoload]
 
+Keybinds="*res://Scripts/KeyBinds.gd"
 GameData="*res://Scripts/GameData.gd"
 Achievements="*res://Scripts/Achievements.gd"
-Keybinds="*res://Scripts/KeyBinds.gd"
+MusicManager="*res://Scripts/MusicManager.gd"
 
 [display]
 

@@ -1,8 +1,9 @@
-[gd_scene load_steps=18 format=3 uid="uid://b5n5cu83arukk"]
+[gd_scene load_steps=19 format=3 uid="uid://b5n5cu83arukk"]
 
 [ext_resource type="PackedScene" uid="uid://c5bxdyoap3lng" path="res://Models/Entities/character-l.fbx" id="1_m4rhk"]
 [ext_resource type="Script" uid="uid://bjvpq7v24ak61" path="res://Scripts/zombie.gd" id="2_7toqp"]
 [ext_resource type="PackedScene" uid="uid://cxakgkyja58j3" path="res://Player/healthbar.tscn" id="3_5xe6q"]
+[ext_resource type="AudioStream" uid="uid://drqnh6jeprjdt" path="res://Sounds/Zombie.mp3" id="4_d3phm"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_eq8ey"]
 size = Vector3(0.39904785, 0.2722168, 0.4111328)
@@ -63,19 +64,19 @@ viewport_path = NodePath("SubViewport")
 script = ExtResource("2_7toqp")
 
 [node name="root" parent="character-l" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.088428415, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.010265029, 0)
 
 [node name="leg-left" parent="character-l/root" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.51551867, -0.85687816, 0, 0.85687816, 0.51551867, 0.2, 1, 2.0348877e-14)
+transform = Transform3D(1, 0, 0, 0, 0.9967878, 0.08008601, 0, -0.08008601, 0.9967878, 0.2, 1, 2.0348877e-14)
 
 [node name="leg-right" parent="character-l/root" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.51551867, 0.85687816, 0, -0.85687816, 0.51551867, -0.2, 1, 2.183782e-14)
+transform = Transform3D(1, 0, 0, 0, 0.9967878, -0.08008602, 0, 0.08008602, 0.9967878, -0.2, 1, 2.183782e-14)
 
 [node name="arm-left" parent="character-l/root/torso" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.56247264, 0.8268158, 0, -0.8268158, 0.56247264, 0.39999986, 1.1, -0.099999905)
+transform = Transform3D(1, 0, 0, 0, 0.9961376, -0.08780463, 0, 0.08780463, 0.9961376, 0.39999986, 1.1, -0.099999905)
 
 [node name="arm-right" parent="character-l/root/torso" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.5624725, -0.8268156, 0, 0.8268156, 0.5624725, -0.4000001, 1.1, -0.099999905)
+transform = Transform3D(1, 0, 0, 0, 0.99613744, 0.08780448, 0, -0.08780448, 0.99613744, -0.4000001, 1.1, -0.099999905)
 
 [node name="Area3D" type="Area3D" parent="character-l/root/torso/arm-right" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.99999946, 0.0010894275, 0, -0.0010894275, 0.99999946, 0.4000001, -1.79989, 0.10196082)
@@ -88,7 +89,7 @@ transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.5973995, 0.93436676,
 shape = SubResource("BoxShape3D_eq8ey")
 
 [node name="head" parent="character-l/root/torso" index="2"]
-transform = Transform3D(0.09766148, 0, 0.021499716, 0, 0.10000001, 0, -0.021499712, 0, 0.097661495, 0, 1.2, 0)
+transform = Transform3D(0.0999523, 0, -0.0030886962, 0, 0.10000001, 0, 0.003088696, 0, 0.09995231, 0, 1.2, 0)
 
 [node name="AnimationTree" type="AnimationTree" parent="." index="2"]
 tree_root = SubResource("AnimationNodeStateMachine_eq8ey")
@@ -119,5 +120,9 @@ collision_mask = 0
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" index="0"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0008239746, 1.4298893, 0.0013275146)
 shape = SubResource("BoxShape3D_nckgq")
+
+[node name="Zombie" type="AudioStreamPlayer3D" parent="." index="7"]
+stream = ExtResource("4_d3phm")
+bus = &"Sounds"
 
 [connection signal="area_entered" from="character-l/root/torso/arm-right/Area3D" to="." method="_on_area_3d_area_entered"]

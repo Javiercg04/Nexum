@@ -1,12 +1,16 @@
 extends Enemy
 
 @onready var weapon_hitbox = $"CharacterArmature/Skeleton3D/BoneAttachment3D/Area3D"
+@onready var sound = $Demon
 
 func _ready() -> void:
 	navigation.target_desired_distance = 1.5
 	navigation.path_desired_distance = 0.5
 	strength = 3
-	
+
+	sound.bus = "Sounds"
+	sound.stream.loop = true
+	sound.play()
 	
 	set_movement_target_position(Vector3(0,1,0))
 

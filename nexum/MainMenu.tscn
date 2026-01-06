@@ -1,8 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://bnbfuol0lhh8l"]
+[gd_scene load_steps=3 format=3 uid="uid://bnbfuol0lhh8l"]
 
 [ext_resource type="Script" uid="uid://wf8m0uh5rg6" path="res://mainMenu.gd" id="1_h7a2f"]
 [ext_resource type="Texture2D" uid="uid://b1c5ejdk4q6w6" path="res://Images/Cover.jpg" id="1_i26rj"]
-[ext_resource type="AudioStream" uid="uid://b73pvh51t1nur" path="res://Music/Gustavo Santaolalla - The Last of Us (Main Theme)  The Last of Us.mp3" id="2_eiy7p"]
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -23,11 +22,6 @@ grow_vertical = 2
 texture = ExtResource("1_i26rj")
 expand_mode = 2
 stretch_mode = 6
-
-[node name="Music" type="AudioStreamPlayer2D" parent="."]
-stream = ExtResource("2_eiy7p")
-volume_db = 24.0
-autoplay = true
 
 [node name="Buttons" type="Control" parent="."]
 layout_mode = 1
@@ -61,7 +55,7 @@ offset_bottom = 527.0
 size_flags_vertical = 2
 flat = true
 
-[node name="Logros" type="Button" parent="Buttons"]
+[node name="Achievements" type="Button" parent="Buttons"]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 582.0
@@ -70,7 +64,7 @@ offset_bottom = 655.0
 size_flags_vertical = 8
 flat = true
 
-[node name="Music" type="Button" parent="Buttons"]
+[node name="Sound" type="Button" parent="Buttons"]
 layout_mode = 0
 offset_left = 1027.0
 offset_top = 2.0

@@ -1,13 +1,17 @@
 extends Enemy
 
 @onready var weapon_hitbox = $"character-l/root/torso/arm-right/Area3D"
+@onready var sound = $Zombie
 
 func _ready() -> void:
 	navigation.target_desired_distance = 1.5
 	navigation.path_desired_distance = 0.5
 	strength = 3
-	
-	
+	sound.bus = "Sounds"
+	sound.stream.loop = true
+	sound.play()
+
+
 	set_movement_target_position(Vector3(0,0,0))
 
 

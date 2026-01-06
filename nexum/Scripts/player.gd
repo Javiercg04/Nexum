@@ -15,6 +15,10 @@ class_name Player
 @export var JUMP_VELOCITY = 5.5
 @export var strength = 10
 
+@onready var sound = $Shoot
+
+
+
 #Variables de vida:
 var max_health: float = 100.0
 var current_health: float = 100.0
@@ -100,10 +104,13 @@ func _physics_process(delta: float) -> void:
 		# 1. ¿Acabas de pulsar? (Prioridad al clic inicial para disparar SIEMPRE la primera bala)
 		if Input.is_action_just_pressed("attack"):
 			apretando_boton = true
+			sound.play()
 			
 		# 2. ¿Mantienes pulsado Y el arma es automática? (Para la ráfaga continua)
 		elif Input.is_action_pressed("attack") and inventory[current_slot].get("automatic") == true:
 			apretando_boton = true
+			sound.play()
+			
 		
 		if apretando_boton:
 			rotar_hacia_mouse(delta) 
