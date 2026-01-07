@@ -18,8 +18,6 @@ func get_scene() -> PackedScene:
 	for entry in entries:
 		cursor += entry.weight
 		if roll <= cursor:
-			# Si la entrada es un Item, devolverá la escena.
-			# Si la entrada es OTRA Tabla, llamará a su propio get_scene() recursivamente.
 			return entry.get_scene()
 	
 	return null

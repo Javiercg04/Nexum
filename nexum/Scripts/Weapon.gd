@@ -13,7 +13,6 @@ var can_shoot: bool = true
 
 func configure(_stats: WeaponData):
 	stats = _stats
-	print(stats)
 
 func _ready():
 	timer.wait_time = stats.fire_rate
@@ -26,7 +25,6 @@ func shoot(target_point: Vector3 = Vector3.ZERO):
 	# Repetimos el proceso por cada bala que tenga el arma
 	for i in range(stats.shot_count):
 		var new_bullet = stats.bullet_scene.instantiate()
-		
 		
 		# 1. Posición inicial
 		new_bullet.global_position = muzzle.global_position
@@ -62,7 +60,6 @@ func shoot(target_point: Vector3 = Vector3.ZERO):
 			if stats.spread > 0:
 				new_bullet.rotate_y(deg_to_rad(randf_range(-stats.spread * 5, stats.spread * 5)))
 				
-		
 		sound.play()
 
 	# 4. Control de cadencia 

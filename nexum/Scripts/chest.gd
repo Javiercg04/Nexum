@@ -8,13 +8,6 @@ extends RigidBody3D
 var possible_weapons = ["pistol", "SMG", "shotgun","rifle"]
 @export var weapon_scene: PackedScene
 
-#@export var possible_weapons := {
-	#"pistola": preload("res://Weapons/PickUpScenes/PickupPistol.tscn"),
-	#"subfusil": preload("res://Weapons/PickUpScenes/PickupSMG.tscn"),
-	#"escopeta": preload("res://Weapons/PickUpScenes/PickupShotgun.tscn"),
-	#"fusil": preload("res://Weapons/PickUpScenes/PickupRifle.tscn")
-#}
-
 @export var rarity_weights := {
 	"common": 60,
 	"rare": 25,
@@ -114,7 +107,7 @@ func roll_rarity() -> String:
 		if roll < acc:
 			return rarity
 
-	return "comun"
+	return "common"
 
 
 func _on_area_entered(body):

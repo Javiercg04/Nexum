@@ -187,9 +187,10 @@ func shoot():
 		return 
 	
 	anim_tree.set("parameters/BlendTree/Transition/transition_request", "shoot")
+	anim_tree.set("parameters/BlendTree/AttackType/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT)
 	anim_tree.set("parameters/BlendTree/AttackType/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE)
 	
-	if weapon.has_method("shoot") and weapon.can_shoot:
+	if weapon.has_method("shoot"):
 		var target = get_mouse_position_3d()
 		if target:
 			inventory.get_current_weapon().shoot(target)

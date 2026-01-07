@@ -9,6 +9,8 @@ var current_enemies: int = 0
 #var enemigos_por_ronda: int = 0
 const MAX_ENEMIES: int = 50
 
+var current_loot_table: LootTable = load("res://Resources/Objects/healing_loot_table.tres")
+
 var weapon_stats = {
 	"pistol": load("res://Resources/Weapons/pistol.tres"),
 	"SMG": load("res://Resources/Weapons/SMG.tres"),

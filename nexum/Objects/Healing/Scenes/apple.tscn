@@ -16,6 +16,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012207031, -0.023228884, 0)
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_446ii")
+heal_amount = 15.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Apple"]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.0054017305, 0.30066508, -0.0056396425)

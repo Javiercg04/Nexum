@@ -1,3 +1,4 @@
+#LootItem.gd
 extends Resource
 class_name LootItem
 

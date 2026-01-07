@@ -50,9 +50,6 @@ var player_target : Player = null
 	}
 }
 
-#Weapons:
-var weapon: Node3D = null
-
 func set_movement_target_position(target: Vector3):
 	navigation.set_target_position(target)
 
@@ -87,16 +84,9 @@ func take_damage(damage: float):
 	health.take_damage(damage)
 		
 func drop_loot():
-	var random = randi() % 100
 	
-	var accumulated := 0
-	for item in drop_items.values():
-		accumulated += item["chance"]
-		if random < accumulated:
-			if item["scene"] == null:
-				return
-			var instance = item["scene"].instantiate()
-			get_tree().root.add_child(instance)
-			instance.global_position = global_position
-			return
+	var instance = GameData.current_loot_table.get_scene().instantiate()
+	get_tree().root.add_child(instance)
+	instance.global_position = global_position
+	return
 	
