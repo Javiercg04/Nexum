@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://yc1hr2hpwe1i"]
 
-[ext_resource type="Script" uid="uid://cy4dw2iapnoii" path="res://Player/health.gd" id="1_5mkej"]
+[ext_resource type="Script" uid="uid://cy4dw2iapnoii" path="res://Player/health.gd" id="1_3nttr"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_aokll"]
 viewport_path = NodePath("Sprite3D/SubViewport")
@@ -29,7 +29,7 @@ corner_radius_bottom_left = 3
 expand_margin_bottom = 3.0
 
 [node name="Health" type="Node3D"]
-script = ExtResource("1_5mkej")
+script = ExtResource("1_3nttr")
 
 [node name="Sprite3D" type="Sprite3D" parent="."]
 billboard = 1

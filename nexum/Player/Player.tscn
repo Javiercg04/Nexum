@@ -2,10 +2,10 @@
 
 [ext_resource type="PackedScene" uid="uid://ddstckrtjx7ck" path="res://Models/Entities/character-d.fbx" id="1_xhfnw"]
 [ext_resource type="Script" uid="uid://cffbtlw20u75c" path="res://Scripts/player.gd" id="2_tok1r"]
-[ext_resource type="PackedScene" uid="uid://cruxuoqyp1mf0" path="res://Player/Shield.tscn" id="5_8g4oa"]
+[ext_resource type="PackedScene" uid="uid://cruxuoqyp1mf0" path="res://Components/Shield.tscn" id="5_8g4oa"]
 [ext_resource type="Script" uid="uid://ddqy70tqlh6qy" path="res://Player/spring_arm_3d.gd" id="6_6ysni"]
-[ext_resource type="PackedScene" uid="uid://c5pppotg3exdv" path="res://Inventory/Inventory.tscn" id="6_s1rgi"]
-[ext_resource type="PackedScene" uid="uid://yc1hr2hpwe1i" path="res://Player/Health.tscn" id="6_vlldt"]
+[ext_resource type="PackedScene" uid="uid://c5pppotg3exdv" path="res://Components/Inventory/Inventory.tscn" id="6_s1rgi"]
+[ext_resource type="PackedScene" uid="uid://yc1hr2hpwe1i" path="res://Components/Health.tscn" id="6_vlldt"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6ysni"]
 size = Vector3(0.39904785, 0.2722168, 0.4111328)

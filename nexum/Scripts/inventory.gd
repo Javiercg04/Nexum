@@ -12,10 +12,10 @@ var current_slot: int = 0
 @export var UISlots: HBoxContainer
 
 var weapon_sprites = {
-	"pistol": preload("res://Inventory/pistol.png"),
-	"rifle": preload("res://Inventory/rifle.png"),
-	"shotgun": preload("res://Inventory/shotgun.png"),
-	"SMG": preload("res://Inventory/SMG.png")
+	"pistol": preload("res://Components/Inventory/pistol.png"),
+	"rifle": preload("res://Components/Inventory/rifle.png"),
+	"shotgun": preload("res://Components/Inventory/shotgun.png"),
+	"SMG": preload("res://Components/Inventory/SMG.png")
 }
 
 var rarity_colors = {

@@ -10,9 +10,11 @@ class_name Enemy
 @export var speed = 4.0
 ## Tipos de enemigos aceptados a 1/1/2026
 @export_enum("zombie", "Demon", "Goleling") var enemy_type: String = "zombie"
+
 @export var strength: float = 50.0
-@export var max_health: float = 100.0
-var health: float = 100.0
+
+@export var health: Health
+
 @export var attack_cooldown: float = 1
 var onCooldowm: bool = false
 var dying: bool = false
@@ -51,11 +53,8 @@ var player_target : Player = null
 #Weapons:
 var weapon: Node3D = null
 
-
 func set_movement_target_position(target: Vector3):
 	navigation.set_target_position(target)
-	pass
-
 
 func die() -> void:
 	if dying:
@@ -85,17 +84,7 @@ func die() -> void:
 	queue_free()
 
 func take_damage(damage: float):
-	
-	var health_bar := $Health/Sprite3D
-	
-	if health_bar:
-		health_bar.take_damage(damage)
-	health -= damage
-	
-	if health <= 0:
-		die()
-		return
-		
+	health.take_damage(damage)
 		
 func drop_loot():
 	var random = randi() % 100
