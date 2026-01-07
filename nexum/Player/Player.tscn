@@ -1,17 +1,17 @@
-[gd_scene load_steps=26 format=3 uid="uid://bu58yhy4w7b74"]
+[gd_scene load_steps=25 format=3 uid="uid://bu58yhy4w7b74"]
 
 [ext_resource type="PackedScene" uid="uid://ddstckrtjx7ck" path="res://Models/Entities/character-d.fbx" id="1_xhfnw"]
 [ext_resource type="Script" uid="uid://cffbtlw20u75c" path="res://Scripts/player.gd" id="2_tok1r"]
-[ext_resource type="PackedScene" uid="uid://cruxuoqyp1mf0" path="res://Player/Shield.tscn" id="5_8g4oa"]
-[ext_resource type="Script" uid="uid://ddqy70tqlh6qy" path="res://Player/spring_arm_3d.gd" id="6_6ysni"]
-[ext_resource type="PackedScene" uid="uid://c5pppotg3exdv" path="res://Inventory/Inventory.tscn" id="6_s1rgi"]
-[ext_resource type="PackedScene" uid="uid://yc1hr2hpwe1i" path="res://Player/Health.tscn" id="6_vlldt"]
+[ext_resource type="PackedScene" uid="uid://cruxuoqyp1mf0" path="res://Components/Shield.tscn" id="5_8g4oa"]
+[ext_resource type="Script" uid="uid://ddqy70tqlh6qy" path="res://Scripts/spring_arm_3d.gd" id="6_6ysni"]
+[ext_resource type="PackedScene" uid="uid://c5pppotg3exdv" path="res://Components/Inventory/Inventory.tscn" id="6_s1rgi"]
+[ext_resource type="PackedScene" uid="uid://yc1hr2hpwe1i" path="res://Components/Health.tscn" id="6_vlldt"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6ysni"]
 size = Vector3(0.39904785, 0.2722168, 0.4111328)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_ddoul"]
-size = Vector3(1.9686279, 2.7216644, 0.8024292)
+[sub_resource type="BoxShape3D" id="BoxShape3D_8g4oa"]
+size = Vector3(1.5, 3, 1)
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_j23h2"]
 animation = &"holding-left-shoot"
@@ -21,32 +21,32 @@ animation = &"attack-melee-left"
 
 [sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_v0k0e"]
 filter_enabled = true
-filters = ["character-d/root/torso", "character-d/root/torso/arm-left", "character-d/root/torso/head"]
+filters = ["character-d/root/torso", "character-d/root/torso/arm-left", "character-d/root/torso/head", "character-l/root/torso", "character-l/root/torso/arm-right", "character-l/root/torso/head"]
 fadein_time = 0.2
 fadeout_time = 0.1
 
 [sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_tok1r"]
 filter_enabled = true
-filters = ["character-d/root/torso/arm-left", "character-d/root/torso/arm-right"]
+filters = ["character-d/root/torso/arm-left", "character-d/root/torso/arm-right", "character-l/root/torso/arm-left", "character-l/root/torso/arm-right"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ddoul"]
 animation = &"holding-left"
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8g4oa"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_qttcr"]
 animation = &"idle"
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_6ysni"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_woaex"]
 animation = &"walk"
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_vlldt"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8400b"]
 animation = &"sprint"
 
 [sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_s1rgi"]
-blend_point_0/node = SubResource("AnimationNodeAnimation_8g4oa")
+blend_point_0/node = SubResource("AnimationNodeAnimation_qttcr")
 blend_point_0/pos = Vector2(0, 0)
-blend_point_1/node = SubResource("AnimationNodeAnimation_6ysni")
+blend_point_1/node = SubResource("AnimationNodeAnimation_woaex")
 blend_point_1/pos = Vector2(0, 1)
-blend_point_2/node = SubResource("AnimationNodeAnimation_vlldt")
+blend_point_2/node = SubResource("AnimationNodeAnimation_8400b")
 blend_point_2/pos = Vector2(1, 0)
 
 [sub_resource type="AnimationNodeTransition" id="AnimationNodeTransition_5wa8t"]
@@ -60,7 +60,7 @@ input_1/break_loop_at_end = false
 input_1/reset = true
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_j23h2"]
-graph_offset = Vector2(-282.55017, 141.12352)
+graph_offset = Vector2(-177.4555, 370.5371)
 nodes/output/position = Vector2(1080, 240)
 nodes/Movement/node = SubResource("AnimationNodeBlendSpace2D_s1rgi")
 nodes/Movement/position = Vector2(60, 200)
@@ -86,7 +86,7 @@ advance_mode = 2
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_j23h2"]
 
-[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_tok1r"]
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_6ysni"]
 states/BlendTree/node = SubResource("AnimationNodeBlendTree_j23h2")
 states/BlendTree/position = Vector2(435, 100)
 states/die/node = SubResource("AnimationNodeAnimation_s1rgi")
@@ -94,9 +94,6 @@ states/die/position = Vector2(612, 100)
 transitions = ["Start", "BlendTree", SubResource("AnimationNodeStateMachineTransition_0j2ni"), "BlendTree", "die", SubResource("AnimationNodeStateMachineTransition_j23h2")]
 
 [sub_resource type="SeparationRayShape3D" id="SeparationRayShape3D_6ysni"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_8g4oa"]
-size = Vector3(1.6190491, 2.7250977, 0.81677246)
 
 [node name="character-d" node_paths=PackedStringArray("weapon_holder", "health", "shield", "inventory") groups=["player"] instance=ExtResource("1_xhfnw")]
 collision_layer = 49
@@ -108,24 +105,21 @@ shield = NodePath("Shield")
 inventory = NodePath("Inventory")
 
 [node name="root" parent="character-d" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009688806, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00069364056, 0)
 
 [node name="leg-left" parent="character-d/root" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.9952006, 0.097853415, 0, -0.097853415, 0.9952006, 0.2, 1, 2.0348877e-14)
+transform = Transform3D(1, 0, 0, 0, 0.99999195, 0.003910895, 0, -0.003910895, 0.99999195, 0.2, 1, 2.0348877e-14)
 
 [node name="leg-right" parent="character-d/root" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.99520046, -0.09785358, 0, 0.09785358, 0.99520046, -0.2, 1, 2.183782e-14)
+transform = Transform3D(1, 0, 0, 0, 0.99999195, -0.003910912, 0, 0.003910912, 0.99999195, -0.2, 1, 2.183782e-14)
 
 [node name="torso" parent="character-d/root" index="2"]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0.7, 0)
 
 [node name="arm-left" parent="character-d/root/torso" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.95849305, 0.28511465, 0, -0.28511465, 0.95849305, 0.39999998, 1.1, -0.099999994)
+transform = Transform3D(1, 0, 0, 0, 0.9517331, 0.30692515, 0, -0.30692515, 0.9517331, 0.39999998, 1.1, -0.099999994)
 
-[node name="WeaponHolder2" type="Marker3D" parent="character-d/root/torso/arm-left" index="0"]
-transform = Transform3D(-1, 8.742276e-08, 3.82137e-15, 0, -4.371138e-08, 0.9999998, 8.742278e-08, 0.9999998, 4.371138e-08, 0.2107017, -1.2219224, 0)
-
-[node name="Area3D" type="Area3D" parent="character-d/root/torso/arm-left" index="1"]
+[node name="Area3D" type="Area3D" parent="character-d/root/torso/arm-left" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.99999946, 0.0010894275, 0, -0.0010894275, 0.99999946, -0.39999986, -1.79989, 0.10196082)
 collision_layer = 0
 collision_mask = 8
@@ -135,25 +129,21 @@ monitoring = false
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 1.1641532e-10, 0, -1.1641532e-10, 1.5, 0.6190376, 0.9343668, -0.103027366)
 shape = SubResource("BoxShape3D_6ysni")
 
-[node name="WeaponHolder" type="Marker3D" parent="character-d/root/torso/arm-left" index="2"]
+[node name="WeaponHolder" type="Marker3D" parent="character-d/root/torso/arm-left" index="1"]
 transform = Transform3D(-1, 8.742276e-08, 3.82137e-15, 0, -4.371138e-08, 0.9999998, 8.742278e-08, 0.9999998, 4.371138e-08, 0.2107017, -1.2219224, 0)
 
 [node name="arm-right" parent="character-d/root/torso" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.9984426, 0.05578691, 0, -0.05578691, 0.9984426, -0.4000001, 1.1, -0.099999994)
+transform = Transform3D(1, 0, 0, 0, 0.9999974, 0.0021985734, 0, -0.0021985734, 0.9999974, -0.4000001, 1.1, -0.099999994)
 
 [node name="head" parent="character-d/root/torso" index="2"]
-transform = Transform3D(0.09999344, 0, -0.0011436008, 0, 0.1, 0, 0.0011436008, 0, 0.09999344, 0, 1.2, 0)
+transform = Transform3D(0.099999964, 0, -4.4489323e-05, 0, 0.1, 0, 4.4489323e-05, 0, 0.099999964, 0, 1.2, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="2"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010131836, 1.3498015, 0.00033569336)
-shape = SubResource("BoxShape3D_ddoul")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1"]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_8g4oa")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="." index="3"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16571045, 1.3498015, 0.00033569336)
-shape = SubResource("BoxShape3D_ddoul")
-
-[node name="AnimationTree" type="AnimationTree" parent="." index="4"]
-tree_root = SubResource("AnimationNodeStateMachine_tok1r")
+[node name="AnimationTree" type="AnimationTree" parent="." index="3"]
+tree_root = SubResource("AnimationNodeStateMachine_6ysni")
 anim_player = NodePath("../AnimationPlayer")
 parameters/BlendTree/Movement/blend_position = Vector2(-0.0015847683, 1.0358744)
 parameters/BlendTree/Blend2/blend_amount = 0.2
@@ -164,7 +154,7 @@ parameters/BlendTree/Transition/current_state = ""
 parameters/BlendTree/Transition/transition_request = ""
 parameters/BlendTree/Transition/current_index = -1
 
-[node name="SpringArm3D" type="SpringArm3D" parent="." index="5" node_paths=PackedStringArray("target")]
+[node name="SpringArm3D" type="SpringArm3D" parent="." index="4" node_paths=PackedStringArray("target")]
 transform = Transform3D(1, 0, 0, 0, 0.34202018, 0.93969274, 0, -0.93969274, 0.34202018, 0, 0, 0)
 collision_mask = 2
 shape = SubResource("SeparationRayShape3D_6ysni")
@@ -177,20 +167,20 @@ follow_speed = 15.0
 [node name="Camera3D" type="Camera3D" parent="SpringArm3D" index="0"]
 current = true
 
-[node name="Hurtbox" type="Area3D" parent="." index="6"]
+[node name="Hurtbox" type="Area3D" parent="." index="5"]
 collision_layer = 4
 collision_mask = 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002609253, 1.3557129, -0.0026245117)
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 1.5, 0)
 shape = SubResource("BoxShape3D_8g4oa")
 
-[node name="Health" parent="." index="7" instance=ExtResource("6_vlldt")]
+[node name="Health" parent="." index="6" instance=ExtResource("6_vlldt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 
-[node name="Shield" parent="." index="8" instance=ExtResource("5_8g4oa")]
+[node name="Shield" parent="." index="7" instance=ExtResource("5_8g4oa")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 
-[node name="Inventory" parent="." index="9" instance=ExtResource("6_s1rgi")]
+[node name="Inventory" parent="." index="8" instance=ExtResource("6_s1rgi")]
 
 [connection signal="area_entered" from="character-d/root/torso/arm-left/Area3D" to="." method="_on_area_3d_area_entered"]

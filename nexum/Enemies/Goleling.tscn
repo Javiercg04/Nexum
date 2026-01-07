@@ -1,8 +1,11 @@
-[gd_scene load_steps=11 format=3 uid="uid://bi1yt0256vjqi"]
+[gd_scene load_steps=10 format=3 uid="uid://bi1yt0256vjqi"]
 
 [ext_resource type="PackedScene" uid="uid://cxgbyt2odr5pe" path="res://Models/Entities/Goleling.fbx" id="1_1r2f0"]
 [ext_resource type="Script" uid="uid://dym31tvmk2hia" path="res://Scripts/goleling.gd" id="2_eqvic"]
-[ext_resource type="PackedScene" uid="uid://cxakgkyja58j3" path="res://Player/healthbar.tscn" id="3_eqvic"]
+[ext_resource type="PackedScene" uid="uid://yc1hr2hpwe1i" path="res://Components/Health.tscn" id="3_eqvic"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1r2f0"]
+size = Vector3(1.6081543, 1.4257813, 1.4168091)
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1r2f0"]
 animation = &"CharacterArmature|Fast_Flying"
@@ -22,65 +25,62 @@ states/die/node = SubResource("AnimationNodeAnimation_eqvic")
 states/die/position = Vector2(351, 178)
 transitions = ["Start", "CharacterArmature|Fast_Flying", SubResource("AnimationNodeStateMachineTransition_eqvic"), "CharacterArmature|Fast_Flying", "die", SubResource("AnimationNodeStateMachineTransition_tnjxb")]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_1r2f0"]
-size = Vector3(1.6081543, 1.4257813, 1.4168091)
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_eqvic"]
-viewport_path = NodePath("SubViewport")
-
-[node name="Goleling" instance=ExtResource("1_1r2f0")]
-transform = Transform3D(-0.8, 0, 6.9938224e-08, 0, 0.8, 0, -6.9938224e-08, 0, -0.8, 0, 0, 0)
+[node name="Goleling" node_paths=PackedStringArray("health") instance=ExtResource("1_1r2f0")]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0, 0)
 collision_layer = 0
 script = ExtResource("2_eqvic")
 strength = 5.0
-max_health = 20.0
+health = NodePath("Health")
 
 [node name="Skeleton3D" parent="CharacterArmature" index="0"]
-bones/1/position = Vector3(3.2015552e-05, 0.014416639, -0.0011437145)
+bones/1/position = Vector3(3.2015552e-05, 0.015012202, -0.0013392518)
 bones/1/rotation = Quaternion(-0.01462718, -0.0009377923, 0.0032875577, 0.99988717)
 bones/1/scale = Vector3(0.99999994, 0.99999994, 0.99999994)
 bones/2/position = Vector3(1.1872214e-11, 0.0038552883, 1.3852929e-10)
 bones/2/rotation = Quaternion(0.23638546, 0.00018450983, -0.0034135182, 0.97165334)
 bones/2/scale = Vector3(1, 1.0000001, 1)
 bones/3/position = Vector3(-1.0468804e-11, 0.0044923327, -9.67675e-10)
-bones/3/rotation = Quaternion(0.5694171, -0.00022696627, -0.00015648486, 0.8220488)
+bones/3/rotation = Quaternion(0.5867833, -0.00022327903, -0.0001608374, 0.80974406)
 bones/3/scale = Vector3(0.99999994, 0.99999976, 0.9999999)
 bones/5/position = Vector3(0.0038414353, 0.0055359, -0.0017555071)
-bones/5/rotation = Quaternion(-0.21871829, 0.07643382, -0.71451, 0.66014826)
+bones/5/rotation = Quaternion(-0.20645618, 0.048400044, -0.7475995, 0.62938726)
 bones/5/scale = Vector3(1, 1.0000001, 1)
 bones/6/position = Vector3(1.573441e-09, 0.0070250235, 2.1599557e-10)
-bones/6/rotation = Quaternion(0.06014193, -0.6655521, -0.21520822, 0.7121157)
+bones/6/rotation = Quaternion(0.004005953, -0.6111968, -0.3417544, 0.71388125)
 bones/6/scale = Vector3(1.0000001, 1.0000002, 0.99999994)
 bones/7/position = Vector3(-3.7297643e-10, 0.004402768, 4.8081907e-09)
-bones/7/rotation = Quaternion(0.046662223, -0.0013774225, 0.028794136, 0.99849474)
+bones/7/rotation = Quaternion(-0.15555872, 0.0045392755, -0.025710708, 0.9874816)
 bones/7/scale = Vector3(0.9999999, 1, 1)
 bones/8/position = Vector3(8.5926447e-11, 0.004204202, -4.7280415e-09)
 bones/8/rotation = Quaternion(-0.063901864, 0.063135564, 0.028827194, 0.9955398)
 bones/8/scale = Vector3(0.99999994, 0.9999998, 1)
 bones/10/position = Vector3(-0.0038132237, 0.0055860146, -0.0017404186)
-bones/10/rotation = Quaternion(-0.21780524, -0.073698916, 0.7106026, 0.66496116)
+bones/10/rotation = Quaternion(-0.20529461, -0.045806766, 0.74386847, 0.6343624)
 bones/10/scale = Vector3(1, 1.0000001, 1)
 bones/11/position = Vector3(3.0221556e-09, 0.007025025, 5.178218e-10)
-bones/11/rotation = Quaternion(0.06014194, 0.6655521, 0.2152082, 0.7121157)
+bones/11/rotation = Quaternion(0.0040060016, 0.61119676, 0.34175444, 0.7138812)
 bones/11/scale = Vector3(1.0000001, 1.0000001, 0.99999994)
 bones/12/position = Vector3(-8.9345786e-10, 0.004402766, -2.8675085e-09)
-bones/12/rotation = Quaternion(0.046662174, 0.0013774454, -0.028794201, 0.99849474)
+bones/12/rotation = Quaternion(-0.15555876, -0.00453924, 0.025710644, 0.98748153)
 bones/12/scale = Vector3(0.99999976, 0.9999997, 0.99999994)
 bones/13/position = Vector3(5.4228166e-10, 0.004204205, 3.4936862e-10)
 bones/13/rotation = Quaternion(-0.06390192, -0.063135564, -0.028827237, 0.9955398)
 bones/13/scale = Vector3(1, 1, 1.0000001)
-bones/15/position = Vector3(3.203466e-05, 0.014672779, -0.001137978)
+bones/15/position = Vector3(3.203466e-05, 0.014913341, -0.0011565313)
 bones/15/rotation = Quaternion(0.9996196, -0.012443873, -0.008295721, -0.023173423)
 
-[node name="AnimationTree" type="AnimationTree" parent="." index="2"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011840827, 2.2421136, -0.036407463)
+shape = SubResource("BoxShape3D_1r2f0")
+
+[node name="AnimationTree" type="AnimationTree" parent="." index="3"]
 tree_root = SubResource("AnimationNodeStateMachine_tnjxb")
 anim_player = NodePath("../AnimationPlayer")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="3"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011840826, 2.2421136, -0.036407463)
-shape = SubResource("BoxShape3D_1r2f0")
+[node name="Health" parent="." index="4" instance=ExtResource("3_eqvic")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 
-[node name="Hurtbox" type="Area3D" parent="." index="4"]
+[node name="Hurtbox" type="Area3D" parent="." index="5"]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
 collision_layer = 8
 collision_mask = 4
@@ -88,13 +88,5 @@ collision_mask = 4
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Hurtbox" index="0"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011840826, 2.2421136, -0.036407463)
 shape = SubResource("BoxShape3D_1r2f0")
-
-[node name="Health" type="Node3D" parent="." index="5"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
-
-[node name="Sprite3D" parent="Health" index="0" instance=ExtResource("3_eqvic")]
-transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
-texture = SubResource("ViewportTexture_eqvic")
-max_hp = 20
 
 [connection signal="area_entered" from="Hurtbox" to="." method="_on_area_3d_area_entered"]

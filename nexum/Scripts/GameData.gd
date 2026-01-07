@@ -9,52 +9,13 @@ var current_enemies: int = 0
 #var enemigos_por_ronda: int = 0
 const MAX_ENEMIES: int = 50
 
+var current_loot_table: LootTable = load("res://Resources/Objects/healing_loot_table.tres")
+
 var weapon_stats = {
-	"pistol": {
-		"damage": 10,
-		"fire_rate": 0.5,
-		"spread": 0.0,
-		"shot_count": 1,
-		"automatic": false,
-		"damage_dropoff": false,
-		"max_range": 10,
-		"model": "res://Weapons/blaster-a.fbx",
-		"bullet": "res://Weapons/Bullets/bullet_pistol.tscn"
-		
-	},
-	"SMG": {
-		"damage": 5,
-		"fire_rate": 0.1,
-		"spread": 0.0,
-		"shot_count": 1,
-		"automatic": true,
-		"damage_dropoff": false,
-		"max_range": 10,
-		"model": "res://Weapons/blaster-d.fbx",
-		"bullet": "res://Weapons/Bullets/bullet_SMG.tscn"
-	},
-	"shotgun": {
-		"damage": 20, 
-		"fire_rate": 1.0,
-		"spread": 2.0,
-		"shot_count": 5,
-		"automatic": false,
-		"damage_dropoff": true,
-		"max_range": 10,
-		"model":  "res://Weapons/blaster-l.fbx",
-		"bullet": "res://Weapons/Bullets/bullet_shotgun.tscn"
-	},
-	"rifle": {
-		"damage": 17, 
-		"fire_rate": 0.3,
-		"spread": 0.01,
-		"shot_count": 1,
-		"automatic": true,
-		"damage_dropoff": true,
-		"max_range": 50.0,
-		"model": "res://Weapons/blaster-f.fbx",
-		"bullet": "res://Weapons/Bullets/bullet_rifle.tscn"
-	}
+	"pistol": load("res://Resources/Weapons/pistol.tres"),
+	"SMG": load("res://Resources/Weapons/SMG.tres"),
+	"shotgun": load("res://Resources/Weapons/shotgun.tres"),
+	"rifle": load("res://Resources/Weapons/rifle.tres"),
 }
 
 ## Multiplicadores de daño en función de la rareza del arma
@@ -66,12 +27,13 @@ var rarity_multipliers = {
 }
 
 ## Funcion para obtener las stats de un arma y rareza concretas
-func get_weapon_config(weapon_type: String, rarity: String) -> Dictionary:
+func get_weapon_config(weapon_type: String, rarity: String) -> WeaponData:
 	var base = weapon_stats[weapon_type].duplicate()
 	var mult = rarity_multipliers[rarity]
 	
 	# Aplicamos la magia de la rareza
-	base["damage"] = int(base["damage"] * mult)
+	base.damage = int(base.damage * mult)
+	base.rarity = rarity
 	
 	return base
 

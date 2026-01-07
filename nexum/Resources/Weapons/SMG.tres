@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=4 format=3 uid="uid://bpf2gv10887ky"]
+
+[ext_resource type="PackedScene" uid="uid://bioks7gs274po" path="res://Weapons/Bullets/bullet_SMG.tscn" id="1_f1h5j"]
+[ext_resource type="Script" uid="uid://p5blv5sp2my0" path="res://Scripts/WeaponData.gd" id="1_h4mej"]
+[ext_resource type="PackedScene" uid="uid://b30gdax41lxj0" path="res://Models/Weapons/blaster-d.fbx" id="2_33qbk"]
+
+[resource]
+script = ExtResource("1_h4mej")
+weapon_type = "SMG"
+model = ExtResource("2_33qbk")
+bullet_scene = ExtResource("1_f1h5j")
+damage = 5
+fire_rate = 0.1
+automatic = true
+damage_dropoff = true
+metadata/_custom_type_script = "uid://p5blv5sp2my0"

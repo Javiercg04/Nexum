@@ -24,8 +24,6 @@ class_name Player
 var can_take_damage = true
 var damage_timeout = 1.0
 
-var melee = false
-
 const BLEND_SPEED = 10.0
 
 func _ready():
@@ -38,7 +36,7 @@ func get_mouse_position_3d() -> Vector3:
 	var ray_normal = view_camera.project_ray_normal(mouse_pos)
 	return drop_plane.intersects_ray(ray_origin, ray_normal)
 
-func rotar_hacia_mouse(delta: float):
+func rotate_to_mouse(delta: float):
 	var intersection_point = get_mouse_position_3d()
 	
 	if intersection_point:
@@ -69,29 +67,28 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 	
 	# 4. Rotación
-	# Si estamos atacando, miramos al ratón. Si corremos, miramos al frente.
 	if !anim_tree.get("parameters/BlendTree/AttackType/active"):
 		if direction != Vector3.ZERO:
 			var target_rotation = atan2(direction.x, direction.z)
 			rotation.y = lerp_angle(rotation.y, target_rotation, 0.15)
 	else:
-		rotar_hacia_mouse(delta)
+		rotate_to_mouse(delta)
 
-	if !melee and inventory.get_current_weapon() != null:
-		var apretando_boton = false
+	if inventory.get_current_weapon() != null:
+		var attacking = false
 		
 		# Lógica Híbrida:
 		# 1. ¿Acabas de pulsar? (Prioridad al clic inicial para disparar SIEMPRE la primera bala)
 		if Input.is_action_just_pressed("attack"):
-			apretando_boton = true
+			attacking = true
 			
 		# 2. ¿Mantienes pulsado Y el arma es automática? (Para la ráfaga continua)
-		elif Input.is_action_pressed("attack") and inventory.get_current_weapon().get("automatic") == true:
-			apretando_boton = true
+		elif Input.is_action_pressed("attack") and inventory.get_current_weapon().stats.automatic == true:
+			attacking = true
 			
 		
-		if apretando_boton:
-			rotar_hacia_mouse(delta) 
+		if attacking:
+			rotate_to_mouse(delta) 
 			shoot()
 
 	var move_speed = Vector2(velocity.x,velocity.z).length()
@@ -106,7 +103,6 @@ func _physics_process(delta: float) -> void:
 	
 func add_weapon(weapon: Weapon):
 	inventory.add_weapon(weapon)
-	
 	
 func _on_inventory_changed():
 	for child in weapon_holder.get_children():
@@ -184,11 +180,17 @@ func _on_area_3d_area_entered(area: Area3D) -> void:
 		
 		
 func shoot():
-	# Activar animación
+	
+	var weapon = inventory.get_current_weapon()
+	
+	if not weapon.can_shoot:
+		return 
+	
 	anim_tree.set("parameters/BlendTree/Transition/transition_request", "shoot")
+	anim_tree.set("parameters/BlendTree/AttackType/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_ABORT)
 	anim_tree.set("parameters/BlendTree/AttackType/request", AnimationNodeOneShot.ONE_SHOT_REQUEST_FIRE)
 	
-	if inventory.get_current_weapon().has_method("shoot"):
+	if weapon.has_method("shoot"):
 		var target = get_mouse_position_3d()
 		if target:
 			inventory.get_current_weapon().shoot(target)

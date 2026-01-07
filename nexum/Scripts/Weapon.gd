@@ -1,19 +1,7 @@
 extends Node3D
 class_name Weapon
 
-# --- CONFIGURACIÓN ---
-@export_group("Stats")
-@export var damage: int = 10
-@export var fire_rate: float = 0.5 
-@export var automatic: bool = false
-@export var bullet_scene: PackedScene
-
-@export var shot_count: int = 1
-@export var max_range: float = 20.0
-@export var spread: float = 0.0
-@export var damage_dropoff = true
-
-var model: String = ""
+@export var stats: WeaponData
 
 # --- REFERENCIAS ---
 @onready var muzzle = $Muzzle
@@ -23,61 +11,40 @@ var model: String = ""
 
 var can_shoot: bool = true
 
-var weapon_type = ""
-var rarity = ""
-
-func configure(stats: Dictionary, _weapon_type: String, _rarity: String):
-	damage = stats["damage"]
-	fire_rate = stats["fire_rate"]
-	spread = stats["spread"]
-	shot_count = stats["shot_count"]
-	automatic = stats["automatic"]
-	damage_dropoff = stats["damage_dropoff"]
-	max_range = stats["max_range"]
-	model = stats["model"]
-	bullet_scene = load(stats["bullet"])
-	weapon_type = _weapon_type
-	rarity = _rarity
-	
-	if model_container:
-		model_container.add_child(load(stats["model"]).instantiate())
-	
-	# Reiniciamos el timer con la nueva cadencia
-	if timer:
-		timer.wait_time = fire_rate
+func configure(_stats: WeaponData):
+	stats = _stats
 
 func _ready():
-	timer.wait_time = fire_rate
-	model_container.add_child(load(model).instantiate())
+	timer.wait_time = stats.fire_rate
+	model_container.add_child(stats.model.instantiate())
 
 func shoot(target_point: Vector3 = Vector3.ZERO):
-	if not can_shoot or bullet_scene == null:
+	if not can_shoot or stats.bullet_scene == null:
 		return
 	
 	# Repetimos el proceso por cada bala que tenga el arma
-	for i in range(shot_count):
-		var new_bullet = bullet_scene.instantiate()
-		
+	for i in range(stats.shot_count):
+		var new_bullet = stats.bullet_scene.instantiate()
 		
 		# 1. Posición inicial
 		new_bullet.global_position = muzzle.global_position
 		
 		# 2. Configurar datos de la bala (Daño y Distancia)
-		new_bullet.damage = damage
+		new_bullet.damage = stats.damage
 		new_bullet.start_position = muzzle.global_position
-		new_bullet.max_range = max_range
-		new_bullet.damage_dropoff = damage_dropoff
+		new_bullet.max_range = stats.max_range
+		new_bullet.damage_dropoff = stats.damage_dropoff
 		get_tree().root.add_child(new_bullet)
 		
 		# 3. Configuración del Spread
 		if target_point != Vector3.ZERO:
 			# Calculamos una desviación aleatoria
 			var spread_offset = Vector3.ZERO
-			if spread > 0:
+			if stats.spread > 0:
 				spread_offset = Vector3(
-					randf_range(-spread, spread), 
+					randf_range(-stats.spread, stats.spread), 
 					0, 
-					randf_range(-spread, spread)
+					randf_range(-stats.spread, stats.spread)
 				)
 			
 			# Sumamos la desviación al objetivo original
@@ -90,15 +57,14 @@ func shoot(target_point: Vector3 = Vector3.ZERO):
 		else:
 			# Si no hay objetivo, aplicamos rotación del muzzle + rotación aleatoria
 			new_bullet.global_rotation = muzzle.global_rotation
-			if spread > 0:
-				new_bullet.rotate_y(deg_to_rad(randf_range(-spread * 5, spread * 5)))
+			if stats.spread > 0:
+				new_bullet.rotate_y(deg_to_rad(randf_range(-stats.spread * 5, stats.spread * 5)))
 				
-		
 		sound.play()
 
 	# 4. Control de cadencia 
 	can_shoot = false
-	timer.wait_time = fire_rate
+	timer.wait_time = stats.fire_rate
 	timer.start()
 
 # Cuando el timer termina, podemos disparar de nuevo

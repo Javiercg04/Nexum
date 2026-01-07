@@ -1,7 +1,7 @@
 extends Area3D
 class_name PickupWeapon
 
-var weapon_scene_to_give: PackedScene = load("res://Weapons/Guns/weapon.tscn")
+var weapon_scene_to_give: PackedScene = load("res://Weapons/weapon.tscn")
 @export_enum("pistol", "SMG", "shotgun", "rifle") var weapon_type: String = "pistol"
 @export_enum("common", "rare", "epic", "legendary") var rarity: String = "epic"
 @onready var label_prompt: Label3D = $Label3D
@@ -9,10 +9,10 @@ var weapon_scene_to_give: PackedScene = load("res://Weapons/Guns/weapon.tscn")
 @onready var mesh = $MeshInstance3D
 
 var type_model = {
-	"pistol": "res://Weapons/blaster-a.fbx",
-	"SMG": "res://Weapons/blaster-d.fbx",
-	"shotgun": "res://Weapons/blaster-l.fbx",
-	"rifle": "res://Weapons/blaster-f.fbx"
+	"pistol": "res:///Models/Weapons/blaster-a.fbx",
+	"SMG": "res:///Models/Weapons/blaster-d.fbx",
+	"shotgun": "res:///Models/Weapons/blaster-l.fbx",
+	"rifle": "res:///Models/Weapons/blaster-f.fbx"
 }
 
 var rarity_materials = {
@@ -28,7 +28,7 @@ var rarity_materials = {
 @export var float_speed: float = 2.0
 var base_height: float = 0.0
 var time: float = 0.0
-@export var lifetime: float = 10.0
+@export var lifetime: float = 100.0
 
 var player_in_range = null 
 
@@ -70,7 +70,7 @@ func pick_up_weapon():
 		var stats = GameData.get_weapon_config(weapon_type, rarity)
 		
 		var weapon: Weapon = weapon_scene_to_give.instantiate()
-		weapon.configure(stats, weapon_type, rarity)
+		weapon.configure(stats)
 		
 		# 2. Se lo damos al jugador
 		player_in_range.add_weapon(weapon)

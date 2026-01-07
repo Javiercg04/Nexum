@@ -12,10 +12,10 @@ var current_slot: int = 0
 @export var UISlots: HBoxContainer
 
 var weapon_sprites = {
-	"pistol": preload("res://Inventory/pistol.png"),
-	"rifle": preload("res://Inventory/rifle.png"),
-	"shotgun": preload("res://Inventory/shotgun.png"),
-	"SMG": preload("res://Inventory/SMG.png")
+	"pistol": preload("res://Components/Inventory/pistol.png"),
+	"rifle": preload("res://Components/Inventory/rifle.png"),
+	"shotgun": preload("res://Components/Inventory/shotgun.png"),
+	"SMG": preload("res://Components/Inventory/SMG.png")
 }
 
 var rarity_colors = {
@@ -54,9 +54,10 @@ func _process(_delta):
 		_ui_update()
 	
 	if Input.is_action_just_pressed("drop"):
-		drop_item()
-		inventory_changed.emit()
-		_ui_update()
+		if inventory[current_slot]:
+			drop_item()
+			inventory_changed.emit()
+			_ui_update()
 		
 
 func get_weapon(index: int) -> Weapon:
@@ -108,9 +109,9 @@ func _ui_update():
 		
 		var weapon = inventory[i] 
 		if weapon != null:
-			var sprite = weapon_sprites.get(weapon.weapon_type)
+			var sprite = weapon_sprites.get(weapon.stats.weapon_type)
 			icon.texture = sprite
-			var rarity_color = rarity_colors.get(weapon.rarity)
+			var rarity_color = rarity_colors.get(weapon.stats.rarity)
 			print(rarity_color)
 			background.color = rarity_color
 		else:
@@ -127,9 +128,8 @@ func drop_item():
 	pickup.global_transform = get_parent().global_transform
 	pickup.position.y = 1.5
 	
-	
-	pickup.rarity = inventory[current_slot].rarity
-	pickup.weapon_type = inventory[current_slot].weapon_type
+	pickup.rarity = inventory[current_slot].stats.rarity
+	pickup.weapon_type = inventory[current_slot].stats.weapon_type
 	
 	if pickup.has_method("update_visuals"):
 		pickup.update_visuals()

@@ -1,7 +1,7 @@
 extends Node3D
 
 @onready var player = $Player
-# @onready var zombie = $Zombie
+@onready var zombie = $Zombie
 # @onready var demon = $Demon2
 @onready var spawner = $Spawner
 @onready var spawner2 = $Spawner2
@@ -9,7 +9,7 @@ extends Node3D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-#	zombie.player_target = player
+	#zombie.player_target = player
 # 	demon.player_target = player
 	spawner.player = player
 	#spawner2.player = player

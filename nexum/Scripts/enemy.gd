@@ -10,9 +10,11 @@ class_name Enemy
 @export var speed = 4.0
 ## Tipos de enemigos aceptados a 1/1/2026
 @export_enum("zombie", "Demon", "Goleling") var enemy_type: String = "zombie"
+
 @export var strength: float = 50.0
-@export var max_health: float = 100.0
-var health: float = 100.0
+
+@export var health: Health
+
 @export var attack_cooldown: float = 1
 var onCooldowm: bool = false
 var dying: bool = false
@@ -23,39 +25,33 @@ var player_target : Player = null
 @export var drop_items := {
 	"nothing": { "scene": null, "chance": 10 },
 	"glass": {
-		"scene": preload("res://Shield/Scenes/glass.tscn"),
+		"scene": preload("res://Objects/Shield/Scenes/glass.tscn"),
 		"chance": 20
 	},
 	"bottle": {
-		"scene": preload("res://Shield/Scenes/bottle.tscn"),
+		"scene": preload("res://Objects/Shield/Scenes/bottle.tscn"),
 		"chance": 15
 	},
 	"barrel": {
-		"scene": preload("res://Shield/Scenes/barrel.tscn"),
+		"scene": preload("res://Objects/Shield/Scenes/barrel.tscn"),
 		"chance": 10
 	},
 	"apple": {
-		"scene": preload("res://Healing/Scenes/apple.tscn"),
+		"scene": preload("res://Objects/Healing/Scenes/apple.tscn"),
 		"chance": 20
 	},
 	"burger": {
-		"scene": preload("res://Healing/Scenes/burger.tscn"),
+		"scene": preload("res://Objects/Healing/Scenes/burger.tscn"),
 		"chance": 15
 	},
 	"cake": {
-		"scene": preload("res://Healing/Scenes/cake.tscn"),
+		"scene": preload("res://Objects/Healing/Scenes/cake.tscn"),
 		"chance": 10
 	}
 }
 
-#Weapons:
-var weapon: Node3D = null
-
-
 func set_movement_target_position(target: Vector3):
 	navigation.set_target_position(target)
-	pass
-
 
 func die() -> void:
 	if dying:
@@ -85,29 +81,12 @@ func die() -> void:
 	queue_free()
 
 func take_damage(damage: float):
-	
-	var health_bar := $Health/Sprite3D
-	
-	if health_bar:
-		health_bar.take_damage(damage)
-	health -= damage
-	
-	if health <= 0:
-		die()
-		return
-		
+	health.take_damage(damage)
 		
 func drop_loot():
-	var random = randi() % 100
 	
-	var accumulated := 0
-	for item in drop_items.values():
-		accumulated += item["chance"]
-		if random < accumulated:
-			if item["scene"] == null:
-				return
-			var instance = item["scene"].instantiate()
-			get_tree().root.add_child(instance)
-			instance.global_position = global_position
-			return
+	var instance = GameData.current_loot_table.get_scene().instantiate()
+	get_tree().root.add_child(instance)
+	instance.global_position = global_position
+	return
 	

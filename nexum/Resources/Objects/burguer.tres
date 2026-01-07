@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LootItem" load_steps=3 format=3 uid="uid://cnrgsrdc6buyn"]
+
+[ext_resource type="PackedScene" uid="uid://bnrq6rb1vdhfd" path="res://Objects/Healing/Scenes/burger.tscn" id="1_btpl1"]
+[ext_resource type="Script" uid="uid://ckade7p34c3ue" path="res://Scripts/LootItem.gd" id="1_o7gwn"]
+
+[resource]
+script = ExtResource("1_o7gwn")
+item_name = "burguer"
+scene = ExtResource("1_btpl1")
+metadata/_custom_type_script = "uid://ckade7p34c3ue"
