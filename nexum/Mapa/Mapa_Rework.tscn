@@ -56,16 +56,16 @@
 [ext_resource type="ArrayMesh" uid="uid://bi76ho5n8xidp" path="res://Models/Map/OBJ format Fantasy/fountain-round-detail.obj" id="50_6wp8u"]
 [ext_resource type="ArrayMesh" uid="uid://m58mg7tyjt6l" path="res://Models/Map/OBJ format Graveyard/bench.obj" id="51_y36if"]
 [ext_resource type="PackedScene" uid="uid://bx4dgib0pl25b" path="res://Urban/road-asphalt-pavement.glb" id="57_j7rpo"]
-[ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Shield/Scenes/bottle.tscn" id="59_nu8gx"]
-[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Healing/Scenes/apple.tscn" id="60_4xp58"]
+[ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Objects/Shield/Scenes/bottle.tscn" id="59_nu8gx"]
+[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Objects/Healing/Scenes/apple.tscn" id="60_4xp58"]
 [ext_resource type="PackedScene" uid="uid://bqleq750jf5r5" path="res://Chest/chest.tscn" id="61_52f1e"]
 [ext_resource type="PackedScene" uid="uid://d0j3lxcoc0uxw" path="res://Enemies/enemy_factory.tscn" id="62_5bn2k"]
-[ext_resource type="PackedScene" uid="uid://bnrq6rb1vdhfd" path="res://Healing/Scenes/burger.tscn" id="63_5bn2k"]
+[ext_resource type="PackedScene" uid="uid://bnrq6rb1vdhfd" path="res://Objects/Healing/Scenes/burger.tscn" id="63_5bn2k"]
 [ext_resource type="PackedScene" uid="uid://d0n4q68ji3nbs" path="res://Spawner/spawner.tscn" id="63_c32h6"]
 [ext_resource type="PackedScene" uid="uid://bdhgovlyljxwa" path="res://HUD/HUD.tscn" id="63_l16w5"]
-[ext_resource type="PackedScene" uid="uid://cj1nndnipproi" path="res://Healing/Scenes/cake.tscn" id="64_c32h6"]
-[ext_resource type="PackedScene" uid="uid://bsyh2ty1dofqg" path="res://Shield/Scenes/barrel.tscn" id="66_k27s7"]
-[ext_resource type="PackedScene" uid="uid://cymv31canxe6n" path="res://Shield/Scenes/glass.tscn" id="67_qg46b"]
+[ext_resource type="PackedScene" uid="uid://cj1nndnipproi" path="res://Objects/Healing/Scenes/cake.tscn" id="64_c32h6"]
+[ext_resource type="PackedScene" uid="uid://bsyh2ty1dofqg" path="res://Objects/Shield/Scenes/barrel.tscn" id="66_k27s7"]
+[ext_resource type="PackedScene" uid="uid://cymv31canxe6n" path="res://Objects/Shield/Scenes/glass.tscn" id="67_qg46b"]
 
 [sub_resource type="Curve3D" id="Curve3D_x7brs"]
 _data = {
@@ -3245,9 +3245,8 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9273168, 1.855113, 15.95548
 
 [node name="EnemyFactory" parent="." instance=ExtResource("62_5bn2k")]
 
-[node name="Spawner" parent="." node_paths=PackedStringArray("enemy_factory", "path") instance=ExtResource("63_c32h6")]
+[node name="Spawner" parent="." node_paths=PackedStringArray("path") instance=ExtResource("63_c32h6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.774284, -1.5496368, 0.936883)
-enemy_factory = NodePath("../EnemyFactory")
 path = NodePath("../CaminoGoeling")
 
 [node name="CaminoGoeling" type="Path3D" parent="."]

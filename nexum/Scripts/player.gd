@@ -67,7 +67,6 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 	
 	# 4. Rotación
-	# Si estamos atacando, miramos al ratón. Si corremos, miramos al frente.
 	if !anim_tree.get("parameters/BlendTree/AttackType/active"):
 		if direction != Vector3.ZERO:
 			var target_rotation = atan2(direction.x, direction.z)
@@ -84,7 +83,7 @@ func _physics_process(delta: float) -> void:
 			attacking = true
 			
 		# 2. ¿Mantienes pulsado Y el arma es automática? (Para la ráfaga continua)
-		elif Input.is_action_pressed("attack") and inventory.get_current_weapon().get("automatic") == true:
+		elif Input.is_action_pressed("attack") and inventory.get_current_weapon().stats.automatic == true:
 			attacking = true
 			
 		
@@ -104,7 +103,6 @@ func _physics_process(delta: float) -> void:
 	
 func add_weapon(weapon: Weapon):
 	inventory.add_weapon(weapon)
-	
 	
 func _on_inventory_changed():
 	for child in weapon_holder.get_children():

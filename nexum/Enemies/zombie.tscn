@@ -62,19 +62,19 @@ script = ExtResource("2_7toqp")
 health = NodePath("Health")
 
 [node name="root" parent="character-l" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.023673605, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.029184418, 0)
 
 [node name="leg-left" parent="character-l/root" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.925548, 0.37862968, 0, -0.37862968, 0.925548, 0.2, 1, 2.0348877e-14)
+transform = Transform3D(1, 0, 0, 0, 0.9003538, -0.43515804, 0, 0.43515804, 0.9003538, 0.2, 1, 2.0348877e-14)
 
 [node name="leg-right" parent="character-l/root" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.925548, -0.37862977, 0, 0.37862977, 0.925548, -0.2, 1, 2.183782e-14)
+transform = Transform3D(1, 0, 0, 0, 0.90035385, 0.43515813, 0, -0.43515813, 0.90035385, -0.2, 1, 2.183782e-14)
 
 [node name="arm-left" parent="character-l/root/torso" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.8936832, -0.44869834, 0, 0.44869834, 0.8936832, 0.39999986, 1.1, -0.099999905)
+transform = Transform3D(1, 0, 0, 0, 0.92140645, 0.38859987, 0, -0.38859987, 0.92140645, 0.39999986, 1.1, -0.099999905)
 
 [node name="arm-right" parent="character-l/root/torso" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.893683, 0.44869822, 0, -0.44869822, 0.893683, -0.4000001, 1.1, -0.099999905)
+transform = Transform3D(1, 0, 0, 0, 0.9214063, -0.3885997, 0, 0.3885997, 0.9214063, -0.4000001, 1.1, -0.099999905)
 
 [node name="Area3D" type="Area3D" parent="character-l/root/torso/arm-right" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.99999946, 0.0010894275, 0, -0.0010894275, 0.99999946, 0.4000001, -1.79989, 0.10196082)
@@ -87,7 +87,7 @@ transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.5973995, 0.93436676,
 shape = SubResource("BoxShape3D_eq8ey")
 
 [node name="head" parent="character-l/root/torso" index="2"]
-transform = Transform3D(0.0982905, 0, -0.018411417, 0, 0.10000001, 0, 0.018411417, 0, 0.09829051, 0, 1.2, 0)
+transform = Transform3D(0.09959696, 0, 0.008969305, 0, 0.10000001, 0, -0.008969305, 0, 0.09959697, 0, 1.2, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.425, 0)

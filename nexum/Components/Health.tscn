@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://yc1hr2hpwe1i"]
 
-[ext_resource type="Script" uid="uid://cy4dw2iapnoii" path="res://Player/health.gd" id="1_3nttr"]
+[ext_resource type="Script" uid="uid://cy4dw2iapnoii" path="res://Scripts/health.gd" id="1_3nttr"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_aokll"]
 viewport_path = NodePath("Sprite3D/SubViewport")

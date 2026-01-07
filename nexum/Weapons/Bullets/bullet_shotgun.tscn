@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://cvosebfgexn42"]
 
-[ext_resource type="PackedScene" uid="uid://wjf5nrgq50i3" path="res://Weapons/BulletBase.tscn" id="1_mvh1i"]
-[ext_resource type="PackedScene" uid="uid://ctvg6xjd2h4jl" path="res://Weapons/bullet-foam-tip-thick.fbx" id="2_mvh1i"]
+[ext_resource type="PackedScene" uid="uid://wjf5nrgq50i3" path="res://Weapons/Bullets/BulletBase.tscn" id="1_mvh1i"]
+[ext_resource type="PackedScene" uid="uid://ctvg6xjd2h4jl" path="res://Models/Weapons/bullet-foam-tip-thick.fbx" id="2_mvh1i"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_e5hhy"]
 radius = 0.115234375

@@ -6,9 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://dgonrd3o7ri4l" path="res://Urban/wall-fence.glb" id="2_ccvan"]
 [ext_resource type="PackedScene" uid="uid://bu0kjoujgxsrs" path="res://Urban/road-asphalt-straight.glb" id="3_aunbi"]
 [ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="3_c62tp"]
-[ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Shield/Scenes/bottle.tscn" id="3_ndpj1"]
+[ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Objects/Shield/Scenes/bottle.tscn" id="3_ndpj1"]
 [ext_resource type="PackedScene" uid="uid://t3iytvp3vkte" path="res://Urban/road-asphalt-damaged.glb" id="4_ndpj1"]
-[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Healing/Scenes/apple.tscn" id="4_vy5pf"]
+[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Objects/Healing/Scenes/apple.tscn" id="4_vy5pf"]
 [ext_resource type="PackedScene" uid="uid://bx4dgib0pl25b" path="res://Urban/road-asphalt-pavement.glb" id="5_vy5pf"]
 [ext_resource type="PackedScene" uid="uid://b7xlrq8tgch78" path="res://Urban/road-asphalt-corner-outer.glb" id="6_c62tp"]
 [ext_resource type="PackedScene" uid="uid://d3d7ylr2rv3x5" path="res://Urban/road-asphalt-side.glb" id="7_jkixm"]
@@ -42,7 +42,7 @@
 [ext_resource type="ArrayMesh" uid="uid://boshwoyom281s" path="res://Models/Map/OBJ format Building/stairs-open.obj" id="35_dxkb5"]
 [ext_resource type="PackedScene" uid="uid://8cg1p3vwe42l" path="res://Urban/tree-shrub.glb" id="36_6i7f0"]
 [ext_resource type="Script" uid="uid://cv6qdegc532ic" path="res://Tutorial/tutorial.gd" id="41_ndpj1"]
-[ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickUpScenes/PickupWeapon.tscn" id="43_c62tp"]
+[ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickupWeapon.tscn" id="43_c62tp"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ch4xu"]
 size = Vector3(42.626114, 0.20361328, 60.834045)

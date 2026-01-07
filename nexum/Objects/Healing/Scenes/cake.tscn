@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3 uid="uid://cj1nndnipproi"]
+
+[ext_resource type="Script" uid="uid://ih167ln0o8db" path="res://Scripts/healing_element_on_floor.gd" id="1_y54bf"]
+[ext_resource type="PackedScene" uid="uid://d3xds8st3u1r5" path="res://Models/Objects/cake.fbx" id="2_y54bf"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_iqaye"]
+radius = 0.1570595
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mw3en"]
+radius = 0.1893534
+
+[node name="Cake" type="Node3D"]
+
+[node name="Cake" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012207031, -0.023228884, 0)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_y54bf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cake"]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.0054017305, 0.30066508, -0.0056396425)
+shape = SubResource("SphereShape3D_iqaye")
+
+[node name="cake" parent="Cake" instance=ExtResource("2_y54bf")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0, 0.22525215, 0)
+
+[node name="Area3D" type="Area3D" parent="Cake"]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cake/Area3D"]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0.3416443, 0)
+shape = SubResource("SphereShape3D_mw3en")
+
+[connection signal="area_entered" from="Cake/Area3D" to="Cake" method="_on_Area3D_body_entered"]

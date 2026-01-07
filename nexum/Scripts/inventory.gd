@@ -108,9 +108,9 @@ func _ui_update():
 		
 		var weapon = inventory[i] 
 		if weapon != null:
-			var sprite = weapon_sprites.get(weapon.weapon_type)
+			var sprite = weapon_sprites.get(weapon.stats.weapon_type)
 			icon.texture = sprite
-			var rarity_color = rarity_colors.get(weapon.rarity)
+			var rarity_color = rarity_colors.get(weapon.stats.rarity)
 			print(rarity_color)
 			background.color = rarity_color
 		else:
@@ -128,8 +128,8 @@ func drop_item():
 	pickup.position.y = 1.5
 	
 	
-	pickup.rarity = inventory[current_slot].rarity
-	pickup.weapon_type = inventory[current_slot].weapon_type
+	pickup.rarity = inventory[current_slot].stats.rarity
+	pickup.weapon_type = inventory[current_slot].stats.weapon_type
 	
 	if pickup.has_method("update_visuals"):
 		pickup.update_visuals()

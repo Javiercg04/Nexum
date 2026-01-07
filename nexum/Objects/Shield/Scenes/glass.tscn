@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://cymv31canxe6n"]
+
+[ext_resource type="Script" uid="uid://cdka1j6xndsfy" path="res://Scripts/shield_on_floor.gd" id="1_jh7e7"]
+[ext_resource type="PackedScene" uid="uid://e2c8bvr17u4w" path="res://Models/Objects/soda-glass.fbx" id="2_jh7e7"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ysnvc"]
+height = 0.25391796
+radius = 0.07080078
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_37nty"]
+radius = 0.24902344
+height = 0.8043823
+
+[node name="Bottle" type="Node3D"]
+
+[node name="Bottle" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012207031, -0.023228884, 0)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_jh7e7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bottle"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.0025382042, 0.17176464, 0.005245894)
+shape = SubResource("CylinderShape3D_ysnvc")
+
+[node name="soda-glass" parent="Bottle" instance=ExtResource("2_jh7e7")]
+
+[node name="Area3D" type="Area3D" parent="Bottle"]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bottle/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 0.9999247, 0.012269356, 0, -0.012269356, 0.9999247, 0, 0.22253075, 0.0044134185)
+shape = SubResource("CapsuleShape3D_37nty")
+
+[connection signal="area_entered" from="Bottle/Area3D" to="Bottle" method="_on_Area3D_body_entered"]
