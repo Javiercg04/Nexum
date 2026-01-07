@@ -1,4 +1,4 @@
-[gd_scene load_steps=118 format=4 uid="uid://c4dyxe6l8uvxn"]
+[gd_scene load_steps=117 format=4 uid="uid://c4dyxe6l8uvxn"]
 
 [ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Mapa/mapa.gd" id="1_w2eda"]
 [ext_resource type="PackedScene" uid="uid://bu0kjoujgxsrs" path="res://Urban/road-asphalt-straight.glb" id="6_0je8x"]
@@ -64,7 +64,6 @@
 [ext_resource type="PackedScene" uid="uid://d0n4q68ji3nbs" path="res://Spawner/spawner.tscn" id="63_c32h6"]
 [ext_resource type="PackedScene" uid="uid://bdhgovlyljxwa" path="res://HUD/HUD.tscn" id="63_l16w5"]
 [ext_resource type="PackedScene" uid="uid://cj1nndnipproi" path="res://Healing/Scenes/cake.tscn" id="64_c32h6"]
-[ext_resource type="PackedScene" uid="uid://bi1yt0256vjqi" path="res://Enemies/Goleling.tscn" id="64_g1mc6"]
 [ext_resource type="PackedScene" uid="uid://bsyh2ty1dofqg" path="res://Shield/Scenes/barrel.tscn" id="66_k27s7"]
 [ext_resource type="PackedScene" uid="uid://cymv31canxe6n" path="res://Shield/Scenes/glass.tscn" id="67_qg46b"]
 
@@ -3246,9 +3245,9 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9273168, 1.855113, 15.95548
 
 [node name="EnemyFactory" parent="." instance=ExtResource("62_5bn2k")]
 
-[node name="Spawner" parent="." node_paths=PackedStringArray("path") instance=ExtResource("63_c32h6")]
+[node name="Spawner" parent="." node_paths=PackedStringArray("enemy_factory", "path") instance=ExtResource("63_c32h6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.774284, -1.5496368, 0.936883)
-goeling = ExtResource("64_g1mc6")
+enemy_factory = NodePath("../EnemyFactory")
 path = NodePath("../CaminoGoeling")
 
 [node name="CaminoGoeling" type="Path3D" parent="."]

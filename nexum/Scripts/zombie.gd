@@ -7,20 +7,15 @@ func _ready() -> void:
 	navigation.target_desired_distance = 1.5
 	navigation.path_desired_distance = 0.5
 	strength = 3
+	
 	sound.bus = "Sounds"
 	sound.stream.loop = true
 	sound.play()
 
-
 	set_movement_target_position(Vector3(0,0,0))
-
-
 
 func _physics_process(delta: float) -> void:
 	
-	#if not is_on_floor()
-		
-	# 1. SEGURIDAD: Si no hay jugador, no hacemos nada (evita crashes)
 	if player_target == null:
 		return
 
@@ -32,14 +27,11 @@ func _physics_process(delta: float) -> void:
 		move_and_slide()
 		return
 	
-	# Actualizamos destino
 	set_movement_target_position(player_target.global_position)
 	
-	# 2. LÓGICA DE ATAQUE
 	if navigation.is_navigation_finished() && !onCooldowm:
 		attack()
 	
-	# 3. LÓGICA DE MOVIMIENTO 
 	var current_position = global_position
 	var next_path_position = navigation.get_next_path_position()
 	var direction = (next_path_position - current_position).normalized()
@@ -54,8 +46,6 @@ func _physics_process(delta: float) -> void:
 	if !navigation.is_navigation_finished():
 		moving = Vector2(1,0)
 		velocity = direction * speed
-		#velocity.x = direction.x * speed
-		#velocity.z = direction.z * speed
 
 		
 	anim_tree.set("parameters/Movement/blend_position",moving)
