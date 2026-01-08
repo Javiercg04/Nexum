@@ -18,7 +18,7 @@ func _ready() -> void:
 	sound_button.pressed.connect(_on_sound_pressed)
 
 func _on_jugar_pressed() -> void:
-	get_tree().change_scene_to_file("res://Mapa/Mapa_Rework.tscn")
+	get_tree().change_scene_to_file("res://Game.tscn")
 
 func _on_tutorial_pressed() -> void:
 	get_tree().change_scene_to_file("res://Tutorial/nivel_tutorial.tscn")
