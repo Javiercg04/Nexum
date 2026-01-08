@@ -53,8 +53,8 @@ func show_game_over():
 		game_over = true
 
 func _input(event):
-	if game_over:
-		if event.is_action_pressed("Enter"):
+	if event.is_action_pressed("Enter"):
+		if game_over:
 			get_tree().paused = false
 			GameData.reset()
 			Engine.time_scale = 1.0
