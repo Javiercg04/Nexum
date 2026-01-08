@@ -23,6 +23,7 @@ class_name Player
 
 var can_take_damage = true
 var damage_timeout = 1.0
+signal died
 
 const BLEND_SPEED = 10.0
 
@@ -129,7 +130,8 @@ func take_damage(damage: float):
 func die():
 	if not is_physics_processing():
 		return
-		
+	
+	died.emit()
 	set_physics_process(false)
 	velocity = Vector3.ZERO
 
@@ -139,7 +141,8 @@ func die():
 	
 	await get_tree().create_timer(2.0).timeout
 	queue_free()
-	
+
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("attack"):
 		if !anim_tree.get("parameters/BlendTree/AttackType/active"):

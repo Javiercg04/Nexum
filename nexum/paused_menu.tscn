@@ -1,0 +1,67 @@
+[gd_scene load_steps=11 format=3 uid="uid://d1ym56qgun5fu"]
+
+[ext_resource type="Script" uid="uid://g75gtuoxf22x" path="res://paused_menu.gd" id="1_q68yk"]
+[ext_resource type="Shader" uid="uid://cq43nkfgbdasp" path="res://paused_menu.gdshader" id="2_3hgkl"]
+[ext_resource type="Texture2D" uid="uid://onqfhdsiii81" path="res://boton_pausa.jpg" id="2_cufx8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lrnew"]
+shader = ExtResource("2_3hgkl")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cufx8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3hgkl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lrnew"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mj2wu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cskox"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r465m"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_q68yk")
+
+[node name="PauseButton" type="Button" parent="."]
+material = SubResource("ShaderMaterial_lrnew")
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 71.0
+offset_bottom = 68.0
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_cufx8")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_3hgkl")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_lrnew")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_mj2wu")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_cskox")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_r465m")
+icon = ExtResource("2_cufx8")
+flat = true
+expand_icon = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchors_preset = -1
+anchor_left = 0.51000005
+anchor_top = 0.425
+anchor_right = 0.51000005
+anchor_bottom = 0.44200003
+offset_left = -117.28009
+offset_top = -38.400024
+offset_right = 82.71991
+offset_bottom = 176.54398
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Reboot" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(200, 40)
+layout_mode = 2
+text = "MAIN MENU"
+
+[node name="Continue" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(200, 40)
+layout_mode = 2
+text = "CONTINUE"
+
+[connection signal="pressed" from="PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Reboot" to="." method="_on_reboot_pressed"]
+[connection signal="pressed" from="VBoxContainer/Continue" to="." method="_on_continue_pressed"]

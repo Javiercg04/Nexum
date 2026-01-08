@@ -75,9 +75,9 @@ func _spawn_ground_enemy(data: EnemyData):
 	
 	var pos = get_spawn_position()
 	if pos:
-		get_tree().root.add_child.call_deferred(enemy_node)
+		get_tree().current_scene.add_child.call_deferred(enemy_node)
 		enemy_node.global_position = pos
-		
+
 func _spawn_path_enemy(data: EnemyData):
 	var enemy_node = data.scene.instantiate()
 	_setup_enemy(enemy_node, data.spawn_cost, data)
@@ -97,7 +97,7 @@ func _setup_enemy(node: Node, cost: int, data: EnemyData):
 	if node.has_signal("despawned"):
 		node.despawned.connect(_on_enemy_despawned)
 	
-	if "player_target" in node:
+	if "player_target" in node and not null:
 		node.player_target = player
 		
 	# Actualizar presupuestos y contadores

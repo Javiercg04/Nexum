@@ -1,6 +1,6 @@
 [gd_scene load_steps=25 format=3 uid="uid://bu58yhy4w7b74"]
 
-[ext_resource type="PackedScene" uid="uid://ddstckrtjx7ck" path="res://Models/Entities/character-d.fbx" id="1_xhfnw"]
+[ext_resource type="PackedScene" uid="uid://caoq2vboo1imb" path="res://Models/Entities/character-d.fbx" id="1_xhfnw"]
 [ext_resource type="Script" uid="uid://cffbtlw20u75c" path="res://Scripts/player.gd" id="2_tok1r"]
 [ext_resource type="PackedScene" uid="uid://cruxuoqyp1mf0" path="res://Components/Shield.tscn" id="5_8g4oa"]
 [ext_resource type="Script" uid="uid://ddqy70tqlh6qy" path="res://Scripts/spring_arm_3d.gd" id="6_6ysni"]
@@ -105,19 +105,19 @@ shield = NodePath("Shield")
 inventory = NodePath("Inventory")
 
 [node name="root" parent="character-d" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04495788, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.022770612, 0)
 
 [node name="leg-left" parent="character-d/root" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.89120746, 0.45359504, 0, -0.45359504, 0.89120746, 0.2, 1, 2.0348877e-14)
+transform = Transform3D(1, 0, 0, 0, 0.9745905, 0.22399218, 0, -0.22399218, 0.9745905, 0.2, 1, 2.0348877e-14)
 
 [node name="leg-right" parent="character-d/root" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.89120746, -0.45359507, 0, 0.45359507, 0.89120746, -0.2, 1, 2.183782e-14)
+transform = Transform3D(1, 0, 0, 0, 0.9745905, -0.22399235, 0, 0.22399235, 0.9745905, -0.2, 1, 2.183782e-14)
 
 [node name="torso" parent="character-d/root" index="2"]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999998, 0, 0.7, 0)
 
 [node name="arm-left" parent="character-d/root/torso" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.99947476, 0.0323902, 0, -0.0323902, 0.99947476, 0.39999998, 1.1, -0.099999994)
+transform = Transform3D(1, 0, 0, 0, 0.9832238, 0.18240027, 0, -0.18240027, 0.9832238, 0.39999998, 1.1, -0.099999994)
 
 [node name="Area3D" type="Area3D" parent="character-d/root/torso/arm-left" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.99999946, 0.0010894275, 0, -0.0010894275, 0.99999946, -0.39999986, -1.79989, 0.10196082)
@@ -133,10 +133,10 @@ shape = SubResource("BoxShape3D_6ysni")
 transform = Transform3D(-1, 8.742276e-08, 3.82137e-15, 0, -4.371138e-08, 0.9999998, 8.742278e-08, 0.9999998, 4.371138e-08, 0.2107017, -1.2219224, 0)
 
 [node name="arm-right" parent="character-d/root/torso" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.96056634, 0.27805004, 0, -0.27805004, 0.96056634, -0.4000001, 1.1, -0.099999994)
+transform = Transform3D(1, 0, 0, 0, 0.99146646, 0.13035996, 0, -0.13035996, 0.99146646, -0.4000001, 1.1, -0.099999994)
 
 [node name="head" parent="character-d/root/torso" index="2"]
-transform = Transform3D(0.09981766, 0, -0.0060358024, 0, 0.1, 0, 0.0060358024, 0, 0.09981766, 0, 1.2, 0)
+transform = Transform3D(0.09996301, 0, -0.0027188454, 0, 0.1, 0, 0.0027188454, 0, 0.09996301, 0, 1.2, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1"]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 1.5, 0)

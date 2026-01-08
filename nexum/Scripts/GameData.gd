@@ -28,7 +28,7 @@ var round_data = {
 func reset():
 	current_round = 1
 	current_enemies = 0
-	
+
 func next_round():
 	current_round += 1
 	current_enemies = 0
@@ -60,8 +60,8 @@ func can_spawn(local_enemies: int) -> bool:
 		
 func _enemigo_eliminado():
 	current_enemies -= 1
-		
-		
+
+
 func get_current_loot_weights() -> Dictionary:
 	## Rondas 1-3: Casi todo común, imposible legendario
 	#if current_round <= 3:
@@ -78,5 +78,3 @@ func get_current_loot_weights() -> Dictionary:
 	
 func get_current_possible_weapons() -> Array:
 	return get_current_round_data().weapon_unlocks
-	
-	
