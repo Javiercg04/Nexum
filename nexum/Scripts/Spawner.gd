@@ -79,8 +79,7 @@ func _spawn_ground_enemy(data: EnemySpawnEntry):
 		enemy_node.global_position = pos
 
 func _spawn_path_enemy(data: EnemySpawnEntry):
-	var enemy_node = data.enemy.scene.instantiate()
-	_setup_enemy(data)
+	var enemy_node = _setup_enemy(data)
 	
 	var path_follow = EnemyPathFollow.new()
 	path_follow.enemy = enemy_node
