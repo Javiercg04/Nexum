@@ -25,6 +25,8 @@ func _ready() -> void:
 	timer.start()
 	
 	max_spawn_budget = ceil(GameData.get_current_budget() / 4)
+	local_enemies_count = 0
+	current_spawn_budget = max_spawn_budget
 
 func setup():
 	timer.wait_time = GameData.get_current_round_data().spawn_delay
@@ -77,7 +79,7 @@ func _spawn_ground_enemy(data: EnemySpawnEntry):
 		enemy_node.global_position = pos
 
 func _spawn_path_enemy(data: EnemySpawnEntry):
-	var enemy_node = data.scene.instantiate()
+	var enemy_node = data.enemy.scene.instantiate()
 	_setup_enemy(data)
 	
 	var path_follow = EnemyPathFollow.new()
@@ -87,7 +89,7 @@ func _spawn_path_enemy(data: EnemySpawnEntry):
 	path_follow.add_child(enemy_node)
 	
 func _setup_enemy(data: EnemySpawnEntry):
-	var node = data.enemy.scene.instantiate()
+	var node: Enemy = data.enemy.scene.instantiate()
 	node.setup_enemy(data)
 	
 	if node.has_signal("died"):
@@ -100,7 +102,7 @@ func _setup_enemy(data: EnemySpawnEntry):
 		
 	current_spawn_budget -= data.spawn_cost
 	
-	if current_spawn_budget == max_spawn_budget:
+	if current_spawn_budget == 0:
 		finalize_spawner()
 	
 	local_enemies_count += 1
