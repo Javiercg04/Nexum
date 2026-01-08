@@ -7,6 +7,7 @@ extends Node3D
 var spawner_finished: int = 0
 
 func _ready() -> void:
+	Achievements.on_game_started() 
 	
 	await get_tree().create_timer(5.0).timeout
 	print("timeout")
