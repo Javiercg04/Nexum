@@ -5,7 +5,7 @@ enum Steps {
 	MOVE,
 	JUMP,
 	WEAPONS,
-	ATTACK,
+	ENEMIES,
 	OBJECTS,
 	FINISHED
 }
@@ -26,6 +26,10 @@ func _ready() -> void:
 	await get_tree().process_frame
 	get_tree().call_group("Objetos_Tutorial","hide")
 	label.text = "Bienvenido al entrenamiento. Pulsa ENTER para empezar."
+	
+	%Zombie.health.setup(1)
+	%Demon.health.setup(1)
+	
 	await get_tree().create_timer(2.0).timeout
 	#update_instruction()
 
@@ -40,7 +44,7 @@ func update_instruction() -> void:
 			label.text = "Podemos tener diferentes armas, al principio de la partida tendrémos un cofre que nos permitirá conseguir nuestra primera arma"
 			await get_tree().create_timer(2.0).timeout
 			label.text = "Observamos que se ha añadido en el inventario dónde podremos ir cambiando entre las armas, con los botones 1,2 y 3"
-		Steps.ATTACK:
+		Steps.ENEMIES:
 			label.text = "Van a aparecer diferentes enemigos a lo largo de las rondas debes estar preparado"
 			await get_tree().create_timer(1.0).timeout
 			get_tree().paused = true
@@ -49,6 +53,7 @@ func update_instruction() -> void:
 			await get_tree().create_timer(2.0).timeout
 			label.text = "Los diferentes enemigos son: DEMONS"
 			%Demon.show()
+			await get_tree().create_timer(2.0).timeout
 			label.text = "Estos te perseguiran hasta que consigan darta caza y finalizar tu partida. Se más rápido y acaba con ellos antes"
 			await get_tree().create_timer(2.0).timeout
 			%Zombie.player_target = %Player
@@ -57,6 +62,8 @@ func update_instruction() -> void:
 			label.text = "Para poder defenderte podrás utilizar " + key_attack.as_text()
 			get_tree().paused = false
 		Steps.OBJECTS:
+			%Apple.global_position = %Zombie.global_position
+			%Bottle.global_position = %Demon.global_position
 			%Zombie.queue_free()
 			%Demon.queue_free()
 			%Apple.show()
@@ -80,9 +87,6 @@ func _input(event: InputEvent) -> void:
 
 	if current_step == Steps.JUMP and event.is_action_pressed("jump"): # o "jump"
 		complete_step(Steps.JUMP)
-	
-	if current_step == Steps.ATTACK and event.is_action_pressed("attack"):
-		complete_step(Steps.ATTACK)
 	
 	if current_step == Steps.WEAPONS and event.is_action_pressed("interact"):
 		complete_step(Steps.WEAPONS)

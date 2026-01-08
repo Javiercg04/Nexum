@@ -44,3 +44,5 @@ func _update_rounds_text():
 
 func _on_player_died():
 	hud.show_game_over()
+func get_points() -> int:
+	return hud.score

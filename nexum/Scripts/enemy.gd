@@ -21,11 +21,11 @@ var dying: bool = false
 @export var strength: float = 50.0
 @export var enemy_points: int = 0
 
-func setup_enemy(data: EnemyData):
+func setup_enemy(data: EnemySpawnEntry):
 	health.setup(data.health)
-	speed = data.speed
+	speed = data.enemy.speed
 	strength = data.strength
-	enemy_points = data.points
+	enemy_points = data.enemy.points
 
 func set_movement_target_position(target: Vector3):
 	navigation.set_target_position(target)
@@ -36,6 +36,11 @@ func die() -> void:
 		
 	dying = true
 	died.emit(enemy_points)
+	
+	
+	var manager = get_tree().get_first_node_in_group("Tutorial")
+	if manager:
+		manager.complete_step(manager.Steps.ENEMIES)
 	
 	set_physics_process(false)
 	velocity = Vector3.ZERO
@@ -63,7 +68,12 @@ func take_damage(damage: float):
 	health.take_damage(damage)
 		
 func drop_loot():
-	var instance = GameData.get_current_loot_table().get_scene().instantiate()
+	var loot = GameData.get_current_loot_table().get_scene()
+	
+	if loot == null:
+		return
+	
+	var instance = loot.instantiate()
 	get_tree().root.add_child(instance)
 	instance.global_position = global_position
 	return

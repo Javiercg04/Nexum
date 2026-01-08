@@ -27,7 +27,6 @@ func shoot(target_point: Vector3 = Vector3.ZERO):
 		var new_bullet = stats.bullet_scene.instantiate()
 		
 		# 1. Posición inicial
-		new_bullet.global_position = muzzle.global_position
 		
 		# 2. Configurar datos de la bala (Daño y Distancia)
 		new_bullet.damage = stats.damage
@@ -35,6 +34,7 @@ func shoot(target_point: Vector3 = Vector3.ZERO):
 		new_bullet.max_range = stats.max_range
 		new_bullet.damage_dropoff = stats.damage_dropoff
 		get_tree().root.add_child(new_bullet)
+		new_bullet.global_position = muzzle.global_position
 		
 		# 3. Configuración del Spread
 		if target_point != Vector3.ZERO:
