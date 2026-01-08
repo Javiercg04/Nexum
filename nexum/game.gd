@@ -42,12 +42,14 @@ func _on_round_finished():
 	_update_rounds_text()
 
 func _on_get_points(points:int):
-	hud.add_points(points)
+	if hud:
+		hud.on_enemy_killed(points)
 
 func _update_rounds_text():
 	hud.update_round_label()
 
 func _on_player_died():
 	hud.show_game_over()
+	
 func get_points() -> int:
 	return hud.score

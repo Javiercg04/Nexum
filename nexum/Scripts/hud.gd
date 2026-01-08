@@ -2,19 +2,30 @@ extends Node
 class_name HUD
 
 @export var label: Label
+@export var combo_label: Label
 @export var game_over_label: RichTextLabel
 @export var round_label: Label
 @export var pause_label: RichTextLabel
+@export var point_texture: TextureRect
 
 
 var score: int = 0
+var combo: int = 0
 var game_over: bool = false
+
+var combo_timer: Timer
+const COMBO_TIMEOUT := 3.0
 
 func _ready():
 	reset()
+	combo_timer = Timer.new()
+	combo_timer.wait_time = COMBO_TIMEOUT
+	combo_timer.one_shot = true
+	combo_timer.timeout.connect(reset_combo)
+	add_child(combo_timer)
 
 func add_points(points: int):
-	score += points
+	score += points * (1 if combo == 0 else combo)
 	update_points()
 
 func update_points():
@@ -31,6 +42,41 @@ func update_points():
 		tween.tween_property(label, "scale", Vector2(1.0, 1.0), 0.1)
 		tween.parallel().tween_property(label, "modulate", Color.WHITE, 0.1)
 
+func set_combo(value: int):
+	combo = value
+	update_combo()
+
+func update_combo():
+	if not combo_label:
+		return
+
+	if combo <= 1:
+		combo_label.visible = false
+		return
+
+	combo_label.visible = true
+	combo_label.text = "x%d" % combo
+
+	combo_label.pivot_offset = combo_label.size / 2
+
+	var tween = create_tween()
+	tween.tween_property(combo_label, "scale", Vector2(1.4, 1.4), 0.1).set_trans(Tween.TRANS_BACK)
+	tween.tween_property(combo_label, "scale", Vector2(1.0, 1.0), 0.1)
+
+func on_enemy_killed(points: int):
+	combo += 1
+	combo_timer.start()
+
+	var final_points = points * max(1, combo)
+	add_points(final_points)
+
+	update_combo()
+
+func reset_combo():
+	combo = 0
+	if combo_label:
+		combo_label.visible = false
+
 func show_game_over():
 	await  get_tree().create_timer(2.0).timeout
 	if game_over_label:
@@ -38,7 +84,7 @@ func show_game_over():
 			label.visible = false
 		if round_label:
 			round_label.visible = false
-		$HBoxContainer/TextureRect.visible = false
+		point_texture.visible = false
 		game_over_label.bbcode_enabled = true
 		game_over_label.text = "[center][img]res://game_over.png[/img][/center]"
 		
@@ -88,3 +134,4 @@ func reset():
 		label.visible = true
 		label.text = "0"
 		label.pivot_offset = label.size / 2
+	reset_combo()
