@@ -10,6 +10,9 @@ func _ready() -> void:
 	
 	GameData.reset()
 	
+	if player.has_signal("died"):
+		player.died.connect(_on_player_died)
+	
 	for spawner in spawners.get_children():
 		spawner.player = player
 		spawner.finished.connect(_on_spawner_finished)
@@ -31,9 +34,15 @@ func _on_round_finished():
 	await get_tree().create_timer(5.0).timeout
 	for spawner in spawners.get_children():
 		spawner.setup()
+	_update_rounds_text()
 
 func _on_get_points(points:int):
 	hud.add_points(points)
 
+func _update_rounds_text():
+	hud.update_round_label()
+
+func _on_player_died():
+	hud.show_game_over()
 func get_points() -> int:
 	return hud.score

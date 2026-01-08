@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://bdhgovlyljxwa"]
+[gd_scene load_steps=6 format=3 uid="uid://bdhgovlyljxwa"]
 
 [ext_resource type="FontFile" uid="uid://ckjvfh1k43gbs" path="res://HUD/BlackOpsOne-Regular.ttf" id="1_b7ubu"]
 [ext_resource type="Script" uid="uid://ikilj70r5fv1" path="res://Scripts/hud.gd" id="1_k5de2"]
@@ -11,9 +11,16 @@ outline_size = 8
 outline_color = Color(0, 0, 0, 1)
 shadow_offset = Vector2(4, 4)
 
-[node name="HUD" type="CanvasLayer" node_paths=PackedStringArray("label")]
+[sub_resource type="LabelSettings" id="LabelSettings_ja1d4"]
+font = ExtResource("1_b7ubu")
+font_size = 20
+
+[node name="HUD" type="CanvasLayer" node_paths=PackedStringArray("label", "game_over_label", "round_label", "pause_label")]
 script = ExtResource("1_k5de2")
 label = NodePath("HBoxContainer/Label")
+game_over_label = NodePath("RichTextLabel")
+round_label = NodePath("VBoxContainer/Label")
+pause_label = NodePath("Control/RichTextLabel")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 anchors_preset = -1
@@ -42,3 +49,51 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 label_settings = SubResource("LabelSettings_5xyro")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 1233.0
+offset_bottom = 151.0
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+label_settings = SubResource("LabelSettings_ja1d4")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+custom_minimum_size = Vector2(600, 400)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -164.0
+offset_right = -4.0
+offset_bottom = 148.0
+grow_horizontal = 2
+grow_vertical = 2
+bbcode_enabled = true
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+process_mode = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.05, 0)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

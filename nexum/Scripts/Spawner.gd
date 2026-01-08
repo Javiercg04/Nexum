@@ -73,11 +73,12 @@ func _spawn_ground_enemy(data: EnemySpawnEntry):
 	
 	var pos = get_spawn_position()
 	if pos:
-		get_tree().root.add_child.call_deferred(enemy_node)
+		get_tree().current_scene.add_child.call_deferred(enemy_node)
 		enemy_node.global_position = pos
-		
-func _spawn_path_enemy(data: EnemySpawnEntry):
-	var enemy_node = _setup_enemy(data)
+
+func _spawn_path_enemy(data: EnemyData):
+	var enemy_node = data.scene.instantiate()
+	_setup_enemy(enemy_node, data.spawn_cost, data)
 	
 	var path_follow = EnemyPathFollow.new()
 	path_follow.enemy = enemy_node
@@ -94,7 +95,7 @@ func _setup_enemy(data: EnemySpawnEntry):
 	if node.has_signal("despawned"):
 		node.despawned.connect(_on_enemy_despawned)
 	
-	if "player_target" in node:
+	if "player_target" in node and not null:
 		node.player_target = player
 		
 	current_spawn_budget -= data.spawn_cost
