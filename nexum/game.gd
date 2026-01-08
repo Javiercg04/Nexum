@@ -8,6 +8,8 @@ var spawner_finished: int = 0
 
 func _ready() -> void:
 	
+	await get_tree().create_timer(5.0).timeout
+	
 	GameData.reset()
 	
 	if player.has_signal("died"):
