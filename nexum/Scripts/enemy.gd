@@ -37,6 +37,11 @@ func die() -> void:
 	dying = true
 	died.emit(enemy_points)
 	
+	
+	var manager = get_tree().get_first_node_in_group("Tutorial")
+	if manager:
+		manager.complete_step(manager.Steps.ENEMIES)
+	
 	set_physics_process(false)
 	velocity = Vector3.ZERO
 

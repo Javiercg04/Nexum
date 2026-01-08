@@ -33,7 +33,7 @@ func _on_Area3D_body_entered(body: Node) -> void:
 		
 		var manager = get_tree().get_first_node_in_group("Tutorial")
 		if manager:
-			manager.complete_step(manager.Steps.SHIELD)
+			manager.complete_step(manager.Steps.OBJECTS)
 		
 		if body.has_method("get_shield"):
 			body.get_shield(shield_amount)
