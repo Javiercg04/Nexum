@@ -14,9 +14,10 @@ _data = {
 }
 point_count = 4
 
-[node name="Game" type="Node3D" node_paths=PackedStringArray("player")]
+[node name="Game" type="Node3D" node_paths=PackedStringArray("player", "hud")]
 script = ExtResource("1_u44n3")
 player = NodePath("character-d")
+hud = NodePath("HUD")
 
 [node name="Map" parent="." instance=ExtResource("2_sb48q")]
 
