@@ -3,7 +3,6 @@ class_name RoundData
 
 @export var first_round: int = 1
 @export var last_round: int = 3
-@export var curve: Curve
 
 @export_category("Enemies")
 @export var spawn_table: EnemySpawnTable
@@ -14,7 +13,12 @@ class_name RoundData
 
 @export_category("Weapons")
 @export var weapon_unlocks: Array[String] = []
-@export var rarities_weights: Dictionary[String,int]
+@export var rarities_weights: Dictionary[String,int] = {
+	"common": 0,
+	"rare": 0,
+	"epic": 0,
+	"legendary": 0
+}
 
 @export_category("LootTables")
 @export var loot_table: LootTable

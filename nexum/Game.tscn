@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://ghcdfsd22qs2"]
+[gd_scene load_steps=11 format=3 uid="uid://ghcdfsd22qs2"]
 
 [ext_resource type="Script" uid="uid://cb07xcjsm410l" path="res://game.gd" id="1_u44n3"]
 [ext_resource type="PackedScene" uid="uid://fwcpfd6lp45g" path="res://Map/Map.tscn" id="2_sb48q"]
@@ -7,16 +7,38 @@
 [ext_resource type="PackedScene" uid="uid://d0n4q68ji3nbs" path="res://Spawner/spawner.tscn" id="5_t88pq"]
 [ext_resource type="PackedScene" uid="uid://bqleq750jf5r5" path="res://Chest/chest.tscn" id="6_r0x5m"]
 
-[sub_resource type="Curve3D" id="Curve3D_t88pq"]
+[sub_resource type="Curve3D" id="Curve3D_r0x5m"]
 _data = {
-"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -4.3011017, 0.15021515, -0.6343498, 0, 0, 0, 0, 0, 0, -13.126629, 0.0996933, -0.70830536, 0, 0, 0, 0, 0, 0, -22.857082, -0.0013122559, -0.63463974, 0, 0, 0, 0, 0, 0, -30.062496, -0.051841736, -0.66327477),
-"tilts": PackedFloat32Array(0, 0, 0, 0)
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 45, 0.15, 2.5, 0, 0, 0, -10, 0, 0, 10, 0, 2.5, 0, 0, 0, 0, 0, 0, 2.5, 0, 10, 0, 0, 0, 0, 0, 10, 2.5, 0, 60, 0, 0, 0, 0, 0, 0, 10, 0, 70, 0, 0, 0, 10, 0, 0, 80, 0, 70, 0, 0, 0, 0, 0, 0, 90, 0, 60, 0, 0, 0, 0, 0, -10, 90, 0, 10, 0, 0, 0, 0, 0, 0, 80, 0, 2.5, 0, 0, 0, 0, 0, 0, 45, 0, 2.5),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
-point_count = 4
+point_count = 10
 
-[node name="Game" type="Node3D" node_paths=PackedStringArray("player")]
+[sub_resource type="Curve3D" id="Curve3D_3mrqo"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 45, 0.15, -2.5, 0, 0, 0, -10, 0, 0, 10, 0, -2.5, 0, 0, 0, 0, 0, 0, 2.5, 0, -10, 0, 0, 0, 0, 0, -10, 2.5, 0, -60, 0, 0, 0, 0, 0, 0, 10, 0, -70, 0, 0, 0, 10, 0, 0, 80, 0, -70, 0, 0, 0, 0, 0, 0, 90, 0, -60, 0, 0, 0, 0, 0, 10, 90, 0, -10, 0, 0, 0, 0, 0, 0, 80, 0, -2.5, 0, 0, 0, 0, 0, 0, 45, 0, -2.5),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 10
+
+[sub_resource type="Curve3D" id="Curve3D_joorw"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -45, 0.15, -2.5, 0, 0, 0, 10, 0, 0, -10, 0, -2.5, 0, 0, 0, 0, 0, 0, -2.5, 0, -10, 0, 0, 0, 0, 0, -10, -2.5, 0, -60, 0, 0, 0, 0, 0, 0, -10, 0, -70, 0, 0, 0, -10, 0, 0, -80, 0, -70, 0, 0, 0, 0, 0, 0, -90, 0, -60, 0, 0, 0, 0, 0, 10, -90, 0, -10, 0, 0, 0, 0, 0, 0, -80, 0, -2.5, 0, 0, 0, 0, 0, 0, -45, 0, -2.5),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 10
+
+[sub_resource type="Curve3D" id="Curve3D_2vekm"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -45, 0.15, 2.5, 0, 0, 0, 10, 0, 0, -10, 0, 2.5, 0, 0, 0, 0, 0, 0, -2.5, 0, 10, 0, 0, 0, 0, 0, 10, -2.5, 0, 60, 0, 0, 0, 0, 0, 0, -10, 0, 70, 0, 0, 0, -10, 0, 0, -80, 0, 70, 0, 0, 0, 0, 0, 0, -90, 0, 60, 0, 0, 0, 0, 0, -10, -90, 0, 10, 0, 0, 0, 0, 0, 0, -80, 0, 2.5, 0, 0, 0, 0, 0, 0, -45, 0, 2.5),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 10
+
+[node name="Game" type="Node3D" node_paths=PackedStringArray("player", "hud")]
 script = ExtResource("1_u44n3")
 player = NodePath("character-d")
+hud = NodePath("HUD")
 
 [node name="Map" parent="." instance=ExtResource("2_sb48q")]
 
@@ -28,23 +50,45 @@ player = NodePath("character-d")
 
 [node name="Spawner" parent="Spawners" node_paths=PackedStringArray("path") instance=ExtResource("5_t88pq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0, 0)
-path = NodePath("../../CaminoGoeling")
+path = NodePath("../../Paths/CaminoGoeling")
 
 [node name="Spawner2" parent="Spawners" node_paths=PackedStringArray("path") instance=ExtResource("5_t88pq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 35)
-path = NodePath("../../CaminoGoeling")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -35)
+path = NodePath("../../Paths/CaminoGoeling2")
 
 [node name="Spawner3" parent="Spawners" node_paths=PackedStringArray("path") instance=ExtResource("5_t88pq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 0, 0)
-path = NodePath("../../CaminoGoeling")
+path = NodePath("../../Paths/CaminoGoeling3")
 
 [node name="Spawner4" parent="Spawners" node_paths=PackedStringArray("path") instance=ExtResource("5_t88pq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -35)
-path = NodePath("../../CaminoGoeling")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 35)
+path = NodePath("../../Paths/CaminoGoeling4")
 
-[node name="CaminoGoeling" type="Path3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.130135, 0, 1.5602589)
-curve = SubResource("Curve3D_t88pq")
+[node name="Chests" type="Node3D" parent="."]
 
-[node name="Node3D" parent="." instance=ExtResource("6_r0x5m")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.1728601, 0, 0)
+[node name="Chest" parent="Chests" node_paths=PackedStringArray("hud") instance=ExtResource("6_r0x5m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12.5, 10.5, 12.5)
+hud = NodePath("../../HUD")
+
+[node name="Chest2" parent="Chests" node_paths=PackedStringArray("hud") instance=ExtResource("6_r0x5m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 45, 0.5, -50)
+hud = NodePath("../../HUD")
+
+[node name="Chest3" parent="Chests" node_paths=PackedStringArray("hud") instance=ExtResource("6_r0x5m")]
+transform = Transform3D(-0.50000006, 0, -0.8660254, 0, 1, 0, 0.8660254, 0, -0.50000006, -45, 0.5, 25)
+hud = NodePath("../../HUD")
+
+[node name="Paths" type="Node3D" parent="."]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+
+[node name="CaminoGoeling" type="Path3D" parent="Paths"]
+curve = SubResource("Curve3D_r0x5m")
+
+[node name="CaminoGoeling2" type="Path3D" parent="Paths"]
+curve = SubResource("Curve3D_3mrqo")
+
+[node name="CaminoGoeling3" type="Path3D" parent="Paths"]
+curve = SubResource("Curve3D_joorw")
+
+[node name="CaminoGoeling4" type="Path3D" parent="Paths"]
+curve = SubResource("Curve3D_2vekm")

@@ -35,4 +35,5 @@ func _on_round_finished():
 func _on_get_points(points:int):
 	hud.add_points(points)
 
-	
+func get_points() -> int:
+	return hud.score

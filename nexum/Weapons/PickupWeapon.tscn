@@ -24,6 +24,7 @@ script = ExtResource("1_ipsub")
 shape = SubResource("SphereShape3D_nre71")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 
@@ -35,8 +36,8 @@ light_specular = 0.0
 light_cull_mask = 4294967294
 
 [node name="Label3D" type="Label3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5012611, 0)
-pixel_size = 0.007
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2185681, 0)
+pixel_size = 0.015
 billboard = 1
 text = "[E] Recoger Pistola
 "

@@ -1,9 +1,11 @@
 extends RigidBody3D
 
 @export var pickup_scene: PackedScene
-@export var base_points_required: int = 5
-@export var points_increment: int = 5
+@export var base_points_required: int = 0
+@export var points_increment: int = 200
 @export var auto_close_time: float = 1.5
+
+@export var hud: HUD
 
 @export var weapon_scene: PackedScene
 
@@ -40,7 +42,7 @@ func try_open_chest():
 
 func open_chest():
 	
-	#if (player.get_points() >= points_required):
+	if (hud.score >= points_required):
 		is_open = true
 		points_required += points_increment
 		update_label()
