@@ -22,7 +22,6 @@ var player : Player = null
 func _ready() -> void:
 	timer.wait_time = GameData.get_current_round_data().spawn_delay
 	timer.timeout.connect(spawn_enemy)
-	timer.start()
 	
 	max_spawn_budget = ceil(GameData.get_current_budget() / 4)
 	local_enemies_count = 0
@@ -31,7 +30,6 @@ func _ready() -> void:
 func setup():
 	timer.wait_time = GameData.get_current_round_data().spawn_delay
 	timer.timeout.connect(spawn_enemy)
-	timer.start()
 	
 	max_spawn_budget = ceil(GameData.get_current_budget() / 4)
 	
@@ -40,6 +38,9 @@ func setup():
 	
 	inactive = false
 	tries = 0
+
+func start():
+	timer.start()
 
 func spawn_enemy():
 	
@@ -95,8 +96,9 @@ func _setup_enemy(data: EnemySpawnEntry):
 		node.died.connect(_on_enemy_died)
 	if node.has_signal("despawned"):
 		node.despawned.connect(_on_enemy_despawned)
+		
 	
-	if "player_target" in node and not null:
+	if "player_target" in node and node != null:
 		node.player_target = player
 		
 	current_spawn_budget -= data.spawn_cost

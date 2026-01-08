@@ -49,9 +49,10 @@ shape = SubResource("BoxShape3D_2bnne")
 debug_color = Color(0.654902, 0.3019608, 0.32941177, 1)
 debug_fill = false
 
-[node name="Node3D" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("4_2bnne")]
+[node name="Node3D" parent="." node_paths=PackedStringArray("hud") groups=["Objetos_Tutorial"] instance=ExtResource("4_2bnne")]
 unique_name_in_owner = true
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.1728601, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1728601, 0, 0)
+hud = NodePath("../HUD")
 
 [node name="Player" parent="." instance=ExtResource("5_23ik3")]
 unique_name_in_owner = true

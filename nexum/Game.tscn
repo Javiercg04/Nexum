@@ -82,7 +82,6 @@ transform = Transform3D(-0.50000006, 0, -0.8660254, 0, 1, 0, 0.8660254, 0, -0.50
 hud = NodePath("../../HUD")
 
 [node name="Paths" type="Node3D" parent="."]
-transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
 
 [node name="CaminoGoeling" type="Path3D" parent="Paths"]
 curve = SubResource("Curve3D_r0x5m")

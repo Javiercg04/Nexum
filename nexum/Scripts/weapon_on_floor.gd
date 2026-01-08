@@ -33,7 +33,4 @@ func _on_body_entered(body: Node3D) -> void:
 			# Intentamos dársela (asumiremos que crearás esta función en el Player luego)
 			if body.has_method("add_weapon"):
 				body.add_weapon(weapon_scene_to_give)
-				print("Arma entregada: ", weapon_scene_to_give.resource_path)
 				queue_free() # Desaparecer del suelo
-			else:
-				print("ERROR: El Player no tiene la función 'add_weapon'")

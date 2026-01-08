@@ -112,7 +112,6 @@ func _ui_update():
 			var sprite = weapon_sprites.get(weapon.stats.weapon_type)
 			icon.texture = sprite
 			var rarity_color = rarity_colors.get(weapon.stats.rarity)
-			print(rarity_color)
 			background.color = rarity_color
 		else:
 			icon.texture = null

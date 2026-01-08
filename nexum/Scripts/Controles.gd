@@ -53,13 +53,11 @@ func _try_bind_row(action: String, row: String) -> void:
 	if has_node(bind_path):
 		binds[action] = get_node(bind_path)
 	else:
-		# print("No existe Bind:", bind_path)
 		pass
 
 	if has_node(action_path):
 		buttons[action] = get_node(action_path)
 	else:
-		# print("No existe Action:", action_path)
 		pass
 
 func _unhandled_input(event: InputEvent) -> void:

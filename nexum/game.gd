@@ -9,6 +9,7 @@ var spawner_finished: int = 0
 func _ready() -> void:
 	
 	await get_tree().create_timer(5.0).timeout
+	print("timeout")
 	
 	GameData.reset()
 	
@@ -19,6 +20,7 @@ func _ready() -> void:
 		spawner.player = player
 		spawner.finished.connect(_on_spawner_finished)
 		spawner.get_points.connect(_on_get_points)
+		spawner.start()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -36,6 +38,7 @@ func _on_round_finished():
 	await get_tree().create_timer(5.0).timeout
 	for spawner in spawners.get_children():
 		spawner.setup()
+		spawner.start()
 	_update_rounds_text()
 
 func _on_get_points(points:int):
