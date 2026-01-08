@@ -34,7 +34,7 @@ func setup():
 	max_spawn_budget = ceil(GameData.get_current_budget() / 4)
 	
 	local_enemies_count = 0
-	current_spawn_budget = 0
+	current_spawn_budget = max_spawn_budget
 	
 	inactive = false
 	tries = 0
@@ -51,10 +51,9 @@ func spawn_enemy():
 		return
 	
 	var spawn_table = GameData.get_current_round_data().spawn_table
-	var enemy_data: EnemyData = spawn_table.get_random_enemy()
+	var enemy_data: EnemySpawnEntry = spawn_table.get_random_enemy()
 	
-	# Intentar buscar un enemigo que nos alcance (Tries para evitar bucles infinitos)
-	while enemy_data.spawn_cost > (max_spawn_budget - current_spawn_budget) and tries < MAX_TRIES:
+	while enemy_data.spawn_cost > current_spawn_budget and tries < MAX_TRIES:
 		enemy_data = spawn_table.get_random_enemy()
 		tries += 1
 	
@@ -64,23 +63,21 @@ func spawn_enemy():
 	
 	tries = 0
 	
-	if path and enemy_data.type == "path":
+	if path and enemy_data.enemy.type == "path":
 		_spawn_path_enemy(enemy_data)
 	else:
 		_spawn_ground_enemy(enemy_data)
 		
-func _spawn_ground_enemy(data: EnemyData):
-	var enemy_node = data.scene.instantiate()
-	_setup_enemy(enemy_node, data.spawn_cost, data)
+func _spawn_ground_enemy(data: EnemySpawnEntry):
+	var enemy_node = _setup_enemy(data.spawn_cost, data.enemy)
 	
 	var pos = get_spawn_position()
 	if pos:
 		get_tree().root.add_child.call_deferred(enemy_node)
 		enemy_node.global_position = pos
 		
-func _spawn_path_enemy(data: EnemyData):
-	var enemy_node = data.scene.instantiate()
-	_setup_enemy(enemy_node, data.spawn_cost, data)
+func _spawn_path_enemy(data: EnemySpawnEntry):
+	var enemy_node = _setup_enemy(data.spawn_cost, data.enemy)
 	
 	var path_follow = EnemyPathFollow.new()
 	path_follow.enemy = enemy_node
@@ -88,10 +85,10 @@ func _spawn_path_enemy(data: EnemyData):
 	path.add_child(path_follow)
 	path_follow.add_child(enemy_node)
 	
-func _setup_enemy(node: Node, cost: int, data: EnemyData):
-	
+func _setup_enemy(cost: int, data: EnemyData):
+	var node = data.scene.instantiate()
 	node.setup_enemy(data)
-	# Conectar señal de muerte (Asumiendo que el script del enemigo tiene 'died')
+	
 	if node.has_signal("died"):
 		node.died.connect(_on_enemy_died)
 	if node.has_signal("despawned"):
@@ -100,14 +97,15 @@ func _setup_enemy(node: Node, cost: int, data: EnemyData):
 	if "player_target" in node:
 		node.player_target = player
 		
-	# Actualizar presupuestos y contadores
-	current_spawn_budget += cost
+	current_spawn_budget -= cost
 	
-	if current_spawn_budget == 0:
+	if current_spawn_budget == max_spawn_budget:
 		finalize_spawner()
 	
 	local_enemies_count += 1
 	GameData.current_enemies += 1
+	
+	return node
 
 func finalize_spawner():
 	inactive = true

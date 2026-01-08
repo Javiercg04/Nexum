@@ -7,5 +7,7 @@
 script = ExtResource("1_gk851")
 enemy_name = "zombie"
 scene = ExtResource("1_j10f2")
+speed = 8.0
+strength = 15.0
 type = "ground"
 metadata/_custom_type_script = "uid://om3wpftf48h2"

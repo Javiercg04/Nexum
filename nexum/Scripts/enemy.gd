@@ -63,7 +63,12 @@ func take_damage(damage: float):
 	health.take_damage(damage)
 		
 func drop_loot():
-	var instance = GameData.get_current_loot_table().get_scene().instantiate()
+	var loot = GameData.get_current_loot_table().get_scene()
+	
+	if loot == null:
+		return
+	
+	var instance = loot.instantiate()
 	get_tree().root.add_child(instance)
 	instance.global_position = global_position
 	return

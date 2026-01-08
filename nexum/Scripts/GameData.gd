@@ -19,10 +19,9 @@ var rarity_multipliers = {
 	"legendary": 3.0  
 }
 
-var current_loot_table = load("res://Resources/Objects/healing_loot_table.tres")
-
 var round_data = {
-	3: load("res://Resources/Enemies/round1-3.tres")
+	3: preload("res://Resources/Rounds/round1-3.tres"),
+	6: preload("res://Resources/Rounds/round4-6.tres")
 }
 
 func reset():
@@ -39,8 +38,8 @@ func get_current_round_data() -> RoundData:
 			return round_data[r]
 	return null
 
-func get_current_loot_table():
-	return current_loot_table
+func get_current_loot_table() -> LootTable:
+	return get_current_round_data().loot_table
 
 func get_current_budget():
 	var current_round_data = get_current_round_data()

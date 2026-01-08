@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="RoundData" load_steps=29 format=3 uid="uid://dplyqupt6r82g"]
+
+[ext_resource type="Script" uid="uid://df1j3vdx8e6pb" path="res://Scripts/LootEntry.gd" id="1_a5l2b"]
+[ext_resource type="Resource" uid="uid://dg7gybkjmqpaf" path="res://Resources/Objects/Healing/apple.tres" id="2_n6dto"]
+[ext_resource type="Script" uid="uid://c6lwvd8mt6lfp" path="res://Scripts/LootItemEntry.gd" id="3_mw2i6"]
+[ext_resource type="Resource" uid="uid://cnrgsrdc6buyn" path="res://Resources/Objects/Healing/burguer.tres" id="4_1gl2k"]
+[ext_resource type="Resource" uid="uid://cey3ytnbyv1r" path="res://Resources/Objects/Healing/cake.tres" id="5_05lbl"]
+[ext_resource type="Script" uid="uid://d3wja8his1063" path="res://Scripts/LootTable.gd" id="6_a0x52"]
+[ext_resource type="Resource" uid="uid://ddo6d3ee6ytk8" path="res://Resources/Objects/Shield/glass.tres" id="7_r7hcg"]
+[ext_resource type="Resource" uid="uid://mbwwlmbmslvf" path="res://Resources/Objects/Shield/bottle.tres" id="8_jeq4n"]
+[ext_resource type="Resource" uid="uid://cxt22kw3qgas8" path="res://Resources/Objects/Shield/barrel.tres" id="9_sln8g"]
+[ext_resource type="Script" uid="uid://cyafwgw5hfyt8" path="res://Scripts/Resources/RoundData.gd" id="10_81nje"]
+[ext_resource type="Script" uid="uid://bbfngumi6u6oh" path="res://Scripts/Resources/EnemySpawnEntry.gd" id="11_gfpdl"]
+[ext_resource type="Resource" uid="uid://cvdngvnx8s04c" path="res://Resources/Enemies/zombie.tres" id="12_w7fsi"]
+[ext_resource type="Resource" uid="uid://karyvc0ekyt1" path="res://Resources/Enemies/goleling.tres" id="13_eg7hp"]
+[ext_resource type="Script" uid="uid://bcdmkd0884jst" path="res://Scripts/Resources/EnemySpawnTable.gd" id="14_sw1lm"]
+
+[sub_resource type="Resource" id="Resource_a5l2b"]
+script = ExtResource("3_mw2i6")
+weight = 30
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_de3ip"]
+script = ExtResource("3_mw2i6")
+item = ExtResource("2_n6dto")
+weight = 15
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_ekf6v"]
+script = ExtResource("3_mw2i6")
+item = ExtResource("4_1gl2k")
+weight = 2
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_ofov3"]
+script = ExtResource("3_mw2i6")
+item = ExtResource("5_05lbl")
+weight = 1
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_fnkf5"]
+script = ExtResource("6_a0x52")
+entries = Array[ExtResource("1_a5l2b")]([SubResource("Resource_a5l2b"), SubResource("Resource_de3ip"), SubResource("Resource_ekf6v"), SubResource("Resource_ofov3")])
+metadata/_custom_type_script = "uid://d3wja8his1063"
+
+[sub_resource type="Resource" id="Resource_n6dto"]
+script = ExtResource("3_mw2i6")
+weight = 30
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_beq2g"]
+script = ExtResource("3_mw2i6")
+item = ExtResource("7_r7hcg")
+weight = 15
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_ik4bk"]
+script = ExtResource("3_mw2i6")
+item = ExtResource("8_jeq4n")
+weight = 2
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_up80a"]
+script = ExtResource("3_mw2i6")
+item = ExtResource("9_sln8g")
+weight = 1
+metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_6l15b"]
+script = ExtResource("6_a0x52")
+entries = Array[ExtResource("1_a5l2b")]([SubResource("Resource_n6dto"), SubResource("Resource_beq2g"), SubResource("Resource_ik4bk"), SubResource("Resource_up80a")])
+metadata/_custom_type_script = "uid://d3wja8his1063"
+
+[sub_resource type="Resource" id="Resource_kq2ag"]
+script = ExtResource("6_a0x52")
+entries = Array[ExtResource("1_a5l2b")]([SubResource("Resource_fnkf5"), SubResource("Resource_6l15b")])
+metadata/_custom_type_script = "uid://d3wja8his1063"
+
+[sub_resource type="Resource" id="Resource_iw5te"]
+script = ExtResource("11_gfpdl")
+enemy = ExtResource("12_w7fsi")
+metadata/_custom_type_script = "uid://bbfngumi6u6oh"
+
+[sub_resource type="Resource" id="Resource_e67hn"]
+script = ExtResource("11_gfpdl")
+enemy = ExtResource("13_eg7hp")
+metadata/_custom_type_script = "uid://bbfngumi6u6oh"
+
+[sub_resource type="Resource" id="Resource_sq8ma"]
+script = ExtResource("14_sw1lm")
+entries = Array[ExtResource("11_gfpdl")]([SubResource("Resource_iw5te"), SubResource("Resource_e67hn")])
+metadata/_custom_type_script = "uid://bcdmkd0884jst"
+
+[resource]
+script = ExtResource("10_81nje")
+spawn_table = SubResource("Resource_sq8ma")
+round_budget = 50
+weapon_unlocks = Array[String](["pistol", "SMG"])
+rarities_weights = Dictionary[String, int]({
+"common": 77,
+"epic": 3,
+"legendary": 1,
+"rare": 19
+})
+loot_table = SubResource("Resource_kq2ag")
+metadata/_custom_type_script = "uid://cyafwgw5hfyt8"

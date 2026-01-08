@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LootItem" load_steps=3 format=3 uid="uid://mbwwlmbmslvf"]
+
+[ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Objects/Shield/Scenes/bottle.tscn" id="1_bycd5"]
+[ext_resource type="Script" uid="uid://ckade7p34c3ue" path="res://Scripts/LootItem.gd" id="1_dvgki"]
+
+[resource]
+script = ExtResource("1_dvgki")
+item_name = "bottle"
+scene = ExtResource("1_bycd5")
+metadata/_custom_type_script = "uid://ckade7p34c3ue"
