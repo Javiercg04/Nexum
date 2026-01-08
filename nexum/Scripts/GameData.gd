@@ -21,7 +21,8 @@ var rarity_multipliers = {
 
 var round_data = {
 	3: preload("res://Resources/Rounds/round1-3.tres"),
-	6: preload("res://Resources/Rounds/round4-6.tres")
+	6: preload("res://Resources/Rounds/round4-6.tres"),
+	9: preload("res://Resources/Rounds/round7-9.tres")
 }
 
 func reset():

@@ -7,9 +7,6 @@
 script = ExtResource("1_cp6pg")
 enemy_name = "demon"
 scene = ExtResource("1_4xj6w")
-spawn_cost = 20
-strength = 20.0
-health = 200.0
-points = 35
+points = 50
 type = "ground"
 metadata/_custom_type_script = "uid://om3wpftf48h2"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=116 format=4 uid="uid://c4dyxe6l8uvxn"]
+[gd_scene load_steps=117 format=4 uid="uid://c4dyxe6l8uvxn"]
 
 [ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Map/mapa.gd" id="1_w2eda"]
 [ext_resource type="PackedScene" uid="uid://bu0kjoujgxsrs" path="res://Urban/road-asphalt-straight.glb" id="6_0je8x"]
@@ -63,6 +63,7 @@
 [ext_resource type="PackedScene" uid="uid://d0n4q68ji3nbs" path="res://Spawner/spawner.tscn" id="63_c32h6"]
 [ext_resource type="PackedScene" uid="uid://bdhgovlyljxwa" path="res://HUD/HUD.tscn" id="63_l16w5"]
 [ext_resource type="PackedScene" uid="uid://cj1nndnipproi" path="res://Objects/Healing/Scenes/cake.tscn" id="64_c32h6"]
+[ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="66_i4wun"]
 [ext_resource type="PackedScene" uid="uid://bsyh2ty1dofqg" path="res://Objects/Shield/Scenes/barrel.tscn" id="66_k27s7"]
 [ext_resource type="PackedScene" uid="uid://cymv31canxe6n" path="res://Objects/Shield/Scenes/glass.tscn" id="67_qg46b"]
 
@@ -3262,3 +3263,6 @@ shape = SubResource("BoxShape3D_vnpk6")
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 25, 0)
 depth = 50.0
 polygon = PackedVector2Array(100, -80, 100, 80, -100, 80, -100, -80, 100, -80, -101, -81, -101, 81, 101, 81, 101, -81)
+
+[node name="Demon" parent="." instance=ExtResource("66_i4wun")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.368, 0, 5.89)

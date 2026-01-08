@@ -69,7 +69,7 @@ func spawn_enemy():
 		_spawn_ground_enemy(enemy_data)
 		
 func _spawn_ground_enemy(data: EnemySpawnEntry):
-	var enemy_node = _setup_enemy(data.spawn_cost, data.enemy)
+	var enemy_node = _setup_enemy(data)
 	
 	var pos = get_spawn_position()
 	if pos:
@@ -77,7 +77,7 @@ func _spawn_ground_enemy(data: EnemySpawnEntry):
 		enemy_node.global_position = pos
 		
 func _spawn_path_enemy(data: EnemySpawnEntry):
-	var enemy_node = _setup_enemy(data.spawn_cost, data.enemy)
+	var enemy_node = _setup_enemy(data)
 	
 	var path_follow = EnemyPathFollow.new()
 	path_follow.enemy = enemy_node
@@ -85,8 +85,8 @@ func _spawn_path_enemy(data: EnemySpawnEntry):
 	path.add_child(path_follow)
 	path_follow.add_child(enemy_node)
 	
-func _setup_enemy(cost: int, data: EnemyData):
-	var node = data.scene.instantiate()
+func _setup_enemy(data: EnemySpawnEntry):
+	var node = data.enemy.scene.instantiate()
 	node.setup_enemy(data)
 	
 	if node.has_signal("died"):
@@ -97,7 +97,7 @@ func _setup_enemy(cost: int, data: EnemyData):
 	if "player_target" in node:
 		node.player_target = player
 		
-	current_spawn_budget -= cost
+	current_spawn_budget -= data.spawn_cost
 	
 	if current_spawn_budget == max_spawn_budget:
 		finalize_spawner()

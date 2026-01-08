@@ -21,11 +21,11 @@ var dying: bool = false
 @export var strength: float = 50.0
 @export var enemy_points: int = 0
 
-func setup_enemy(data: EnemyData):
+func setup_enemy(data: EnemySpawnEntry):
 	health.setup(data.health)
-	speed = data.speed
+	speed = data.enemy.speed
 	strength = data.strength
-	enemy_points = data.points
+	enemy_points = data.enemy.points
 
 func set_movement_target_position(target: Vector3):
 	navigation.set_target_position(target)
