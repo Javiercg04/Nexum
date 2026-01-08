@@ -1,12 +1,10 @@
-[gd_scene load_steps=3 format=3 uid="uid://d0n4q68ji3nbs"]
+[gd_scene load_steps=2 format=3 uid="uid://d0n4q68ji3nbs"]
 
-[ext_resource type="Script" uid="uid://b3l0egs3hgcw4" path="res://Scripts/SpawnerMaestro.gd" id="1_38tkg"]
-[ext_resource type="PackedScene" uid="uid://d0j3lxcoc0uxw" path="res://Enemies/enemy_factory.tscn" id="2_38tkg"]
+[ext_resource type="Script" uid="uid://b3l0egs3hgcw4" path="res://Scripts/Spawner.gd" id="1_38tkg"]
 
-[node name="Spawner" type="Node3D"]
+[node name="Spawner" type="Node3D" node_paths=PackedStringArray("timer")]
 script = ExtResource("1_38tkg")
-
-[node name="EnemyFactory" parent="." instance=ExtResource("2_38tkg")]
+timer = NodePath("Timer")
 
 [node name="Timer" type="Timer" parent="."]
 autostart = true

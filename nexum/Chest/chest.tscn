@@ -19,6 +19,9 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 [node name="RigidBody3D" type="RigidBody3D" parent="."]
 script = ExtResource("1_vbo4i")
 pickup_scene = SubResource("Resource_urnrk")
+base_points_required = null
+points_increment = null
+auto_close_time = null
 weapon_scene = ExtResource("3_gj4rf")
 
 [node name="chest" parent="RigidBody3D" instance=ExtResource("3_5giyv")]

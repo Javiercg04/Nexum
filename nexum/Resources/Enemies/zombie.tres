@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3 uid="uid://cvdngvnx8s04c"]
+
+[ext_resource type="Script" uid="uid://om3wpftf48h2" path="res://Scripts/Resources/EnemyData.gd" id="1_gk851"]
+[ext_resource type="PackedScene" uid="uid://b5n5cu83arukk" path="res://Enemies/zombie.tscn" id="1_j10f2"]
+
+[resource]
+script = ExtResource("1_gk851")
+enemy_name = "zombie"
+scene = ExtResource("1_j10f2")
+type = "ground"
+metadata/_custom_type_script = "uid://om3wpftf48h2"

@@ -1,54 +1,31 @@
 extends CharacterBody3D
 class_name Enemy
 
-#@onready var navigation: NavigationAgent3D = $NavigationAgent3D
+signal died
+
 @onready var navigation = get_node_or_null("NavigationAgent3D")
+
 @onready var anim_player = $AnimationPlayer
 @onready var anim_tree = $AnimationTree
 @onready var state_machine = anim_tree.get("parameters/playback")
 
-@export var speed = 4.0
-## Tipos de enemigos aceptados a 1/1/2026
-@export_enum("zombie", "Demon", "Goleling") var enemy_type: String = "zombie"
-
-@export var strength: float = 50.0
-
-@export var health: Health
+@export var player_target : Player = null
 
 @export var attack_cooldown: float = 1
 var onCooldowm: bool = false
 var dying: bool = false
 
-var player_target : Player = null
+@export var health: Health
 
+@export var speed = 4.0
+@export var strength: float = 50.0
+@export var enemy_points: int = 0
 
-@export var drop_items := {
-	"nothing": { "scene": null, "chance": 10 },
-	"glass": {
-		"scene": preload("res://Objects/Shield/Scenes/glass.tscn"),
-		"chance": 20
-	},
-	"bottle": {
-		"scene": preload("res://Objects/Shield/Scenes/bottle.tscn"),
-		"chance": 15
-	},
-	"barrel": {
-		"scene": preload("res://Objects/Shield/Scenes/barrel.tscn"),
-		"chance": 10
-	},
-	"apple": {
-		"scene": preload("res://Objects/Healing/Scenes/apple.tscn"),
-		"chance": 20
-	},
-	"burger": {
-		"scene": preload("res://Objects/Healing/Scenes/burger.tscn"),
-		"chance": 15
-	},
-	"cake": {
-		"scene": preload("res://Objects/Healing/Scenes/cake.tscn"),
-		"chance": 10
-	}
-}
+func setup_enemy(data: EnemyData):
+	health.setup(data.health)
+	speed = data.speed
+	strength = data.strength
+	enemy_points = data.points
 
 func set_movement_target_position(target: Vector3):
 	navigation.set_target_position(target)
@@ -58,34 +35,35 @@ func die() -> void:
 		return
 		
 	dying = true
-
-	var map = get_tree().current_scene
-	reparent(map,true)
-	var parent = get_parent()
-	
-	if parent is PathFollow3D:
-		parent.queue_free()
+	died.emit(enemy_points)
 	
 	set_physics_process(false)
 	velocity = Vector3.ZERO
 
 	$CollisionShape3D.set_deferred("disabled", true)
-	$Hurtbox/CollisionShape3D.set_deferred("disabled",true)
+	$Hurtbox/CollisionShape3D.set_deferred("disabled", true)
+
+	var parent = get_parent()
+	
+	if parent is EnemyPathFollow:
+		parent.queue_free()
+	
+	var map = get_tree().current_scene
+	call_deferred("reparent",map,true)
 	
 	state_machine.travel("die")
-	GameData.add_kill_score(enemy_type)
 	
 	await get_tree().create_timer(2.0).timeout
 	drop_loot()
-	GameData._enemigo_eliminado()
 	queue_free()
 
 func take_damage(damage: float):
+	if dying:
+		return
 	health.take_damage(damage)
 		
 func drop_loot():
-	
-	var instance = GameData.current_loot_table.get_scene().instantiate()
+	var instance = GameData.get_current_loot_table().get_scene().instantiate()
 	get_tree().root.add_child(instance)
 	instance.global_position = global_position
 	return

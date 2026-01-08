@@ -7,9 +7,8 @@ var current_weapon: Weapon = null
 const ATTACK_RANGE = 10.0
 
 func _ready() -> void:
-	navigation.target_desired_distance = 1.5 if not current_weapon else 6
+	navigation.target_desired_distance = 1.5 if not current_weapon else 6.0
 	navigation.path_desired_distance = 0.5
-	strength = 3
 	
 	sound.bus = "Sounds"
 	sound.stream.loop = true
@@ -34,7 +33,7 @@ func _physics_process(delta: float) -> void:
 		return
 		
 	var distance_to_player = global_position.distance_to(player_target.global_position)
-	print(distance_to_player)
+	
 	if distance_to_player <= ATTACK_RANGE and current_weapon != null:
 		shoot()
 		
@@ -49,9 +48,8 @@ func _physics_process(delta: float) -> void:
 	
 	
 	if direction != Vector3.ZERO:
-		if distance_to_player > ATTACK_RANGE:
-			var target_rotation = atan2(direction.x, direction.z)
-			rotation.y = lerp_angle(rotation.y, target_rotation, 0.2)
+		var target_rotation = atan2(direction.x, direction.z)
+		rotation.y = lerp_angle(rotation.y, target_rotation, 0.2)
 		
 		velocity.x = direction.x * speed
 		velocity.z = direction.z * speed

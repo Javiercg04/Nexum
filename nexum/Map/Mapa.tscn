@@ -1,6 +1,6 @@
 [gd_scene load_steps=205 format=4 uid="uid://bts84bwus8t3s"]
 
-[ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Mapa/mapa.gd" id="1_ytn6j"]
+[ext_resource type="Script" uid="uid://wotu517jqqcy" path="res://Map/mapa.gd" id="1_ytn6j"]
 [ext_resource type="PackedScene" uid="uid://doq4eor27xvcr" path="res://Urban/grass.glb" id="5_r1glc"]
 [ext_resource type="PackedScene" uid="uid://dgonrd3o7ri4l" path="res://Urban/wall-fence.glb" id="6_0y4a5"]
 [ext_resource type="ArrayMesh" uid="uid://ymjfov0irg13" path="res://Models/Map/OBJ format Houses/window-brown-round-top.obj" id="9_p7scu"]
@@ -40,7 +40,7 @@
 [ext_resource type="ArrayMesh" uid="uid://boshwoyom281s" path="res://Models/Map/OBJ format Building/stairs-open.obj" id="44_cq1ty"]
 [ext_resource type="PackedScene" uid="uid://bi1yt0256vjqi" path="res://Enemies/Goleling.tscn" id="47_v4sb4"]
 [ext_resource type="PackedScene" uid="uid://d0j3lxcoc0uxw" path="res://Enemies/enemy_factory.tscn" id="48_o40lc"]
-[ext_resource type="Script" uid="uid://ctvwfrrao0734" path="res://Mapa/path_follow_3d.gd" id="48_xxfo4"]
+[ext_resource type="Script" uid="uid://ctvwfrrao0734" path="res://Map/path_follow_3d.gd" id="48_xxfo4"]
 [ext_resource type="PackedScene" uid="uid://bu58yhy4w7b74" path="res://Player/Player.tscn" id="59_yuqnf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vnpk6"]

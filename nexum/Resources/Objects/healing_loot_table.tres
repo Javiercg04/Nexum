@@ -18,12 +18,13 @@ item = ExtResource("4_6x3af")
 weight = 2
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 
-[sub_resource type="Resource" id="Resource_to3pb"]
+[sub_resource type="Resource" id="Resource_awlsu"]
 script = ExtResource("3_vasc0")
 item = ExtResource("5_uuplf")
+weight = 1
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 
 [resource]
 script = ExtResource("2_yai41")
-entries = Array[ExtResource("1_mk21r")]([SubResource("Resource_wtw41"), SubResource("Resource_kskr0"), SubResource("Resource_to3pb")])
+entries = Array[ExtResource("1_mk21r")]([SubResource("Resource_wtw41"), SubResource("Resource_kskr0"), SubResource("Resource_awlsu")])
 metadata/_custom_type_script = "uid://d3wja8his1063"

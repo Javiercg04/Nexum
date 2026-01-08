@@ -61,21 +61,22 @@ transitions = ["Movement", "attack", SubResource("AnimationNodeStateMachineTrans
 script = ExtResource("2_7toqp")
 weapon_holder = NodePath("character-l/root/torso/arm-right/WeaponHolder")
 health = NodePath("Health")
+strength = 3.0
 
 [node name="root" parent="character-l" index="0"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.088428415, 0)
 
 [node name="leg-left" parent="character-l/root" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.5194624, 0.85449296, 0, -0.85449296, 0.5194624, 0.2, 1, 2.0348877e-14)
+transform = Transform3D(1, 0, 0, 0, 0.52502793, -0.85108465, 0, 0.85108465, 0.52502793, 0.2, 1, 2.0348877e-14)
 
 [node name="leg-right" parent="character-l/root" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.51946247, -0.854493, 0, 0.854493, 0.51946247, -0.2, 1, 2.183782e-14)
+transform = Transform3D(1, 0, 0, 0, 0.52502793, 0.85108477, 0, -0.85108477, 0.52502793, -0.2, 1, 2.183782e-14)
 
 [node name="arm-left" parent="character-l/root/torso" index="0"]
-transform = Transform3D(1, 0, 0, 0, 0.5972579, -0.80204904, 0, 0.80204904, 0.5972579, 0.39999986, 1.1, -0.099999905)
+transform = Transform3D(1, 0, 0, 0, 0.5882127, 0.80870605, 0, -0.80870605, 0.5882127, 0.39999986, 1.1, -0.099999905)
 
 [node name="arm-right" parent="character-l/root/torso" index="1"]
-transform = Transform3D(1, 0, 0, 0, 0.5972581, 0.8020486, 0, -0.8020486, 0.5972581, -0.4000001, 1.1, -0.099999905)
+transform = Transform3D(1, 0, 0, 0, 0.5882125, -0.80870587, 0, 0.80870587, 0.5882125, -0.4000001, 1.1, -0.099999905)
 
 [node name="Area3D" type="Area3D" parent="character-l/root/torso/arm-right" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.99999946, 0.0010894275, 0, -0.0010894275, 0.99999946, 0.4000001, -1.79989, 0.10196082)
@@ -91,7 +92,7 @@ shape = SubResource("BoxShape3D_eq8ey")
 transform = Transform3D(-1, 8.742276e-08, 3.82137e-15, 0, -4.371138e-08, 0.9999998, 8.742278e-08, 0.9999998, 4.371138e-08, -0.211, -1.222, 0)
 
 [node name="head" parent="character-l/root/torso" index="2"]
-transform = Transform3D(0.09831221, 0, -0.0182952, 0, 0.10000001, 0, 0.018295199, 0, 0.098312214, 0, 1.2, 0)
+transform = Transform3D(0.09784627, 0, 0.020642491, 0, 0.10000001, 0, -0.02064249, 0, 0.09784628, 0, 1.2, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.425, 0)
@@ -108,8 +109,9 @@ target_desired_distance = 0.1
 debug_enabled = true
 debug_path_custom_color = Color(0.6835098, 0, 0.1900416, 1)
 
-[node name="Health" parent="." index="5" instance=ExtResource("3_d3phm")]
+[node name="Health" parent="." index="5" node_paths=PackedStringArray("entity") instance=ExtResource("3_d3phm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+entity = NodePath("..")
 
 [node name="Hurtbox" type="Area3D" parent="." index="6"]
 collision_layer = 8

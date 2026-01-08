@@ -5,15 +5,7 @@ extends RigidBody3D
 @export var points_increment: int = 5
 @export var auto_close_time: float = 1.5
 
-var possible_weapons = ["pistol", "SMG", "shotgun","rifle"]
 @export var weapon_scene: PackedScene
-
-@export var rarity_weights := {
-	"common": 60,
-	"rare": 25,
-	"epic": 10,
-	"legendary": 5
-}
 
 @onready var anim_player: AnimationPlayer = $chest/AnimationPlayer
 @onready var spawn_point: Marker3D = $WeaponSpawn
@@ -51,6 +43,7 @@ func open_chest():
 	#if (player.get_points() >= points_required):
 		is_open = true
 		points_required += points_increment
+		update_label()
 
 		label_prompt.visible = false
 		anim_player.play("open")
@@ -70,13 +63,13 @@ func close_chest_auto():
 
 func spawn_pickup():
 	var rarity = roll_rarity()
-	var weapon_data = roll_weapon()
+	var weapon_type = roll_weapon()
 
-	var pickup = weapon_data.scene.instantiate()
+	var pickup = weapon_scene.instantiate()
 	pickup.global_transform = spawn_point.global_transform
 	
 	pickup.rarity = rarity
-	pickup.weapon_type = weapon_data.type
+	pickup.weapon_type = weapon_type
 	
 	if pickup.has_method("update_visuals"):
 		pickup.update_visuals()
@@ -84,26 +77,23 @@ func spawn_pickup():
 	get_tree().current_scene.add_child(pickup)
 
 
-func roll_weapon() -> Dictionary:
-	var keys = possible_weapons
-	var type = keys.pick_random()
-
-	return {
-		"type": type,
-		"scene": weapon_scene
-	}
+func roll_weapon() -> String:
+	var keys = GameData.get_current_possible_weapons()
+	return keys.pick_random() if not keys.is_empty() else "pistol"
 
 
 func roll_rarity() -> String:
+	var rarities = GameData.get_current_loot_weights()
+	
 	var total := 0
-	for v in rarity_weights.values():
+	for v in rarities.values():
 		total += v
 
 	var roll := randi() % total
 	var acc := 0
 
-	for rarity in rarity_weights.keys():
-		acc += rarity_weights[rarity]
+	for rarity in rarities.keys():
+		acc += rarities[rarity]
 		if roll < acc:
 			return rarity
 
@@ -119,7 +109,6 @@ func _on_area_exited(body):
 	if body == player_in_range:
 		player_in_range = null
 		label_prompt.visible = false
-
 
 func update_label():
 	label_prompt.visible = true

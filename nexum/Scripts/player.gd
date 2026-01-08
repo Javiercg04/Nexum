@@ -167,13 +167,11 @@ func heal(amount: float) -> void:
 	health.heal(amount)
 	
 func get_shield(amount: float) -> void:
-	print(amount)
 	shield.grant_shield(amount)
 
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
 	var target = area.get_parent()
-	print("attacked")
 	if target.has_method("take_damage"):
 		target.take_damage(strength)
 		set_deferred("monitoring", false)

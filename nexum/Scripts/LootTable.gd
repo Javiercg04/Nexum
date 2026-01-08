@@ -11,7 +11,6 @@ func get_scene() -> PackedScene:
 	var total_weight = 0
 	for entry in entries:
 		total_weight += entry.weight
-	
 	var roll = randi_range(1, total_weight)
 	var cursor = 0
 	

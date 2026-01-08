@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3 uid="uid://karyvc0ekyt1"]
+
+[ext_resource type="PackedScene" uid="uid://bi1yt0256vjqi" path="res://Enemies/Goleling.tscn" id="1_bfcm8"]
+[ext_resource type="Script" uid="uid://om3wpftf48h2" path="res://Scripts/Resources/EnemyData.gd" id="1_xgfm0"]
+
+[resource]
+script = ExtResource("1_xgfm0")
+enemy_name = "goleling"
+scene = ExtResource("1_bfcm8")
+spawn_cost = 5
+points = 20
+type = "path"
+metadata/_custom_type_script = "uid://om3wpftf48h2"
