@@ -1,10 +1,7 @@
 [gd_resource type="Resource" script_class="RoundData" load_steps=31 format=3 uid="uid://duib0mngyl15m"]
 
 [ext_resource type="Script" uid="uid://df1j3vdx8e6pb" path="res://Scripts/LootEntry.gd" id="1_4j7uf"]
-[ext_resource type="Resource" uid="uid://dg7gybkjmqpaf" path="res://Resources/Objects/Healing/apple.tres" id="3_4j7uf"]
 [ext_resource type="Script" uid="uid://c6lwvd8mt6lfp" path="res://Scripts/LootItemEntry.gd" id="3_i504a"]
-[ext_resource type="Resource" uid="uid://cnrgsrdc6buyn" path="res://Resources/Objects/Healing/burguer.tres" id="4_eoh3o"]
-[ext_resource type="Resource" uid="uid://cey3ytnbyv1r" path="res://Resources/Objects/Healing/cake.tres" id="5_i504a"]
 [ext_resource type="Script" uid="uid://d3wja8his1063" path="res://Scripts/LootTable.gd" id="6_4erhi"]
 [ext_resource type="Resource" uid="uid://ddo6d3ee6ytk8" path="res://Resources/Objects/Shield/glass.tres" id="7_t4x8i"]
 [ext_resource type="Resource" uid="uid://mbwwlmbmslvf" path="res://Resources/Objects/Shield/bottle.tres" id="8_one5u"]
@@ -21,20 +18,29 @@ script = ExtResource("3_i504a")
 weight = 30
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 
+[sub_resource type="Resource" id="Resource_ok0bt"]
+metadata/__load_path__ = "res://Resources/Objects/apple.tres"
+
 [sub_resource type="Resource" id="Resource_de3ip"]
 script = ExtResource("3_i504a")
-item = ExtResource("3_4j7uf")
+item = SubResource("Resource_ok0bt")
 weight = 20
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 
+[sub_resource type="Resource" id="Resource_hbsqb"]
+metadata/__load_path__ = "res://Resources/Objects/burguer.tres"
+
 [sub_resource type="Resource" id="Resource_ekf6v"]
 script = ExtResource("3_i504a")
-item = ExtResource("4_eoh3o")
+item = SubResource("Resource_hbsqb")
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
+
+[sub_resource type="Resource" id="Resource_e13xd"]
+metadata/__load_path__ = "res://Resources/Objects/cake.tres"
 
 [sub_resource type="Resource" id="Resource_ofov3"]
 script = ExtResource("3_i504a")
-item = ExtResource("5_i504a")
+item = SubResource("Resource_e13xd")
 weight = 5
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 

@@ -76,9 +76,9 @@ func _spawn_ground_enemy(data: EnemySpawnEntry):
 		get_tree().current_scene.add_child.call_deferred(enemy_node)
 		enemy_node.global_position = pos
 
-func _spawn_path_enemy(data: EnemyData):
+func _spawn_path_enemy(data: EnemySpawnEntry):
 	var enemy_node = data.scene.instantiate()
-	_setup_enemy(enemy_node, data.spawn_cost, data)
+	_setup_enemy(data)
 	
 	var path_follow = EnemyPathFollow.new()
 	path_follow.enemy = enemy_node
