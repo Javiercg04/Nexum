@@ -2,7 +2,7 @@ extends Node3D
 
 @export var player: Player
 @onready var spawners = $Spawners
-@export var HUD: HUD
+@export var hud: HUD
 
 var spawner_finished: int = 0
 
@@ -33,6 +33,6 @@ func _on_round_finished():
 		spawner.setup()
 
 func _on_get_points(points:int):
-	HUD.add_points(points)
+	hud.add_points(points)
 
 	
