@@ -35,6 +35,7 @@ func die() -> void:
 		return
 		
 	dying = true
+	Achievements.on_enemy_died(self)
 	died.emit(enemy_points)
 	
 	

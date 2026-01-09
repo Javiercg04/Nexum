@@ -27,6 +27,7 @@ func _ready():
 func add_points(points: int):
 	score += points * (1 if combo == 0 else combo)
 	update_points()
+	Achievements.on_score_changed(score) 
 
 func update_points():
 	if label:
@@ -116,7 +117,8 @@ func update_round_label():
 			tween.parallel().tween_property(round_label,"modulate",Color.GREEN,0.6)
 			tween.tween_property(round_label,"scale",Vector2(1.0,1.0),0.1)
 			tween.tween_property(round_label,"modulate",Color.WHITE,0.1)
-
+			
+			Achievements.on_round_changed(GameData.current_round)
 func reset():
 	if game_over_label:
 		game_over_label.visible = false
