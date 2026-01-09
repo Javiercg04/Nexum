@@ -1,0 +1,77 @@
+[gd_scene load_steps=11 format=3 uid="uid://dl75cgbo7s1xn"]
+
+[ext_resource type="PackedScene" uid="uid://fwcpfd6lp45g" path="res://Map/Map.tscn" id="1_exlpj"]
+[ext_resource type="PackedScene" uid="uid://bdhgovlyljxwa" path="res://HUD/HUD.tscn" id="2_xlhl6"]
+[ext_resource type="Script" uid="uid://cv6qdegc532ic" path="res://Tutorial/tutorial.gd" id="3_jmhfc"]
+[ext_resource type="PackedScene" uid="uid://bqleq750jf5r5" path="res://Chest/chest.tscn" id="4_2bnne"]
+[ext_resource type="PackedScene" uid="uid://bu58yhy4w7b74" path="res://Player/Player.tscn" id="5_23ik3"]
+[ext_resource type="PackedScene" uid="uid://b5n5cu83arukk" path="res://Enemies/zombie.tscn" id="6_xonlc"]
+[ext_resource type="PackedScene" uid="uid://bw7riqny21nc" path="res://Enemies/Demon.tscn" id="7_rcj2p"]
+[ext_resource type="PackedScene" uid="uid://bjw6ktfpi2vit" path="res://Objects/Shield/Scenes/bottle.tscn" id="8_jgjen"]
+[ext_resource type="PackedScene" uid="uid://xol32lvrlo1d" path="res://Objects/Healing/Scenes/apple.tscn" id="9_5nyn3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2bnne"]
+size = Vector3(3.651123, 3.6484375, 3.6655273)
+
+[node name="TutorialRework" type="Node3D"]
+
+[node name="Map" parent="." instance=ExtResource("1_exlpj")]
+
+[node name="HUD" parent="." instance=ExtResource("2_xlhl6")]
+unique_name_in_owner = true
+
+[node name="TutorialManager" type="Node3D" parent="." groups=["Tutorial"]]
+process_mode = 3
+script = ExtResource("3_jmhfc")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="TutorialManager"]
+process_mode = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="TutorialManager/CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -679.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="TutorialManager/CanvasLayer/PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="TutorialTrigger" type="Node3D" parent="."]
+
+[node name="Area3D_Movimiento" type="Area3D" parent="TutorialTrigger"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TutorialTrigger/Area3D_Movimiento"]
+transform = Transform3D(1, 0, 0, 0, 0.9920621, -0.1257488, 0, 0.1257488, 0.9920621, 0.07226181, 2.8696766, 8.207417)
+shape = SubResource("BoxShape3D_2bnne")
+debug_color = Color(0.654902, 0.3019608, 0.32941177, 1)
+debug_fill = false
+
+[node name="Node3D" parent="." node_paths=PackedStringArray("hud") groups=["Objetos_Tutorial"] instance=ExtResource("4_2bnne")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1728601, 0, 0)
+hud = NodePath("../HUD")
+
+[node name="Player" parent="." instance=ExtResource("5_23ik3")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15.787785)
+
+[node name="Zombie" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("6_xonlc")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8786945, 0.4480629, -14.4733925)
+
+[node name="Demon" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("7_rcj2p")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.33391, 0.2930503, -12.342516)
+
+[node name="Bottle" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("8_jgjen")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1488175, 0, -13.147784)
+
+[node name="Apple" parent="." groups=["Objetos_Tutorial"] instance=ExtResource("9_5nyn3")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3103142, 0, -13.228427)
+
+[connection signal="body_entered" from="TutorialTrigger/Area3D_Movimiento" to="TutorialManager" method="_on_area_3d_movimiento_body_entered"]

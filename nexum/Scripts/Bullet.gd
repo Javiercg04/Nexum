@@ -7,6 +7,8 @@ var start_position: Vector3 = Vector3.ZERO
 var max_range: float = 20.0
 var damage_dropoff: bool = true
 
+var has_hit: bool = false
+
 func _ready():
 	if start_position == Vector3.ZERO:
 		start_position = global_position
@@ -20,7 +22,6 @@ func _physics_process(delta):
 		queue_free()
 		
 func calculate_damage(objetivo):
-	print("Impacto con: ", objetivo.name)
 	
 	if objetivo.has_method("take_damage"):
 		var daño_final = damage
@@ -36,17 +37,14 @@ func calculate_damage(objetivo):
 		# Aplicamos el daño
 		objetivo.take_damage(daño_final)
 
-func _on_body_entered(body):
-	# Si choca con pared o cuerpo físico
-	calculate_damage(body)
-	queue_free()
-
 # Señal: Se acabó el tiempo de vida
 func _on_life_timer_timeout():
 	queue_free()
 
 
 func _on_area_entered(area: Area3D) -> void:
+	if has_hit: return
+	has_hit = true
 	var objetivo = area
 	if not area.has_method("take_damage") and area.get_parent().has_method("take_damage"):
 		objetivo = area.get_parent()

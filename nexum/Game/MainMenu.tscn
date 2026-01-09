@@ -1,0 +1,81 @@
+[gd_scene load_steps=3 format=3 uid="uid://bnbfuol0lhh8l"]
+
+[ext_resource type="Script" uid="uid://wf8m0uh5rg6" path="res://Scripts/mainMenu.gd" id="1_etmjx"]
+[ext_resource type="Texture2D" uid="uid://b1c5ejdk4q6w6" path="res://Images/Cover.jpg" id="2_g05qo"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_etmjx")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_g05qo")
+expand_mode = 2
+stretch_mode = 6
+
+[node name="Buttons" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 58.0
+offset_top = -381.0
+offset_right = 1241.0
+offset_bottom = 379.0
+grow_vertical = 2
+
+[node name="Play" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 335.0
+offset_right = 296.0
+offset_bottom = 410.0
+size_flags_vertical = 2
+text = "
+"
+flat = true
+alignment = 2
+
+[node name="Tutorial" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 453.0
+offset_right = 299.0
+offset_bottom = 527.0
+size_flags_vertical = 2
+flat = true
+
+[node name="Achievements" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 582.0
+offset_right = 301.0
+offset_bottom = 655.0
+size_flags_vertical = 8
+flat = true
+
+[node name="Sound" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 1027.0
+offset_top = 2.0
+offset_right = 1081.0
+offset_bottom = 55.0
+flat = true
+
+[node name="Settings" type="Button" parent="Buttons"]
+layout_mode = 0
+offset_left = 1103.0
+offset_top = 2.0
+offset_right = 1159.0
+offset_bottom = 57.0
+flat = true

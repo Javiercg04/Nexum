@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=3 format=3 uid="uid://d2duc5wflqigg"]
+
+[ext_resource type="Script" uid="uid://om3wpftf48h2" path="res://Scripts/Resources/EnemyData.gd" id="1_53qws"]
+[ext_resource type="PackedScene" uid="uid://oydraal2kngb" path="res://Enemies/FlyingDemon.tscn" id="1_ah6xg"]
+
+[resource]
+script = ExtResource("1_53qws")
+enemy_name = "flying_demon"
+scene = ExtResource("1_ah6xg")
+speed = 8.0
+points = 40
+type = "path"
+metadata/_custom_type_script = "uid://om3wpftf48h2"

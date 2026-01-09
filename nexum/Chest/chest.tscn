@@ -1,0 +1,44 @@
+[gd_scene load_steps=7 format=3 uid="uid://bqleq750jf5r5"]
+
+[ext_resource type="Script" uid="uid://btqenaj3it14l" path="res://Scripts/chest.gd" id="1_vbo4i"]
+[ext_resource type="PackedScene" uid="uid://cygu0yi6ysnhr" path="res://Models/Weapons/crate-wide.fbx" id="3_5giyv"]
+[ext_resource type="PackedScene" uid="uid://b8adl1fbb02p7" path="res://Weapons/PickupWeapon.tscn" id="3_gj4rf"]
+
+[sub_resource type="Resource" id="Resource_urnrk"]
+metadata/__load_path__ = "res://Weapons/PickUpScenes/PickupSMG.tscn"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vbo4i"]
+size = Vector3(1, 2, 2.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_coe67"]
+size = Vector3(1, 0.5, 1.5)
+
+[node name="RigidBody3D" type="RigidBody3D"]
+script = ExtResource("1_vbo4i")
+pickup_scene = SubResource("Resource_urnrk")
+weapon_scene = ExtResource("3_gj4rf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_vbo4i")
+
+[node name="chest" parent="." instance=ExtResource("3_5giyv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="WeaponSpawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.125, 0.87, 0.051)
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1698861, 0)
+pixel_size = 0.015
+billboard = 1
+text = "[E] Abrir Cofre
+"
+
+[node name="Area3D" type="Area3D" parent="."]
+collision_layer = 32
+collision_mask = 32
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_coe67")

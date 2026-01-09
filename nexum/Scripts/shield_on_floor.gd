@@ -11,6 +11,8 @@ var base_height: float = 0.0
 var time: float = 0.0
 var activated := false
 
+@export var lifetime = 50.0
+
 func _ready() -> void:
 	base_height = position.y
 	# Conecta la señal del Area3D
@@ -27,11 +29,29 @@ func _process(delta: float) -> void:
 func _on_Area3D_body_entered(body: Node) -> void:
 	if activated:
 		return
-	if body is CharacterBody3D:
+	if body is Player:
 		activated = true
+		
+		var manager = get_tree().get_first_node_in_group("Tutorial")
+		if manager:
+			manager.complete_step(manager.Steps.OBJECTS)
 		
 		if body.has_method("get_shield"):
 			body.get_shield(shield_amount)
 			
 		await get_tree().create_timer(1.0).timeout
 		queue_free()
+
+
+func init_destroy():
+	# 1. Esperamos los 10 segundos
+	await get_tree().create_timer(lifetime).timeout
+	
+	if not is_instance_valid(self) or not is_inside_tree():
+		return
+
+	var tween = create_tween()
+	tween.tween_property(self, "scale", Vector3.ZERO, 0.5).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_IN)
+	
+	await tween.finished
+	queue_free()

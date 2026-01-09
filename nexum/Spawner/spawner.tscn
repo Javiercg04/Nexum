@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://d0n4q68ji3nbs"]
+
+[ext_resource type="Script" uid="uid://b3l0egs3hgcw4" path="res://Scripts/Spawner.gd" id="1_38tkg"]
+
+[node name="Spawner" type="Node3D" node_paths=PackedStringArray("timer")]
+script = ExtResource("1_38tkg")
+timer = NodePath("Timer")
+
+[node name="Timer" type="Timer" parent="."]

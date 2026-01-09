@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://ghcdfsd22qs2"]
+
+[ext_resource type="Script" uid="uid://cb07xcjsm410l" path="res://game.gd" id="1_u44n3"]
+[ext_resource type="PackedScene" uid="uid://fwcpfd6lp45g" path="res://Map/Map.tscn" id="2_sb48q"]
+[ext_resource type="PackedScene" uid="uid://bdhgovlyljxwa" path="res://HUD/HUD.tscn" id="3_t88pq"]
+[ext_resource type="PackedScene" uid="uid://bu58yhy4w7b74" path="res://Player/Player.tscn" id="4_sb48q"]
+[ext_resource type="PackedScene" uid="uid://d0n4q68ji3nbs" path="res://Spawner/spawner.tscn" id="5_t88pq"]
+
+[node name="Game" type="Node3D" node_paths=PackedStringArray("player")]
+script = ExtResource("1_u44n3")
+player = NodePath("character-d")
+
+[node name="Map" parent="." instance=ExtResource("2_sb48q")]
+
+[node name="HUD" parent="." instance=ExtResource("3_t88pq")]
+
+[node name="character-d" parent="." instance=ExtResource("4_sb48q")]
+
+[node name="Spawners" type="Node3D" parent="."]
+
+[node name="Spawner" parent="Spawners" instance=ExtResource("5_t88pq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0, 0)
+
+[node name="Spawner2" parent="Spawners" instance=ExtResource("5_t88pq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 35)
+
+[node name="Spawner3" parent="Spawners" instance=ExtResource("5_t88pq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 0, 0)
+
+[node name="Spawner4" parent="Spawners" instance=ExtResource("5_t88pq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -35)

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=4 format=3 uid="uid://co8kdhbihs62r"]
+
+[ext_resource type="Script" uid="uid://p5blv5sp2my0" path="res://Scripts/WeaponData.gd" id="1_53qpw"]
+[ext_resource type="PackedScene" uid="uid://cvosebfgexn42" path="res://Weapons/Bullets/bullet_shotgun.tscn" id="1_guom4"]
+[ext_resource type="PackedScene" uid="uid://b2tqvuhammsa" path="res://Models/Weapons/blaster-l.fbx" id="2_a878h"]
+
+[resource]
+script = ExtResource("1_53qpw")
+weapon_type = "shotgun"
+model = ExtResource("2_a878h")
+bullet_scene = ExtResource("1_guom4")
+damage = 20
+fire_rate = 1.0
+spread = 2.0
+shot_count = 5
+damage_dropoff = true
+metadata/_custom_type_script = "uid://p5blv5sp2my0"

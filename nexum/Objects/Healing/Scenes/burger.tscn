@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3 uid="uid://bnrq6rb1vdhfd"]
+
+[ext_resource type="Script" uid="uid://ih167ln0o8db" path="res://Scripts/healing_element_on_floor.gd" id="1_pcxgj"]
+[ext_resource type="PackedScene" uid="uid://doea1mkhdusug" path="res://Models/Objects/burger-cheese-double.fbx" id="2_pcxgj"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_iqaye"]
+radius = 0.115188815
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mw3en"]
+radius = 0.13786598
+
+[node name="Burger" type="Node3D"]
+
+[node name="Burger" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012207031, -0.023228884, 0)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_pcxgj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Burger"]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.0054017305, 0.30066508, -0.0056396425)
+shape = SubResource("SphereShape3D_iqaye")
+
+[node name="burger-cheese-double" parent="Burger" instance=ExtResource("2_pcxgj")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0, 0.1356482, 0)
+
+[node name="Area3D" type="Area3D" parent="Burger"]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Burger/Area3D"]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0.3416443, 0)
+shape = SubResource("SphereShape3D_mw3en")
+
+[connection signal="area_entered" from="Burger/Area3D" to="Burger" method="_on_Area3D_body_entered"]

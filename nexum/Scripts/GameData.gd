@@ -1,57 +1,70 @@
 extends Node
 
+var current_enemies: int = 0
+var current_round: int = 1
+const MAX_ENEMIES: int = 50
+
+
 var weapon_stats = {
-	"pistola": {
-		"damage": 10,
-		"fire_rate": 0.5,
-		"spread": 0.0,
-		"shot_count": 1,
-		"automatic": false,
-		"damage_dropoff": false,
-		"max_range": 10
-		
-	},
-	"subfusil": {
-		"damage": 5,
-		"fire_rate": 0.1,
-		"spread": 0.0,
-		"shot_count": 1,
-		"automatic": true,
-		"damage_dropoff": false,
-		"max_range": 10
-	},
-	"escopeta": {
-		"damage": 20, 
-		"fire_rate": 1.0,
-		"spread": 2.0,
-		"shot_count": 5,
-		"automatic": false,
-		"damage_dropoff": true,
-		"max_range": 10
-	},
-	"fusil": {
-		"damage": 17, 
-		"fire_rate": 0.3,
-		"spread": 0.01,
-		"shot_count": 1,
-		"automatic": true,
-		"damage_dropoff": true,
-		"max_range": 50.0
-	}
+	"pistol": load("res://Resources/Weapons/pistol.tres"),
+	"SMG": load("res://Resources/Weapons/SMG.tres"),
+	"shotgun": load("res://Resources/Weapons/shotgun.tres"),
+	"rifle": load("res://Resources/Weapons/rifle.tres"),
 }
 
 var rarity_multipliers = {
-	"comun": 1.0,      
-	"rara": 1.5,       
-	"epica": 2.0,      
-	"legendaria": 3.0  
+	"common": 1.0,      
+	"rare": 1.5,       
+	"epic": 2.0,      
+	"legendary": 3.0  
 }
 
-func get_weapon_config(weapon_type: String, rarity: String) -> Dictionary:
+var round_data = {
+	3: preload("res://Resources/Rounds/round1-3.tres"),
+	6: preload("res://Resources/Rounds/round4-6.tres"),
+	9: preload("res://Resources/Rounds/round7-9.tres"),
+	100: preload("res://Resources/Rounds/round10+.tres")
+}
+
+func reset():
+	current_round = 1
+	current_enemies = 0
+
+func next_round():
+	current_round += 1
+	current_enemies = 0
+
+func get_current_round_data() -> RoundData:
+	for r in round_data.keys():
+		if current_round <= r:
+			return round_data[r]
+	return null
+
+func get_current_loot_table() -> LootTable:
+	return get_current_round_data().loot_table
+
+func get_current_budget():
+	var current_round_data = get_current_round_data()
+	return current_round_data.base_budget + current_round_data.round_budget * (current_round - current_round_data.first_round)
+
+func get_weapon_config(weapon_type: String, rarity: String) -> WeaponData:
 	var base = weapon_stats[weapon_type].duplicate()
 	var mult = rarity_multipliers[rarity]
 	
-	# Aplicamos la magia de la rareza
-	base["damage"] = int(base["damage"] * mult)
+	base.damage = int(base.damage * mult)
+	base.rarity = rarity
 	
 	return base
+
+func can_spawn(local_enemies: int) -> bool:
+	return local_enemies < get_current_round_data().max_simultaneous_enemies and current_enemies < MAX_ENEMIES
+		
+func _enemigo_eliminado():
+	current_enemies -= 1
+
+
+func get_current_loot_weights() -> Dictionary:
+	return get_current_round_data().rarities_weights
+	
+func get_current_possible_weapons() -> Array:
+	return get_current_round_data().weapon_unlocks
