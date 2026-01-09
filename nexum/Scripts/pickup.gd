@@ -28,7 +28,7 @@ var rarity_materials = {
 @export var float_speed: float = 2.0
 var base_height: float = 0.0
 var time: float = 0.0
-@export var lifetime: float = 100.0
+@export var lifetime: float = 15.0
 
 var player_in_range = null 
 

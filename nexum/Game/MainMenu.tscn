@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://bnbfuol0lhh8l"]
 
-[ext_resource type="Script" uid="uid://wf8m0uh5rg6" path="res://mainMenu.gd" id="1_h7a2f"]
-[ext_resource type="Texture2D" uid="uid://b1c5ejdk4q6w6" path="res://Images/Cover.jpg" id="1_i26rj"]
+[ext_resource type="Script" uid="uid://wf8m0uh5rg6" path="res://Scripts/mainMenu.gd" id="1_etmjx"]
+[ext_resource type="Texture2D" uid="uid://b1c5ejdk4q6w6" path="res://Images/Cover.jpg" id="2_g05qo"]
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -10,7 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_h7a2f")
+script = ExtResource("1_etmjx")
 
 [node name="TextureRect" type="TextureRect" parent="."]
 layout_mode = 1
@@ -19,7 +19,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_i26rj")
+texture = ExtResource("2_g05qo")
 expand_mode = 2
 stretch_mode = 6
 

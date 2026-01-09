@@ -1,12 +1,12 @@
 [gd_scene load_steps=12 format=3 uid="uid://ghcdfsd22qs2"]
 
-[ext_resource type="Script" uid="uid://cb07xcjsm410l" path="res://game.gd" id="1_u44n3"]
+[ext_resource type="Script" uid="uid://cb07xcjsm410l" path="res://Scripts/game.gd" id="1_u44n3"]
 [ext_resource type="PackedScene" uid="uid://fwcpfd6lp45g" path="res://Map/Map.tscn" id="2_sb48q"]
 [ext_resource type="PackedScene" uid="uid://bdhgovlyljxwa" path="res://HUD/HUD.tscn" id="3_t88pq"]
 [ext_resource type="PackedScene" uid="uid://bu58yhy4w7b74" path="res://Player/Player.tscn" id="4_sb48q"]
 [ext_resource type="PackedScene" uid="uid://d0n4q68ji3nbs" path="res://Spawner/spawner.tscn" id="5_t88pq"]
 [ext_resource type="PackedScene" uid="uid://bqleq750jf5r5" path="res://Chest/chest.tscn" id="6_r0x5m"]
-[ext_resource type="PackedScene" uid="uid://d1ym56qgun5fu" path="res://paused_menu.tscn" id="7_3mrqo"]
+[ext_resource type="PackedScene" uid="uid://d1ym56qgun5fu" path="res://Game/paused_menu.tscn" id="7_3mrqo"]
 
 [sub_resource type="Curve3D" id="Curve3D_r0x5m"]
 _data = {

@@ -6,7 +6,7 @@ extends Enemy
 var weapon: Weapon = null
 
 func _ready() -> void:
-	navigation.target_desired_distance = 1.5 if not weapon else 3
+	navigation.target_desired_distance = 1.5 if not weapon else 3.0
 	navigation.path_desired_distance = 0.5
 	strength = 3
 	

@@ -8,7 +8,6 @@ class_name HUD
 @export var pause_label: RichTextLabel
 @export var point_texture: TextureRect
 
-
 var score: int = 0
 var combo: int = 0
 var game_over: bool = false

@@ -22,7 +22,8 @@ var rarity_multipliers = {
 var round_data = {
 	3: preload("res://Resources/Rounds/round1-3.tres"),
 	6: preload("res://Resources/Rounds/round4-6.tres"),
-	9: preload("res://Resources/Rounds/round7-9.tres")
+	9: preload("res://Resources/Rounds/round7-9.tres"),
+	100: preload("res://Resources/Rounds/round10+.tres")
 }
 
 func reset():
@@ -63,17 +64,6 @@ func _enemigo_eliminado():
 
 
 func get_current_loot_weights() -> Dictionary:
-	## Rondas 1-3: Casi todo común, imposible legendario
-	#if current_round <= 3:
-		#return {"common": 80, "rare": 20, "epic": 0, "legendary": 0}
-	#
-	## Rondas 4-9: Empieza a salir lo bueno
-	#elif current_round <= 9:
-		#return {"common": 50, "rare": 35, "epic": 14, "legendary": 1}
-	#
-	## Rondas 10+: ¡Fiesta de loot!
-	#else:
-		#return {"common": 20, "rare": 30, "epic": 40, "legendary": 10}
 	return get_current_round_data().rarities_weights
 	
 func get_current_possible_weapons() -> Array:

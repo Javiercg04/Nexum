@@ -119,7 +119,7 @@ last_round = 9
 spawn_table = SubResource("Resource_sq8ma")
 base_budget = 700
 round_budget = 100
-max_simultaneous_enemies = 10
+max_simultaneous_enemies = 7
 weapon_unlocks = Array[String](["pistol", "SMG", "shotgun", "rifle"])
 rarities_weights = Dictionary[String, int]({
 "common": 32,

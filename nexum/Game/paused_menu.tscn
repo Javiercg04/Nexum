@@ -1,8 +1,8 @@
 [gd_scene load_steps=11 format=3 uid="uid://d1ym56qgun5fu"]
 
-[ext_resource type="Script" uid="uid://g75gtuoxf22x" path="res://paused_menu.gd" id="1_q68yk"]
-[ext_resource type="Shader" uid="uid://cq43nkfgbdasp" path="res://paused_menu.gdshader" id="2_3hgkl"]
-[ext_resource type="Texture2D" uid="uid://onqfhdsiii81" path="res://boton_pausa.jpg" id="2_cufx8"]
+[ext_resource type="Script" uid="uid://g75gtuoxf22x" path="res://Scripts/paused_menu.gd" id="1_3hgkl"]
+[ext_resource type="Shader" uid="uid://cq43nkfgbdasp" path="res://Game/paused_menu.gdshader" id="2_3hgkl"]
+[ext_resource type="Texture2D" uid="uid://ctmykbyc7ao7d" path="res://Game/boton_pausa.jpg" id="2_cufx8"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lrnew"]
 shader = ExtResource("2_3hgkl")
@@ -21,7 +21,7 @@ shader = ExtResource("2_3hgkl")
 
 [node name="CanvasLayer" type="CanvasLayer"]
 process_mode = 3
-script = ExtResource("1_q68yk")
+script = ExtResource("1_3hgkl")
 
 [node name="PauseButton" type="Button" parent="."]
 material = SubResource("ShaderMaterial_lrnew")
