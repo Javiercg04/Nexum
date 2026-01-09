@@ -1,7 +1,10 @@
 [gd_resource type="Resource" script_class="RoundData" load_steps=29 format=3 uid="uid://dplyqupt6r82g"]
 
 [ext_resource type="Script" uid="uid://df1j3vdx8e6pb" path="res://Scripts/LootEntry.gd" id="1_a5l2b"]
+[ext_resource type="Resource" uid="uid://dg7gybkjmqpaf" path="res://Resources/Objects/Healing/apple.tres" id="3_a5l2b"]
 [ext_resource type="Script" uid="uid://c6lwvd8mt6lfp" path="res://Scripts/LootItemEntry.gd" id="3_mw2i6"]
+[ext_resource type="Resource" uid="uid://cnrgsrdc6buyn" path="res://Resources/Objects/Healing/burguer.tres" id="4_n6dto"]
+[ext_resource type="Resource" uid="uid://cey3ytnbyv1r" path="res://Resources/Objects/Healing/cake.tres" id="5_mw2i6"]
 [ext_resource type="Script" uid="uid://d3wja8his1063" path="res://Scripts/LootTable.gd" id="6_a0x52"]
 [ext_resource type="Resource" uid="uid://ddo6d3ee6ytk8" path="res://Resources/Objects/Shield/glass.tres" id="7_r7hcg"]
 [ext_resource type="Resource" uid="uid://mbwwlmbmslvf" path="res://Resources/Objects/Shield/bottle.tres" id="8_jeq4n"]
@@ -17,30 +20,21 @@ script = ExtResource("3_mw2i6")
 weight = 30
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 
-[sub_resource type="Resource" id="Resource_ycjwe"]
-metadata/__load_path__ = "res://Resources/Objects/apple.tres"
-
 [sub_resource type="Resource" id="Resource_de3ip"]
 script = ExtResource("3_mw2i6")
-item = SubResource("Resource_ycjwe")
+item = ExtResource("3_a5l2b")
 weight = 15
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 
-[sub_resource type="Resource" id="Resource_k7ycg"]
-metadata/__load_path__ = "res://Resources/Objects/burguer.tres"
-
 [sub_resource type="Resource" id="Resource_ekf6v"]
 script = ExtResource("3_mw2i6")
-item = SubResource("Resource_k7ycg")
+item = ExtResource("4_n6dto")
 weight = 2
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 
-[sub_resource type="Resource" id="Resource_skf73"]
-metadata/__load_path__ = "res://Resources/Objects/cake.tres"
-
 [sub_resource type="Resource" id="Resource_ofov3"]
 script = ExtResource("3_mw2i6")
-item = SubResource("Resource_skf73")
+item = ExtResource("5_mw2i6")
 weight = 1
 metadata/_custom_type_script = "uid://c6lwvd8mt6lfp"
 

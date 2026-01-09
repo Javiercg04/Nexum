@@ -125,7 +125,7 @@ func _ui_update():
 func drop_item():
 	var pickup = pickup_weapon.instantiate()
 	pickup.global_transform = get_parent().global_transform
-	pickup.position.y = 1.5
+	pickup.position.y += 0.5
 	
 	pickup.rarity = inventory[current_slot].stats.rarity
 	pickup.weapon_type = inventory[current_slot].stats.weapon_type

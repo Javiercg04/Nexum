@@ -70,6 +70,7 @@ func spawn_pickup():
 	var pickup = weapon_scene.instantiate()
 	pickup.global_transform = spawn_point.global_transform
 	
+	
 	pickup.rarity = rarity
 	pickup.weapon_type = weapon_type
 	
