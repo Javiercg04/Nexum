@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="RoundData" load_steps=31 format=3 uid="uid://duib0mngyl15m"]
 
-[ext_resource type="Script" path="res://Scripts/LootEntry.gd" id="1_4j7uf"]
-[ext_resource type="Script" path="res://Scripts/LootItemEntry.gd" id="3_i504a"]
+[ext_resource type="Script" uid="uid://df1j3vdx8e6pb" path="res://Scripts/LootEntry.gd" id="1_4j7uf"]
+[ext_resource type="Script" uid="uid://c6lwvd8mt6lfp" path="res://Scripts/LootItemEntry.gd" id="3_i504a"]
 [ext_resource type="Script" uid="uid://d3wja8his1063" path="res://Scripts/LootTable.gd" id="6_4erhi"]
 [ext_resource type="Resource" uid="uid://ddo6d3ee6ytk8" path="res://Resources/Objects/Shield/glass.tres" id="7_t4x8i"]
 [ext_resource type="Resource" uid="uid://mbwwlmbmslvf" path="res://Resources/Objects/Shield/bottle.tres" id="8_one5u"]
